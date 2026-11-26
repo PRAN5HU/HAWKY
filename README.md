@@ -51,14 +51,20 @@ Generation uses a fixed seed (`DATA_RANDOM_SEED`, default 42) and writes source 
 
 ## GitHub and Streamlit Community Cloud
 
-Commit the project to a GitHub repository, then create a Streamlit Community Cloud app pointing at `hawky_breltz/app.py`. Add secrets under **App settings → Secrets**:
+1. Go to [share.streamlit.io](https://share.streamlit.io/) and sign in with GitHub. Authorize Streamlit to access `PRAN5HU/HAWKY`.
+2. Select **Create app** and choose the existing app/repository flow.
+3. Set **Repository** to `PRAN5HU/HAWKY`, **Branch** to `main`, and **Main file path** to `app.py` (the project root in this repository).
+4. Open **Advanced settings**. Python 3.12 is a suitable choice; dependencies install from the root `requirements.txt`.
+5. Paste the following TOML into **Secrets**:
 
 ```toml
 GEMINI_API_KEY = "your-key"
-GEMINI_MODEL = "gemini-2.5-flash"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
 ```
 
-No API key is required to use the rest of the prototype. CSVs are included for immediate startup; rerun the generation command to recreate them. Streamlit Cloud storage is ephemeral, so SQLite action persistence is intended for local/demo sessions.
+6. Save and deploy. Check the deployment logs if the build fails. The app reads `GEMINI_API_KEY` or `GOOGLE_API_KEY` from Streamlit Secrets; a missing or invalid key leaves the local fallback available. The real `.env` is excluded from Git; never paste its contents into GitHub.
+
+Making the GitHub repository private is optional. If you do, authorize Streamlit Community Cloud for private repository access before deploying. Repository visibility and app access are separate choices. CSVs are included for immediate startup; rerun the generation command to recreate them. Streamlit Cloud storage is ephemeral, so SQLite action persistence is intended for local/demo sessions.
 
 ## Limitations
 
