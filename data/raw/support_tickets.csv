@@ -1,0 +1,601 @@
+ticket_id,order_id,customer_id,ticket_date,ticket_channel,customer_message,issue_category,sentiment,resolution_status
+TCK000000,ORD0001501,CUST00961,2026-06-20,Live Chat,The colour looks different.,Size,Neutral,Escalated
+TCK000001,ORD0004851,CUST00114,2026-11-23,Phone,The product looks different from the advertisement.,Quality,Positive,Resolved
+TCK000002,ORD0003187,CUST00502,2026-01-21,Email,The zip is difficult to close.,Description Mismatch,Negative,Escalated
+TCK000003,ORD0004988,CUST00087,2026-04-15,Email,The colour looks different.,Fit,Neutral,Escalated
+TCK000004,ORD0002672,CUST00198,2026-02-01,Live Chat,The product looks different from the advertisement.,Description Mismatch,Positive,Escalated
+TCK000005,ORD0003010,CUST00508,2026-06-03,WhatsApp,My laptop does not fit properly.,Size,Negative,Pending
+TCK000006,ORD0000448,CUST00740,2025-11-30,Email,The bag is smaller than expected.,Quality,Neutral,Pending
+TCK000007,ORD0002780,CUST01141,2026-03-21,Email,The bag is smaller than expected.,Description Mismatch,Neutral,Pending
+TCK000008,ORD0003431,CUST00475,2026-01-21,WhatsApp,The product looks different from the advertisement.,Colour,Positive,Pending
+TCK000009,ORD0003936,CUST01065,2026-03-17,Email,My laptop does not fit properly.,Quality,Positive,Escalated
+TCK000010,ORD0003659,CUST00486,2026-03-01,Phone,The bag is smaller than expected.,Fit,Neutral,Resolved
+TCK000011,ORD0002938,CUST01023,2026-08-05,Phone,The bag is smaller than expected.,Size,Positive,Resolved
+TCK000012,ORD0000033,CUST01111,2026-05-14,Email,My laptop does not fit properly.,Description Mismatch,Neutral,Pending
+TCK000013,ORD0002466,CUST00408,2026-03-07,Phone,The colour looks different.,Fit,Negative,Resolved
+TCK000014,ORD0003296,CUST00321,2026-03-26,WhatsApp,My laptop does not fit properly.,Quality,Negative,Resolved
+TCK000015,ORD0002903,CUST01272,2026-04-02,Email,The zip is difficult to close.,Size,Neutral,Escalated
+TCK000016,ORD0002688,CUST01319,2026-07-13,Email,My laptop does not fit properly.,Colour,Negative,Resolved
+TCK000017,ORD0003494,CUST01425,2026-05-26,Phone,The bag is smaller than expected.,Colour,Positive,Pending
+TCK000018,ORD0002837,CUST00565,2026-06-19,Phone,The bag is smaller than expected.,Quality,Negative,Escalated
+TCK000019,ORD0001761,CUST00928,2026-04-24,Live Chat,The bag is smaller than expected.,Quality,Negative,Escalated
+TCK000020,ORD0003349,CUST00514,2026-07-02,Phone,The bag is smaller than expected.,Colour,Positive,Pending
+TCK000021,ORD0000602,CUST00728,2026-10-18,WhatsApp,The colour looks different.,Size,Neutral,Escalated
+TCK000022,ORD0000183,CUST00475,2026-01-23,WhatsApp,The bag is smaller than expected.,Description Mismatch,Negative,Escalated
+TCK000023,ORD0004025,CUST00053,2026-01-15,Phone,The zip is difficult to close.,Size,Positive,Resolved
+TCK000024,ORD0002907,CUST01165,2026-10-17,WhatsApp,The bag is smaller than expected.,Description Mismatch,Negative,Pending
+TCK000025,ORD0003715,CUST00662,2026-11-26,Email,The bag is smaller than expected.,Colour,Negative,Resolved
+TCK000026,ORD0003627,CUST00319,2026-11-13,Live Chat,The colour looks different.,Size,Neutral,Pending
+TCK000027,ORD0004068,CUST01416,2026-01-05,Phone,My laptop does not fit properly.,Description Mismatch,Positive,Resolved
+TCK000028,ORD0004599,CUST00129,2026-07-29,WhatsApp,The colour looks different.,Quality,Negative,Escalated
+TCK000029,ORD0004955,CUST00958,2026-04-20,WhatsApp,My laptop does not fit properly.,Colour,Neutral,Resolved
+TCK000030,ORD0002333,CUST00548,2026-05-03,Phone,The bag is smaller than expected.,Description Mismatch,Negative,Escalated
+TCK000031,ORD0000863,CUST00426,2026-01-29,WhatsApp,The zip is difficult to close.,Fit,Neutral,Pending
+TCK000032,ORD0002947,CUST00859,2026-10-10,Email,The zip is difficult to close.,Description Mismatch,Neutral,Escalated
+TCK000033,ORD0002110,CUST00121,2026-08-12,Email,My laptop does not fit properly.,Quality,Positive,Pending
+TCK000034,ORD0004917,CUST00091,2026-11-05,Email,The zip is difficult to close.,Fit,Negative,Escalated
+TCK000035,ORD0004003,CUST00692,2026-03-03,Email,The bag is smaller than expected.,Size,Negative,Resolved
+TCK000036,ORD0004227,CUST00960,2026-05-10,Live Chat,The zip is difficult to close.,Size,Negative,Escalated
+TCK000037,ORD0002816,CUST01335,2026-08-10,Live Chat,The product looks different from the advertisement.,Colour,Positive,Escalated
+TCK000038,ORD0002613,CUST00098,2026-05-12,WhatsApp,The zip is difficult to close.,Description Mismatch,Positive,Resolved
+TCK000039,ORD0004798,CUST01408,2026-01-25,WhatsApp,The bag is smaller than expected.,Colour,Negative,Escalated
+TCK000040,ORD0001600,CUST00706,2026-10-22,WhatsApp,The colour looks different.,Quality,Positive,Escalated
+TCK000041,ORD0001948,CUST00218,2026-06-12,Email,The bag is smaller than expected.,Quality,Positive,Pending
+TCK000042,ORD0000643,CUST00555,2026-06-06,Email,The colour looks different.,Fit,Neutral,Pending
+TCK000043,ORD0003411,CUST01004,2026-10-07,Live Chat,The bag is smaller than expected.,Fit,Negative,Pending
+TCK000044,ORD0002944,CUST01407,2026-09-01,Email,The colour looks different.,Description Mismatch,Positive,Escalated
+TCK000045,ORD0001711,CUST00680,2026-01-20,WhatsApp,The zip is difficult to close.,Fit,Negative,Resolved
+TCK000046,ORD0003452,CUST00114,2026-07-05,Live Chat,The colour looks different.,Quality,Positive,Escalated
+TCK000047,ORD0001661,CUST00321,2026-02-22,Email,The colour looks different.,Description Mismatch,Neutral,Resolved
+TCK000048,ORD0004332,CUST00065,2026-03-22,Email,The colour looks different.,Fit,Negative,Resolved
+TCK000049,ORD0000226,CUST01135,2026-07-29,Phone,The product looks different from the advertisement.,Fit,Positive,Pending
+TCK000050,ORD0004494,CUST01115,2026-10-13,Live Chat,The zip is difficult to close.,Colour,Neutral,Escalated
+TCK000051,ORD0004258,CUST01187,2026-04-27,Live Chat,The bag is smaller than expected.,Size,Neutral,Pending
+TCK000052,ORD0004916,CUST01104,2026-01-14,Phone,The bag is smaller than expected.,Description Mismatch,Neutral,Pending
+TCK000053,ORD0002375,CUST01121,2026-11-16,Live Chat,The colour looks different.,Size,Neutral,Resolved
+TCK000054,ORD0002528,CUST01310,2026-05-22,Email,The product looks different from the advertisement.,Quality,Positive,Resolved
+TCK000055,ORD0001817,CUST00004,2026-11-16,Live Chat,My laptop does not fit properly.,Description Mismatch,Positive,Resolved
+TCK000056,ORD0000225,CUST01246,2025-12-14,WhatsApp,The colour looks different.,Quality,Neutral,Resolved
+TCK000057,ORD0001034,CUST01183,2026-02-03,Phone,The bag is smaller than expected.,Colour,Positive,Pending
+TCK000058,ORD0000789,CUST01286,2025-12-14,WhatsApp,The colour looks different.,Colour,Neutral,Escalated
+TCK000059,ORD0001718,CUST01382,2026-09-17,Live Chat,The zip is difficult to close.,Size,Neutral,Resolved
+TCK000060,ORD0003724,CUST00031,2026-07-07,Live Chat,The colour looks different.,Fit,Negative,Resolved
+TCK000061,ORD0000402,CUST01370,2026-10-07,Email,The product looks different from the advertisement.,Quality,Negative,Escalated
+TCK000062,ORD0003570,CUST00412,2026-05-23,Phone,The zip is difficult to close.,Description Mismatch,Negative,Escalated
+TCK000063,ORD0004793,CUST01346,2026-02-07,Phone,My laptop does not fit properly.,Description Mismatch,Positive,Resolved
+TCK000064,ORD0003767,CUST01471,2026-09-13,Live Chat,The product looks different from the advertisement.,Fit,Neutral,Resolved
+TCK000065,ORD0000564,CUST00875,2026-11-21,WhatsApp,My laptop does not fit properly.,Description Mismatch,Positive,Pending
+TCK000066,ORD0002704,CUST00746,2026-12-01,WhatsApp,The colour looks different.,Fit,Negative,Resolved
+TCK000067,ORD0001741,CUST00438,2026-01-31,WhatsApp,My laptop does not fit properly.,Fit,Positive,Resolved
+TCK000068,ORD0003452,CUST00114,2026-06-15,Email,My laptop does not fit properly.,Size,Negative,Pending
+TCK000069,ORD0000960,CUST00307,2026-03-20,WhatsApp,The bag is smaller than expected.,Description Mismatch,Positive,Escalated
+TCK000070,ORD0000624,CUST00436,2026-09-29,Live Chat,The product looks different from the advertisement.,Quality,Neutral,Pending
+TCK000071,ORD0001359,CUST01307,2026-10-10,Phone,The zip is difficult to close.,Size,Neutral,Escalated
+TCK000072,ORD0001798,CUST01013,2026-08-29,Email,The colour looks different.,Size,Positive,Resolved
+TCK000073,ORD0004728,CUST01302,2026-09-08,WhatsApp,My laptop does not fit properly.,Description Mismatch,Negative,Pending
+TCK000074,ORD0003379,CUST00428,2026-01-18,Phone,My laptop does not fit properly.,Colour,Neutral,Escalated
+TCK000075,ORD0002471,CUST00973,2025-12-15,Live Chat,The bag is smaller than expected.,Quality,Positive,Pending
+TCK000076,ORD0002755,CUST00942,2026-07-17,Live Chat,The colour looks different.,Quality,Positive,Pending
+TCK000077,ORD0003236,CUST00029,2026-09-22,WhatsApp,My laptop does not fit properly.,Fit,Negative,Pending
+TCK000078,ORD0002643,CUST00248,2026-02-20,Email,The product looks different from the advertisement.,Description Mismatch,Positive,Resolved
+TCK000079,ORD0001496,CUST00917,2026-01-19,Live Chat,The bag is smaller than expected.,Fit,Negative,Resolved
+TCK000080,ORD0000331,CUST00842,2026-02-04,Email,The colour looks different.,Fit,Positive,Escalated
+TCK000081,ORD0002648,CUST00116,2025-12-22,Email,My laptop does not fit properly.,Colour,Negative,Escalated
+TCK000082,ORD0000500,CUST00079,2026-06-20,Live Chat,The colour looks different.,Quality,Neutral,Pending
+TCK000083,ORD0004354,CUST00897,2026-08-09,WhatsApp,The bag is smaller than expected.,Description Mismatch,Neutral,Resolved
+TCK000084,ORD0000727,CUST01363,2026-10-10,Live Chat,The colour looks different.,Description Mismatch,Neutral,Escalated
+TCK000085,ORD0000058,CUST01139,2026-05-17,Live Chat,The zip is difficult to close.,Size,Neutral,Escalated
+TCK000086,ORD0003544,CUST00806,2026-04-21,Live Chat,The colour looks different.,Fit,Neutral,Resolved
+TCK000087,ORD0001693,CUST00403,2026-01-23,WhatsApp,The zip is difficult to close.,Colour,Negative,Resolved
+TCK000088,ORD0002070,CUST00987,2026-09-12,WhatsApp,My laptop does not fit properly.,Colour,Negative,Escalated
+TCK000089,ORD0003467,CUST01326,2026-10-30,Email,My laptop does not fit properly.,Colour,Negative,Escalated
+TCK000090,ORD0000938,CUST01042,2026-09-13,Phone,The colour looks different.,Description Mismatch,Positive,Resolved
+TCK000091,ORD0000823,CUST00198,2026-07-01,Phone,The product looks different from the advertisement.,Description Mismatch,Positive,Escalated
+TCK000092,ORD0003540,CUST00173,2026-05-20,WhatsApp,The bag is smaller than expected.,Fit,Negative,Escalated
+TCK000093,ORD0001174,CUST00875,2026-11-13,Phone,The colour looks different.,Description Mismatch,Negative,Resolved
+TCK000094,ORD0000940,CUST00983,2026-08-19,Email,My laptop does not fit properly.,Size,Negative,Pending
+TCK000095,ORD0002172,CUST01420,2026-01-08,Live Chat,The colour looks different.,Description Mismatch,Neutral,Pending
+TCK000096,ORD0002094,CUST00757,2026-08-11,Email,The bag is smaller than expected.,Colour,Negative,Resolved
+TCK000097,ORD0003880,CUST00391,2026-08-21,Email,The zip is difficult to close.,Fit,Neutral,Escalated
+TCK000098,ORD0001913,CUST00857,2026-04-25,Live Chat,The bag is smaller than expected.,Quality,Negative,Resolved
+TCK000099,ORD0002888,CUST01215,2025-12-25,Phone,My laptop does not fit properly.,Quality,Neutral,Escalated
+TCK000100,ORD0001894,CUST00943,2026-03-31,Phone,My laptop does not fit properly.,Size,Neutral,Escalated
+TCK000101,ORD0001455,CUST01303,2026-07-14,Email,The bag is smaller than expected.,Quality,Negative,Pending
+TCK000102,ORD0004631,CUST00657,2026-09-24,WhatsApp,The bag is smaller than expected.,Quality,Positive,Escalated
+TCK000103,ORD0004042,CUST00456,2026-01-11,Phone,The product looks different from the advertisement.,Fit,Negative,Pending
+TCK000104,ORD0003986,CUST01091,2026-06-10,WhatsApp,The product looks different from the advertisement.,Description Mismatch,Neutral,Resolved
+TCK000105,ORD0004735,CUST00783,2026-09-29,Phone,The bag is smaller than expected.,Fit,Positive,Pending
+TCK000106,ORD0002939,CUST01323,2026-10-17,WhatsApp,The colour looks different.,Quality,Neutral,Pending
+TCK000107,ORD0004650,CUST00435,2026-04-16,Phone,The product looks different from the advertisement.,Quality,Positive,Escalated
+TCK000108,ORD0004827,CUST00503,2026-08-28,Email,The colour looks different.,Colour,Negative,Resolved
+TCK000109,ORD0000843,CUST00095,2026-07-05,Phone,The product looks different from the advertisement.,Fit,Negative,Pending
+TCK000110,ORD0000947,CUST00321,2026-08-26,Live Chat,My laptop does not fit properly.,Colour,Negative,Pending
+TCK000111,ORD0001146,CUST00056,2025-12-23,Phone,The product looks different from the advertisement.,Description Mismatch,Neutral,Escalated
+TCK000112,ORD0003813,CUST00862,2026-03-16,Phone,The product looks different from the advertisement.,Quality,Neutral,Escalated
+TCK000113,ORD0004858,CUST01194,2025-12-13,Email,My laptop does not fit properly.,Quality,Positive,Resolved
+TCK000114,ORD0002797,CUST01167,2026-06-28,Email,The zip is difficult to close.,Fit,Neutral,Resolved
+TCK000115,ORD0001692,CUST00095,2026-01-23,WhatsApp,The zip is difficult to close.,Description Mismatch,Positive,Escalated
+TCK000116,ORD0000778,CUST00849,2026-10-11,Live Chat,My laptop does not fit properly.,Colour,Positive,Pending
+TCK000117,ORD0004593,CUST00235,2026-08-15,WhatsApp,The product looks different from the advertisement.,Size,Neutral,Resolved
+TCK000118,ORD0000120,CUST00889,2026-04-30,WhatsApp,My laptop does not fit properly.,Fit,Negative,Pending
+TCK000119,ORD0003903,CUST00270,2026-02-25,Phone,The zip is difficult to close.,Fit,Negative,Escalated
+TCK000120,ORD0001672,CUST00721,2026-03-10,Email,The zip is difficult to close.,Description Mismatch,Neutral,Escalated
+TCK000121,ORD0001080,CUST01096,2026-04-07,Email,The product looks different from the advertisement.,Size,Neutral,Pending
+TCK000122,ORD0000883,CUST00825,2025-12-27,Email,The product looks different from the advertisement.,Colour,Negative,Resolved
+TCK000123,ORD0004026,CUST01090,2026-05-27,Email,The bag is smaller than expected.,Fit,Negative,Resolved
+TCK000124,ORD0003280,CUST00320,2026-07-12,WhatsApp,The colour looks different.,Colour,Negative,Resolved
+TCK000125,ORD0000151,CUST00330,2026-05-24,Phone,My laptop does not fit properly.,Size,Negative,Escalated
+TCK000126,ORD0001242,CUST00040,2026-04-01,Live Chat,The zip is difficult to close.,Size,Positive,Pending
+TCK000127,ORD0002747,CUST00990,2026-10-19,Email,The bag is smaller than expected.,Fit,Positive,Pending
+TCK000128,ORD0001001,CUST00014,2026-02-19,Live Chat,The zip is difficult to close.,Size,Neutral,Resolved
+TCK000129,ORD0003182,CUST00333,2025-12-21,Live Chat,The product looks different from the advertisement.,Quality,Negative,Escalated
+TCK000130,ORD0004720,CUST00306,2026-11-14,Phone,My laptop does not fit properly.,Quality,Positive,Pending
+TCK000131,ORD0002391,CUST00551,2026-04-13,Live Chat,The zip is difficult to close.,Fit,Negative,Pending
+TCK000132,ORD0001771,CUST00219,2026-04-29,Live Chat,The zip is difficult to close.,Description Mismatch,Negative,Pending
+TCK000133,ORD0001843,CUST00988,2026-08-18,Live Chat,The colour looks different.,Description Mismatch,Neutral,Pending
+TCK000134,ORD0001333,CUST00010,2026-01-10,Live Chat,The zip is difficult to close.,Description Mismatch,Positive,Resolved
+TCK000135,ORD0004311,CUST00922,2026-03-28,Live Chat,The product looks different from the advertisement.,Size,Negative,Pending
+TCK000136,ORD0003731,CUST00787,2026-06-06,Phone,The bag is smaller than expected.,Quality,Negative,Pending
+TCK000137,ORD0001843,CUST00988,2026-09-01,WhatsApp,My laptop does not fit properly.,Fit,Neutral,Escalated
+TCK000138,ORD0003683,CUST00514,2026-03-21,WhatsApp,My laptop does not fit properly.,Fit,Positive,Pending
+TCK000139,ORD0004314,CUST00620,2026-08-18,WhatsApp,The zip is difficult to close.,Description Mismatch,Negative,Escalated
+TCK000140,ORD0002734,CUST00000,2026-08-29,WhatsApp,The bag is smaller than expected.,Description Mismatch,Neutral,Escalated
+TCK000141,ORD0001106,CUST01468,2026-08-15,Phone,The product looks different from the advertisement.,Size,Neutral,Pending
+TCK000142,ORD0000052,CUST00433,2026-07-17,Email,The zip is difficult to close.,Fit,Positive,Resolved
+TCK000143,ORD0000012,CUST00517,2026-04-17,Phone,The colour looks different.,Fit,Neutral,Escalated
+TCK000144,ORD0000690,CUST00915,2026-01-24,WhatsApp,The product looks different from the advertisement.,Size,Negative,Resolved
+TCK000145,ORD0003427,CUST00731,2026-10-06,WhatsApp,The product looks different from the advertisement.,Size,Neutral,Pending
+TCK000146,ORD0000745,CUST00328,2026-04-15,WhatsApp,The colour looks different.,Description Mismatch,Positive,Pending
+TCK000147,ORD0004584,CUST00134,2026-04-28,Email,The colour looks different.,Size,Negative,Escalated
+TCK000148,ORD0000950,CUST00246,2026-04-11,Live Chat,The product looks different from the advertisement.,Description Mismatch,Negative,Pending
+TCK000149,ORD0003462,CUST00944,2026-08-23,Phone,The zip is difficult to close.,Description Mismatch,Negative,Escalated
+TCK000150,ORD0001695,CUST00892,2026-09-16,Live Chat,My laptop does not fit properly.,Colour,Positive,Pending
+TCK000151,ORD0002187,CUST01206,2025-12-27,Live Chat,My laptop does not fit properly.,Description Mismatch,Neutral,Escalated
+TCK000152,ORD0000674,CUST00735,2026-10-23,Phone,My laptop does not fit properly.,Description Mismatch,Positive,Resolved
+TCK000153,ORD0001288,CUST00661,2026-08-29,Email,The zip is difficult to close.,Description Mismatch,Negative,Pending
+TCK000154,ORD0004895,CUST00045,2026-02-02,Phone,The zip is difficult to close.,Fit,Neutral,Pending
+TCK000155,ORD0000432,CUST01143,2026-10-02,Email,The zip is difficult to close.,Fit,Positive,Pending
+TCK000156,ORD0000506,CUST00324,2026-11-19,Email,My laptop does not fit properly.,Size,Neutral,Pending
+TCK000157,ORD0004456,CUST00296,2026-08-16,WhatsApp,The bag is smaller than expected.,Fit,Negative,Pending
+TCK000158,ORD0003019,CUST01116,2025-12-15,Live Chat,The zip is difficult to close.,Quality,Positive,Resolved
+TCK000159,ORD0003168,CUST01403,2026-10-08,Phone,The colour looks different.,Quality,Negative,Escalated
+TCK000160,ORD0003233,CUST01000,2026-09-04,Live Chat,The product looks different from the advertisement.,Description Mismatch,Neutral,Pending
+TCK000161,ORD0001278,CUST00725,2026-07-23,Live Chat,The bag is smaller than expected.,Fit,Positive,Resolved
+TCK000162,ORD0004774,CUST01432,2026-01-21,Live Chat,The bag is smaller than expected.,Colour,Neutral,Resolved
+TCK000163,ORD0000778,CUST00849,2026-10-06,WhatsApp,My laptop does not fit properly.,Fit,Positive,Escalated
+TCK000164,ORD0001759,CUST01317,2026-06-13,WhatsApp,The zip is difficult to close.,Quality,Negative,Pending
+TCK000165,ORD0003966,CUST00296,2026-10-24,WhatsApp,The colour looks different.,Fit,Neutral,Resolved
+TCK000166,ORD0001841,CUST01448,2026-09-29,Email,The colour looks different.,Size,Negative,Escalated
+TCK000167,ORD0003008,CUST00510,2026-08-28,Live Chat,The colour looks different.,Size,Negative,Resolved
+TCK000168,ORD0000961,CUST00734,2026-11-28,Email,The bag is smaller than expected.,Colour,Positive,Resolved
+TCK000169,ORD0003391,CUST01479,2026-04-14,Phone,The colour looks different.,Colour,Positive,Pending
+TCK000170,ORD0001094,CUST00257,2026-12-05,Email,The zip is difficult to close.,Fit,Negative,Pending
+TCK000171,ORD0004202,CUST00145,2026-11-18,Live Chat,My laptop does not fit properly.,Description Mismatch,Neutral,Pending
+TCK000172,ORD0003066,CUST00311,2026-03-21,Email,The zip is difficult to close.,Size,Positive,Pending
+TCK000173,ORD0003333,CUST01245,2026-01-11,Email,The bag is smaller than expected.,Quality,Negative,Escalated
+TCK000174,ORD0001782,CUST01192,2026-06-01,WhatsApp,The zip is difficult to close.,Size,Neutral,Resolved
+TCK000175,ORD0000553,CUST00340,2026-03-24,Phone,The product looks different from the advertisement.,Size,Negative,Resolved
+TCK000176,ORD0001856,CUST01315,2026-01-11,Email,The zip is difficult to close.,Colour,Neutral,Escalated
+TCK000177,ORD0004744,CUST01360,2026-10-12,Phone,The zip is difficult to close.,Fit,Negative,Pending
+TCK000178,ORD0004455,CUST00421,2026-02-19,WhatsApp,The bag is smaller than expected.,Fit,Positive,Resolved
+TCK000179,ORD0000254,CUST01367,2026-09-07,WhatsApp,The zip is difficult to close.,Description Mismatch,Neutral,Resolved
+TCK000180,ORD0001258,CUST00343,2026-08-13,Phone,The zip is difficult to close.,Fit,Negative,Resolved
+TCK000181,ORD0004643,CUST01093,2026-09-22,WhatsApp,The product looks different from the advertisement.,Fit,Positive,Pending
+TCK000182,ORD0003005,CUST01148,2026-01-27,Live Chat,My laptop does not fit properly.,Quality,Negative,Escalated
+TCK000183,ORD0004202,CUST00145,2026-11-18,Live Chat,The product looks different from the advertisement.,Description Mismatch,Positive,Escalated
+TCK000184,ORD0004859,CUST00691,2026-04-21,WhatsApp,The bag is smaller than expected.,Fit,Negative,Escalated
+TCK000185,ORD0003263,CUST00593,2026-01-07,Phone,The product looks different from the advertisement.,Size,Neutral,Pending
+TCK000186,ORD0004575,CUST00532,2026-04-23,Live Chat,The bag is smaller than expected.,Colour,Positive,Pending
+TCK000187,ORD0004176,CUST00159,2026-08-25,Live Chat,My laptop does not fit properly.,Quality,Negative,Escalated
+TCK000188,ORD0001907,CUST00065,2026-09-27,Phone,The colour looks different.,Size,Negative,Escalated
+TCK000189,ORD0001596,CUST00864,2026-07-21,Email,The product looks different from the advertisement.,Description Mismatch,Positive,Pending
+TCK000190,ORD0002894,CUST01405,2026-04-25,Email,The product looks different from the advertisement.,Fit,Neutral,Pending
+TCK000191,ORD0001595,CUST01268,2026-07-20,WhatsApp,The zip is difficult to close.,Colour,Negative,Pending
+TCK000192,ORD0002439,CUST00814,2026-11-03,WhatsApp,The zip is difficult to close.,Size,Negative,Escalated
+TCK000193,ORD0000588,CUST00781,2026-05-30,WhatsApp,The bag is smaller than expected.,Colour,Negative,Pending
+TCK000194,ORD0004686,CUST00664,2026-08-30,Phone,The colour looks different.,Size,Negative,Resolved
+TCK000195,ORD0003065,CUST00348,2026-05-20,Live Chat,The product looks different from the advertisement.,Colour,Positive,Escalated
+TCK000196,ORD0000952,CUST00525,2026-01-15,WhatsApp,My laptop does not fit properly.,Description Mismatch,Neutral,Resolved
+TCK000197,ORD0000982,CUST00514,2026-07-28,Live Chat,The colour looks different.,Colour,Neutral,Escalated
+TCK000198,ORD0002013,CUST00142,2026-06-01,WhatsApp,My laptop does not fit properly.,Colour,Negative,Pending
+TCK000199,ORD0000304,CUST01259,2026-09-17,Phone,The product looks different from the advertisement.,Quality,Negative,Pending
+TCK000200,ORD0001553,CUST01414,2026-02-03,Email,The bag is smaller than expected.,Description Mismatch,Negative,Escalated
+TCK000201,ORD0003597,CUST00677,2026-08-04,Email,The product looks different from the advertisement.,Fit,Positive,Escalated
+TCK000202,ORD0003084,CUST01006,2026-09-21,WhatsApp,The product looks different from the advertisement.,Size,Positive,Resolved
+TCK000203,ORD0001870,CUST00875,2026-01-04,Live Chat,The bag is smaller than expected.,Description Mismatch,Neutral,Escalated
+TCK000204,ORD0000095,CUST00648,2026-08-05,WhatsApp,The product looks different from the advertisement.,Fit,Negative,Resolved
+TCK000205,ORD0004300,CUST01071,2026-01-22,Phone,The colour looks different.,Fit,Neutral,Pending
+TCK000206,ORD0002055,CUST01015,2026-10-30,Phone,The bag is smaller than expected.,Size,Neutral,Pending
+TCK000207,ORD0002860,CUST00376,2026-06-14,Email,The zip is difficult to close.,Size,Neutral,Pending
+TCK000208,ORD0002675,CUST00761,2026-03-05,Phone,The zip is difficult to close.,Colour,Positive,Escalated
+TCK000209,ORD0002214,CUST00720,2026-11-15,Phone,The bag is smaller than expected.,Size,Neutral,Pending
+TCK000210,ORD0003349,CUST00514,2026-06-27,Live Chat,The zip is difficult to close.,Fit,Neutral,Resolved
+TCK000211,ORD0001096,CUST01221,2026-07-10,WhatsApp,My laptop does not fit properly.,Fit,Positive,Resolved
+TCK000212,ORD0004948,CUST00124,2026-11-13,Email,The colour looks different.,Description Mismatch,Positive,Resolved
+TCK000213,ORD0000097,CUST00489,2026-05-29,WhatsApp,The colour looks different.,Fit,Neutral,Resolved
+TCK000214,ORD0000631,CUST00287,2025-12-30,WhatsApp,The colour looks different.,Colour,Positive,Escalated
+TCK000215,ORD0004969,CUST01383,2025-12-30,Live Chat,The bag is smaller than expected.,Quality,Neutral,Pending
+TCK000216,ORD0001282,CUST01014,2026-04-30,WhatsApp,The colour looks different.,Colour,Negative,Resolved
+TCK000217,ORD0000894,CUST00916,2026-12-01,WhatsApp,The bag is smaller than expected.,Description Mismatch,Negative,Pending
+TCK000218,ORD0004288,CUST00777,2026-09-03,WhatsApp,My laptop does not fit properly.,Size,Negative,Resolved
+TCK000219,ORD0000721,CUST00999,2026-08-10,Phone,The bag is smaller than expected.,Size,Negative,Resolved
+TCK000220,ORD0003530,CUST00692,2026-07-04,Live Chat,The product looks different from the advertisement.,Colour,Negative,Escalated
+TCK000221,ORD0002834,CUST00697,2026-06-16,Email,The colour looks different.,Colour,Negative,Pending
+TCK000222,ORD0002689,CUST00464,2026-02-24,Live Chat,The zip is difficult to close.,Size,Negative,Pending
+TCK000223,ORD0002831,CUST00930,2026-07-17,WhatsApp,The product looks different from the advertisement.,Fit,Neutral,Resolved
+TCK000224,ORD0002268,CUST00236,2026-03-03,WhatsApp,The colour looks different.,Size,Negative,Pending
+TCK000225,ORD0000497,CUST00532,2026-02-18,Phone,The bag is smaller than expected.,Fit,Neutral,Escalated
+TCK000226,ORD0002292,CUST01357,2026-05-09,Live Chat,The colour looks different.,Size,Neutral,Pending
+TCK000227,ORD0000317,CUST00090,2026-02-13,WhatsApp,The product looks different from the advertisement.,Size,Neutral,Escalated
+TCK000228,ORD0000842,CUST00366,2026-09-27,Live Chat,The product looks different from the advertisement.,Colour,Positive,Resolved
+TCK000229,ORD0002260,CUST01299,2026-10-02,Phone,The colour looks different.,Description Mismatch,Neutral,Pending
+TCK000230,ORD0000215,CUST00899,2026-03-07,Phone,The zip is difficult to close.,Description Mismatch,Neutral,Resolved
+TCK000231,ORD0003601,CUST00155,2026-08-22,WhatsApp,My laptop does not fit properly.,Fit,Positive,Escalated
+TCK000232,ORD0002287,CUST01272,2026-04-06,Phone,My laptop does not fit properly.,Fit,Neutral,Resolved
+TCK000233,ORD0000933,CUST01426,2026-02-09,Live Chat,The product looks different from the advertisement.,Fit,Neutral,Escalated
+TCK000234,ORD0002209,CUST01018,2026-11-14,Email,The product looks different from the advertisement.,Size,Positive,Pending
+TCK000235,ORD0004264,CUST00296,2025-12-26,Live Chat,The zip is difficult to close.,Colour,Positive,Pending
+TCK000236,ORD0003416,CUST01138,2026-09-25,Phone,The zip is difficult to close.,Colour,Neutral,Escalated
+TCK000237,ORD0001919,CUST01482,2026-06-04,Email,The bag is smaller than expected.,Fit,Neutral,Pending
+TCK000238,ORD0004137,CUST00504,2026-02-02,WhatsApp,The colour looks different.,Colour,Negative,Resolved
+TCK000239,ORD0002928,CUST01031,2026-06-14,Email,The product looks different from the advertisement.,Quality,Negative,Resolved
+TCK000240,ORD0001853,CUST00258,2026-02-04,WhatsApp,The colour looks different.,Description Mismatch,Neutral,Pending
+TCK000241,ORD0003924,CUST01111,2026-07-27,Live Chat,The product looks different from the advertisement.,Colour,Negative,Escalated
+TCK000242,ORD0002355,CUST00353,2026-08-11,Live Chat,The bag is smaller than expected.,Quality,Neutral,Escalated
+TCK000243,ORD0003403,CUST00371,2026-10-26,Live Chat,The bag is smaller than expected.,Quality,Negative,Pending
+TCK000244,ORD0002411,CUST01260,2026-07-21,Live Chat,The colour looks different.,Description Mismatch,Neutral,Resolved
+TCK000245,ORD0001023,CUST00779,2026-05-29,Phone,The colour looks different.,Colour,Positive,Resolved
+TCK000246,ORD0001326,CUST00862,2026-07-12,Email,The bag is smaller than expected.,Size,Negative,Escalated
+TCK000247,ORD0002426,CUST00778,2026-05-22,Live Chat,My laptop does not fit properly.,Description Mismatch,Positive,Pending
+TCK000248,ORD0003668,CUST01204,2026-01-07,Phone,The zip is difficult to close.,Description Mismatch,Negative,Resolved
+TCK000249,ORD0001718,CUST01382,2026-09-10,Live Chat,The colour looks different.,Fit,Positive,Escalated
+TCK000250,ORD0003725,CUST00454,2026-08-24,Email,The colour looks different.,Description Mismatch,Negative,Escalated
+TCK000251,ORD0002654,CUST01344,2026-05-27,Phone,The product looks different from the advertisement.,Description Mismatch,Negative,Pending
+TCK000252,ORD0003916,CUST01459,2026-07-11,Live Chat,The product looks different from the advertisement.,Fit,Negative,Pending
+TCK000253,ORD0002365,CUST00905,2026-06-26,Phone,The product looks different from the advertisement.,Fit,Positive,Escalated
+TCK000254,ORD0001948,CUST00218,2026-05-26,WhatsApp,The zip is difficult to close.,Quality,Positive,Escalated
+TCK000255,ORD0001224,CUST00435,2026-08-10,WhatsApp,The colour looks different.,Description Mismatch,Negative,Escalated
+TCK000256,ORD0001324,CUST01152,2026-02-15,WhatsApp,The colour looks different.,Size,Neutral,Pending
+TCK000257,ORD0004054,CUST00815,2026-11-17,Phone,The product looks different from the advertisement.,Colour,Neutral,Pending
+TCK000258,ORD0000396,CUST01002,2026-06-24,WhatsApp,The product looks different from the advertisement.,Fit,Neutral,Pending
+TCK000259,ORD0000697,CUST00577,2026-09-08,Live Chat,The zip is difficult to close.,Size,Positive,Pending
+TCK000260,ORD0001478,CUST01200,2026-06-15,WhatsApp,The zip is difficult to close.,Size,Positive,Escalated
+TCK000261,ORD0001812,CUST01310,2026-08-31,WhatsApp,My laptop does not fit properly.,Colour,Negative,Resolved
+TCK000262,ORD0000620,CUST00517,2026-04-09,Phone,My laptop does not fit properly.,Colour,Negative,Pending
+TCK000263,ORD0000830,CUST01261,2026-05-06,WhatsApp,The zip is difficult to close.,Colour,Positive,Escalated
+TCK000264,ORD0000704,CUST00362,2026-12-06,Phone,The bag is smaller than expected.,Description Mismatch,Positive,Pending
+TCK000265,ORD0003699,CUST00213,2026-06-20,Live Chat,The product looks different from the advertisement.,Colour,Neutral,Pending
+TCK000266,ORD0001270,CUST00827,2026-09-09,Email,The colour looks different.,Fit,Positive,Pending
+TCK000267,ORD0004258,CUST01187,2026-04-20,Live Chat,The product looks different from the advertisement.,Description Mismatch,Neutral,Pending
+TCK000268,ORD0001113,CUST00909,2026-09-16,WhatsApp,The product looks different from the advertisement.,Size,Positive,Escalated
+TCK000269,ORD0000323,CUST00257,2025-12-02,Email,The product looks different from the advertisement.,Colour,Negative,Pending
+TCK000270,ORD0001971,CUST00459,2026-10-24,Live Chat,The zip is difficult to close.,Colour,Negative,Escalated
+TCK000271,ORD0001631,CUST00677,2026-09-25,Email,The product looks different from the advertisement.,Description Mismatch,Negative,Pending
+TCK000272,ORD0003770,CUST00389,2026-11-03,Email,The colour looks different.,Description Mismatch,Negative,Resolved
+TCK000273,ORD0003467,CUST01326,2026-10-24,Phone,The product looks different from the advertisement.,Size,Positive,Resolved
+TCK000274,ORD0000312,CUST00710,2026-01-21,Live Chat,The colour looks different.,Size,Neutral,Resolved
+TCK000275,ORD0004544,CUST00149,2026-04-09,Live Chat,The colour looks different.,Size,Positive,Resolved
+TCK000276,ORD0001346,CUST00449,2026-10-19,Phone,The bag is smaller than expected.,Description Mismatch,Neutral,Escalated
+TCK000277,ORD0004430,CUST01337,2026-03-20,WhatsApp,The zip is difficult to close.,Colour,Negative,Escalated
+TCK000278,ORD0001786,CUST00757,2026-03-03,Phone,The product looks different from the advertisement.,Colour,Positive,Pending
+TCK000279,ORD0002041,CUST01025,2026-09-19,Phone,My laptop does not fit properly.,Fit,Negative,Escalated
+TCK000280,ORD0004333,CUST01110,2026-11-07,WhatsApp,The bag is smaller than expected.,Size,Neutral,Escalated
+TCK000281,ORD0002887,CUST00760,2026-05-06,Email,The colour looks different.,Colour,Positive,Escalated
+TCK000282,ORD0004985,CUST00076,2026-01-17,Live Chat,The zip is difficult to close.,Fit,Negative,Escalated
+TCK000283,ORD0001990,CUST00386,2026-08-21,WhatsApp,My laptop does not fit properly.,Description Mismatch,Positive,Resolved
+TCK000284,ORD0001562,CUST00394,2026-03-25,Email,My laptop does not fit properly.,Fit,Negative,Pending
+TCK000285,ORD0001926,CUST01027,2026-09-25,WhatsApp,The colour looks different.,Description Mismatch,Positive,Pending
+TCK000286,ORD0002300,CUST01134,2026-12-03,Email,The colour looks different.,Description Mismatch,Positive,Pending
+TCK000287,ORD0002745,CUST00295,2026-10-26,WhatsApp,The bag is smaller than expected.,Colour,Negative,Escalated
+TCK000288,ORD0001259,CUST01446,2026-11-23,Email,My laptop does not fit properly.,Fit,Positive,Escalated
+TCK000289,ORD0000601,CUST00946,2026-10-24,Live Chat,The colour looks different.,Size,Neutral,Resolved
+TCK000290,ORD0004899,CUST00951,2025-12-15,WhatsApp,The product looks different from the advertisement.,Size,Neutral,Resolved
+TCK000291,ORD0002844,CUST00393,2026-01-25,Phone,My laptop does not fit properly.,Size,Neutral,Escalated
+TCK000292,ORD0003564,CUST01062,2026-01-02,Phone,The product looks different from the advertisement.,Quality,Neutral,Resolved
+TCK000293,ORD0001147,CUST01464,2026-04-26,Email,The bag is smaller than expected.,Quality,Negative,Escalated
+TCK000294,ORD0000995,CUST00594,2026-06-08,WhatsApp,My laptop does not fit properly.,Fit,Negative,Resolved
+TCK000295,ORD0001971,CUST00459,2026-11-01,Live Chat,The product looks different from the advertisement.,Colour,Negative,Pending
+TCK000296,ORD0002603,CUST00563,2026-04-04,Live Chat,My laptop does not fit properly.,Fit,Positive,Escalated
+TCK000297,ORD0000497,CUST00532,2026-02-10,Live Chat,My laptop does not fit properly.,Description Mismatch,Positive,Escalated
+TCK000298,ORD0002932,CUST00911,2026-08-31,WhatsApp,The colour looks different.,Colour,Neutral,Pending
+TCK000299,ORD0000083,CUST01499,2026-10-14,Live Chat,The product looks different from the advertisement.,Colour,Neutral,Escalated
+TCK000300,ORD0003637,CUST00010,2026-01-02,Phone,The product looks different from the advertisement.,Size,Neutral,Escalated
+TCK000301,ORD0001361,CUST01389,2026-10-12,Email,My laptop does not fit properly.,Quality,Positive,Escalated
+TCK000302,ORD0000381,CUST01229,2026-06-20,Email,The zip is difficult to close.,Colour,Neutral,Pending
+TCK000303,ORD0004109,CUST00159,2026-01-17,WhatsApp,The bag is smaller than expected.,Quality,Neutral,Resolved
+TCK000304,ORD0000429,CUST00402,2026-07-30,Email,The product looks different from the advertisement.,Description Mismatch,Negative,Escalated
+TCK000305,ORD0000300,CUST01075,2026-01-14,Phone,The product looks different from the advertisement.,Quality,Neutral,Escalated
+TCK000306,ORD0003160,CUST00084,2026-07-05,WhatsApp,The colour looks different.,Colour,Positive,Escalated
+TCK000307,ORD0003958,CUST01392,2026-08-09,Live Chat,My laptop does not fit properly.,Quality,Neutral,Resolved
+TCK000308,ORD0004494,CUST01115,2026-10-15,Phone,The bag is smaller than expected.,Colour,Neutral,Pending
+TCK000309,ORD0001373,CUST00315,2026-05-06,Live Chat,The colour looks different.,Size,Neutral,Resolved
+TCK000310,ORD0002361,CUST01185,2026-01-21,Live Chat,The colour looks different.,Fit,Neutral,Escalated
+TCK000311,ORD0003126,CUST01097,2026-08-20,WhatsApp,My laptop does not fit properly.,Colour,Negative,Resolved
+TCK000312,ORD0001909,CUST00327,2026-06-01,Live Chat,The zip is difficult to close.,Size,Positive,Resolved
+TCK000313,ORD0000365,CUST00368,2026-02-22,Email,The bag is smaller than expected.,Size,Neutral,Resolved
+TCK000314,ORD0001782,CUST01192,2026-05-31,Live Chat,The colour looks different.,Colour,Neutral,Resolved
+TCK000315,ORD0001295,CUST01252,2026-02-01,Phone,The colour looks different.,Fit,Negative,Pending
+TCK000316,ORD0000954,CUST01379,2026-05-31,WhatsApp,My laptop does not fit properly.,Colour,Positive,Escalated
+TCK000317,ORD0004939,CUST01054,2026-09-04,WhatsApp,My laptop does not fit properly.,Quality,Positive,Resolved
+TCK000318,ORD0000504,CUST00085,2026-08-20,Live Chat,The bag is smaller than expected.,Quality,Positive,Pending
+TCK000319,ORD0004317,CUST01305,2025-12-15,WhatsApp,The zip is difficult to close.,Quality,Neutral,Resolved
+TCK000320,ORD0001488,CUST00680,2026-08-28,Live Chat,The bag is smaller than expected.,Description Mismatch,Neutral,Escalated
+TCK000321,ORD0004028,CUST00947,2026-05-06,WhatsApp,The product looks different from the advertisement.,Colour,Positive,Resolved
+TCK000322,ORD0000589,CUST01287,2026-05-06,Email,The bag is smaller than expected.,Fit,Negative,Resolved
+TCK000323,ORD0000411,CUST00309,2026-12-09,WhatsApp,The zip is difficult to close.,Description Mismatch,Neutral,Escalated
+TCK000324,ORD0000560,CUST00345,2026-03-12,Live Chat,The product looks different from the advertisement.,Quality,Neutral,Escalated
+TCK000325,ORD0001105,CUST00526,2026-05-29,Email,My laptop does not fit properly.,Quality,Neutral,Escalated
+TCK000326,ORD0002762,CUST01231,2026-03-15,Email,My laptop does not fit properly.,Size,Positive,Resolved
+TCK000327,ORD0002275,CUST01310,2026-01-12,Email,The colour looks different.,Description Mismatch,Negative,Escalated
+TCK000328,ORD0000867,CUST00935,2025-12-15,WhatsApp,My laptop does not fit properly.,Quality,Neutral,Escalated
+TCK000329,ORD0001268,CUST01012,2026-08-24,Phone,The zip is difficult to close.,Fit,Negative,Escalated
+TCK000330,ORD0002753,CUST01185,2026-09-11,Live Chat,The product looks different from the advertisement.,Size,Positive,Escalated
+TCK000331,ORD0004510,CUST00437,2026-05-27,Phone,The product looks different from the advertisement.,Size,Neutral,Resolved
+TCK000332,ORD0001298,CUST01400,2026-01-14,Email,The zip is difficult to close.,Quality,Positive,Resolved
+TCK000333,ORD0003862,CUST00829,2026-02-12,Email,The bag is smaller than expected.,Fit,Negative,Escalated
+TCK000334,ORD0004725,CUST00944,2026-12-02,Live Chat,The product looks different from the advertisement.,Size,Negative,Escalated
+TCK000335,ORD0000677,CUST00785,2026-05-14,Email,The product looks different from the advertisement.,Colour,Negative,Escalated
+TCK000336,ORD0003454,CUST00817,2026-05-17,WhatsApp,The product looks different from the advertisement.,Fit,Negative,Pending
+TCK000337,ORD0002661,CUST00239,2026-05-10,WhatsApp,The product looks different from the advertisement.,Colour,Negative,Escalated
+TCK000338,ORD0001836,CUST00990,2026-10-08,Email,The product looks different from the advertisement.,Quality,Negative,Pending
+TCK000339,ORD0003978,CUST00146,2026-11-11,WhatsApp,The product looks different from the advertisement.,Size,Negative,Resolved
+TCK000340,ORD0001537,CUST01343,2025-12-27,Live Chat,The zip is difficult to close.,Fit,Negative,Pending
+TCK000341,ORD0003117,CUST01195,2026-03-02,Email,My laptop does not fit properly.,Colour,Positive,Pending
+TCK000342,ORD0002423,CUST01027,2026-11-08,Live Chat,The colour looks different.,Colour,Positive,Escalated
+TCK000343,ORD0002311,CUST00345,2026-09-29,Phone,The product looks different from the advertisement.,Fit,Positive,Escalated
+TCK000344,ORD0003289,CUST01383,2026-05-16,Live Chat,The zip is difficult to close.,Quality,Negative,Pending
+TCK000345,ORD0001749,CUST01013,2026-02-24,Phone,The bag is smaller than expected.,Colour,Negative,Resolved
+TCK000346,ORD0001248,CUST01402,2026-05-16,Phone,The colour looks different.,Fit,Positive,Resolved
+TCK000347,ORD0003126,CUST01097,2026-09-05,WhatsApp,The zip is difficult to close.,Size,Positive,Resolved
+TCK000348,ORD0004001,CUST00656,2026-01-22,Email,The colour looks different.,Colour,Positive,Escalated
+TCK000349,ORD0000418,CUST00995,2026-11-30,Live Chat,My laptop does not fit properly.,Size,Positive,Escalated
+TCK000350,ORD0002937,CUST01232,2026-04-04,Email,The bag is smaller than expected.,Quality,Neutral,Escalated
+TCK000351,ORD0002478,CUST00122,2026-01-22,Email,The colour looks different.,Colour,Negative,Pending
+TCK000352,ORD0001760,CUST01452,2026-10-12,WhatsApp,My laptop does not fit properly.,Quality,Positive,Resolved
+TCK000353,ORD0002200,CUST01087,2026-09-01,WhatsApp,The zip is difficult to close.,Quality,Neutral,Resolved
+TCK000354,ORD0003435,CUST01306,2026-05-07,Phone,The product looks different from the advertisement.,Description Mismatch,Positive,Pending
+TCK000355,ORD0003543,CUST00922,2026-10-17,WhatsApp,The product looks different from the advertisement.,Quality,Positive,Resolved
+TCK000356,ORD0000985,CUST00748,2026-06-16,Phone,The colour looks different.,Fit,Negative,Escalated
+TCK000357,ORD0000409,CUST00427,2025-12-16,Email,The bag is smaller than expected.,Size,Neutral,Pending
+TCK000358,ORD0000164,CUST00301,2026-11-02,WhatsApp,The zip is difficult to close.,Quality,Negative,Pending
+TCK000359,ORD0002755,CUST00942,2026-07-02,Phone,The zip is difficult to close.,Fit,Positive,Resolved
+TCK000360,ORD0003665,CUST00305,2026-06-01,WhatsApp,The bag is smaller than expected.,Description Mismatch,Neutral,Resolved
+TCK000361,ORD0004328,CUST01110,2026-02-28,WhatsApp,My laptop does not fit properly.,Colour,Neutral,Escalated
+TCK000362,ORD0001073,CUST01375,2026-08-31,WhatsApp,The bag is smaller than expected.,Size,Positive,Escalated
+TCK000363,ORD0000083,CUST01499,2026-10-10,WhatsApp,My laptop does not fit properly.,Colour,Positive,Escalated
+TCK000364,ORD0002048,CUST00371,2026-06-12,Email,My laptop does not fit properly.,Colour,Positive,Resolved
+TCK000365,ORD0001522,CUST01439,2026-02-06,Live Chat,My laptop does not fit properly.,Quality,Positive,Pending
+TCK000366,ORD0001902,CUST01153,2026-10-30,WhatsApp,The bag is smaller than expected.,Description Mismatch,Negative,Resolved
+TCK000367,ORD0002502,CUST01030,2026-03-31,Email,The product looks different from the advertisement.,Description Mismatch,Neutral,Resolved
+TCK000368,ORD0003251,CUST00088,2026-07-11,Live Chat,My laptop does not fit properly.,Fit,Negative,Resolved
+TCK000369,ORD0000312,CUST00710,2026-01-09,Email,My laptop does not fit properly.,Size,Negative,Resolved
+TCK000370,ORD0000690,CUST00915,2026-01-28,Phone,My laptop does not fit properly.,Description Mismatch,Neutral,Resolved
+TCK000371,ORD0002310,CUST00880,2026-11-22,WhatsApp,The zip is difficult to close.,Colour,Positive,Pending
+TCK000372,ORD0001794,CUST01462,2026-09-11,Email,The bag is smaller than expected.,Quality,Positive,Resolved
+TCK000373,ORD0001299,CUST01199,2026-12-01,WhatsApp,The product looks different from the advertisement.,Fit,Neutral,Escalated
+TCK000374,ORD0002786,CUST01214,2026-11-24,Live Chat,The colour looks different.,Quality,Positive,Pending
+TCK000375,ORD0001805,CUST00893,2026-08-26,Email,The product looks different from the advertisement.,Fit,Negative,Resolved
+TCK000376,ORD0003645,CUST00954,2026-05-11,Email,The product looks different from the advertisement.,Size,Neutral,Escalated
+TCK000377,ORD0003938,CUST00965,2026-07-09,Email,The colour looks different.,Colour,Neutral,Resolved
+TCK000378,ORD0002773,CUST01131,2026-04-30,Phone,The product looks different from the advertisement.,Fit,Positive,Pending
+TCK000379,ORD0003902,CUST00391,2026-08-05,WhatsApp,The bag is smaller than expected.,Colour,Positive,Escalated
+TCK000380,ORD0001543,CUST00892,2026-01-15,WhatsApp,My laptop does not fit properly.,Size,Neutral,Resolved
+TCK000381,ORD0002124,CUST01205,2026-12-23,Email,The colour looks different.,Description Mismatch,Positive,Pending
+TCK000382,ORD0002744,CUST00538,2026-03-03,Email,The colour looks different.,Colour,Negative,Resolved
+TCK000383,ORD0000643,CUST00555,2026-06-10,Live Chat,The bag is smaller than expected.,Fit,Negative,Resolved
+TCK000384,ORD0001361,CUST01389,2026-10-16,Email,The zip is difficult to close.,Quality,Negative,Pending
+TCK000385,ORD0002867,CUST01349,2026-09-05,Email,The bag is smaller than expected.,Fit,Negative,Pending
+TCK000386,ORD0000976,CUST00744,2026-05-13,WhatsApp,The colour looks different.,Size,Neutral,Escalated
+TCK000387,ORD0001929,CUST00426,2026-09-25,Live Chat,The bag is smaller than expected.,Size,Neutral,Pending
+TCK000388,ORD0001752,CUST00646,2026-10-07,WhatsApp,The zip is difficult to close.,Colour,Neutral,Escalated
+TCK000389,ORD0001461,CUST00949,2026-10-23,Email,The bag is smaller than expected.,Description Mismatch,Negative,Pending
+TCK000390,ORD0001623,CUST01336,2026-11-02,Live Chat,The bag is smaller than expected.,Colour,Positive,Resolved
+TCK000391,ORD0003178,CUST00834,2026-11-01,Live Chat,The product looks different from the advertisement.,Quality,Negative,Escalated
+TCK000392,ORD0000604,CUST01385,2026-01-30,Live Chat,The zip is difficult to close.,Colour,Positive,Escalated
+TCK000393,ORD0001534,CUST00624,2026-08-09,Live Chat,The zip is difficult to close.,Size,Positive,Escalated
+TCK000394,ORD0004486,CUST00992,2026-11-08,WhatsApp,My laptop does not fit properly.,Fit,Neutral,Resolved
+TCK000395,ORD0000659,CUST01367,2025-12-24,Phone,The product looks different from the advertisement.,Size,Neutral,Resolved
+TCK000396,ORD0004415,CUST00489,2026-05-21,WhatsApp,The product looks different from the advertisement.,Fit,Negative,Pending
+TCK000397,ORD0004118,CUST00906,2026-03-06,Email,The zip is difficult to close.,Fit,Neutral,Escalated
+TCK000398,ORD0001208,CUST01107,2026-08-20,WhatsApp,The bag is smaller than expected.,Size,Negative,Pending
+TCK000399,ORD0004861,CUST00413,2026-02-10,Email,The colour looks different.,Quality,Neutral,Pending
+TCK000400,ORD0000394,CUST01256,2026-03-12,Email,My laptop does not fit properly.,Colour,Neutral,Resolved
+TCK000401,ORD0002208,CUST00739,2026-11-03,Live Chat,The zip is difficult to close.,Fit,Negative,Pending
+TCK000402,ORD0003694,CUST00517,2026-07-17,Email,The bag is smaller than expected.,Quality,Positive,Pending
+TCK000403,ORD0001273,CUST01132,2026-02-09,Email,The product looks different from the advertisement.,Size,Neutral,Pending
+TCK000404,ORD0000895,CUST00698,2026-02-24,Live Chat,The bag is smaller than expected.,Description Mismatch,Negative,Resolved
+TCK000405,ORD0001450,CUST00993,2026-02-18,WhatsApp,My laptop does not fit properly.,Fit,Positive,Pending
+TCK000406,ORD0002822,CUST00314,2026-06-01,Email,My laptop does not fit properly.,Description Mismatch,Neutral,Resolved
+TCK000407,ORD0000101,CUST01126,2026-11-25,Phone,The product looks different from the advertisement.,Quality,Neutral,Pending
+TCK000408,ORD0001879,CUST00155,2026-02-01,WhatsApp,The zip is difficult to close.,Size,Positive,Resolved
+TCK000409,ORD0004124,CUST00671,2026-03-26,WhatsApp,My laptop does not fit properly.,Size,Negative,Pending
+TCK000410,ORD0003356,CUST01073,2025-12-17,WhatsApp,My laptop does not fit properly.,Size,Positive,Pending
+TCK000411,ORD0001551,CUST01253,2026-07-23,Email,The colour looks different.,Fit,Positive,Pending
+TCK000412,ORD0004956,CUST00217,2025-12-12,Email,The zip is difficult to close.,Size,Positive,Escalated
+TCK000413,ORD0003077,CUST00307,2026-09-12,Phone,The bag is smaller than expected.,Description Mismatch,Negative,Pending
+TCK000414,ORD0004204,CUST01076,2026-11-16,Phone,The product looks different from the advertisement.,Size,Neutral,Escalated
+TCK000415,ORD0002276,CUST01324,2026-06-29,Phone,My laptop does not fit properly.,Quality,Neutral,Pending
+TCK000416,ORD0000218,CUST00294,2026-03-17,Phone,The product looks different from the advertisement.,Size,Negative,Pending
+TCK000417,ORD0004809,CUST00310,2025-12-26,Live Chat,The bag is smaller than expected.,Fit,Neutral,Pending
+TCK000418,ORD0004982,CUST00118,2026-08-07,Email,The colour looks different.,Quality,Neutral,Escalated
+TCK000419,ORD0003769,CUST00337,2026-05-01,WhatsApp,The zip is difficult to close.,Fit,Neutral,Resolved
+TCK000420,ORD0000402,CUST01370,2026-10-24,Email,The bag is smaller than expected.,Quality,Neutral,Resolved
+TCK000421,ORD0003381,CUST01160,2026-10-05,Email,The zip is difficult to close.,Colour,Positive,Resolved
+TCK000422,ORD0002660,CUST00239,2026-06-06,Phone,The zip is difficult to close.,Colour,Negative,Resolved
+TCK000423,ORD0004862,CUST00499,2026-09-10,WhatsApp,My laptop does not fit properly.,Description Mismatch,Negative,Pending
+TCK000424,ORD0001620,CUST00692,2026-08-24,Live Chat,The product looks different from the advertisement.,Quality,Neutral,Resolved
+TCK000425,ORD0000045,CUST00211,2026-11-30,Phone,The colour looks different.,Size,Positive,Resolved
+TCK000426,ORD0003342,CUST00577,2026-01-27,Live Chat,My laptop does not fit properly.,Quality,Positive,Pending
+TCK000427,ORD0002407,CUST01028,2026-02-24,Live Chat,The zip is difficult to close.,Fit,Positive,Resolved
+TCK000428,ORD0001439,CUST01307,2026-11-25,Phone,The colour looks different.,Colour,Negative,Pending
+TCK000429,ORD0003705,CUST00513,2026-06-07,Phone,My laptop does not fit properly.,Colour,Negative,Escalated
+TCK000430,ORD0000888,CUST01454,2026-10-25,WhatsApp,The bag is smaller than expected.,Colour,Negative,Escalated
+TCK000431,ORD0004081,CUST00387,2026-05-20,WhatsApp,My laptop does not fit properly.,Description Mismatch,Neutral,Escalated
+TCK000432,ORD0000783,CUST01136,2026-10-09,Phone,The bag is smaller than expected.,Size,Negative,Escalated
+TCK000433,ORD0003669,CUST01487,2026-07-31,WhatsApp,The colour looks different.,Size,Negative,Resolved
+TCK000434,ORD0003318,CUST00640,2026-10-04,WhatsApp,The product looks different from the advertisement.,Quality,Positive,Pending
+TCK000435,ORD0004301,CUST00517,2026-11-24,Phone,The bag is smaller than expected.,Size,Neutral,Escalated
+TCK000436,ORD0004449,CUST01451,2026-01-20,Phone,My laptop does not fit properly.,Description Mismatch,Positive,Escalated
+TCK000437,ORD0003625,CUST01446,2026-09-02,Live Chat,The zip is difficult to close.,Colour,Positive,Pending
+TCK000438,ORD0003265,CUST01325,2026-04-24,WhatsApp,The colour looks different.,Colour,Negative,Resolved
+TCK000439,ORD0002969,CUST00416,2026-08-18,Email,My laptop does not fit properly.,Description Mismatch,Neutral,Escalated
+TCK000440,ORD0000979,CUST00031,2026-06-02,Live Chat,The colour looks different.,Fit,Neutral,Pending
+TCK000441,ORD0002278,CUST01245,2026-05-07,Email,My laptop does not fit properly.,Quality,Negative,Pending
+TCK000442,ORD0001905,CUST00740,2026-07-19,Live Chat,The product looks different from the advertisement.,Description Mismatch,Neutral,Escalated
+TCK000443,ORD0004291,CUST00882,2026-07-14,Live Chat,My laptop does not fit properly.,Colour,Negative,Escalated
+TCK000444,ORD0000576,CUST00064,2026-09-21,Phone,The bag is smaller than expected.,Size,Neutral,Escalated
+TCK000445,ORD0003343,CUST00180,2026-06-15,Phone,The zip is difficult to close.,Description Mismatch,Negative,Pending
+TCK000446,ORD0002873,CUST00032,2026-03-10,Phone,The colour looks different.,Fit,Neutral,Escalated
+TCK000447,ORD0000875,CUST00146,2026-08-17,Live Chat,The product looks different from the advertisement.,Quality,Neutral,Pending
+TCK000448,ORD0002424,CUST00280,2026-07-24,WhatsApp,My laptop does not fit properly.,Colour,Neutral,Resolved
+TCK000449,ORD0002529,CUST00475,2026-11-21,Live Chat,The zip is difficult to close.,Quality,Neutral,Pending
+TCK000450,ORD0002570,CUST01442,2026-09-24,Live Chat,The bag is smaller than expected.,Description Mismatch,Positive,Escalated
+TCK000451,ORD0001494,CUST00423,2026-03-30,Phone,The product looks different from the advertisement.,Size,Negative,Escalated
+TCK000452,ORD0003026,CUST00147,2026-08-03,Email,My laptop does not fit properly.,Colour,Neutral,Pending
+TCK000453,ORD0002613,CUST00098,2026-04-27,Email,The colour looks different.,Size,Negative,Escalated
+TCK000454,ORD0004131,CUST01221,2026-03-06,Phone,My laptop does not fit properly.,Size,Neutral,Pending
+TCK000455,ORD0003261,CUST01444,2026-10-07,WhatsApp,My laptop does not fit properly.,Colour,Negative,Resolved
+TCK000456,ORD0003450,CUST00830,2026-07-23,Live Chat,My laptop does not fit properly.,Description Mismatch,Negative,Escalated
+TCK000457,ORD0004122,CUST00338,2026-08-19,Email,The zip is difficult to close.,Fit,Neutral,Pending
+TCK000458,ORD0002187,CUST01206,2025-12-27,WhatsApp,The colour looks different.,Colour,Positive,Escalated
+TCK000459,ORD0002884,CUST01186,2026-09-29,Email,The bag is smaller than expected.,Fit,Negative,Pending
+TCK000460,ORD0001995,CUST00211,2026-04-18,Email,The product looks different from the advertisement.,Fit,Neutral,Pending
+TCK000461,ORD0001900,CUST00251,2026-07-18,Email,The zip is difficult to close.,Quality,Negative,Escalated
+TCK000462,ORD0003131,CUST01428,2026-11-13,WhatsApp,The product looks different from the advertisement.,Description Mismatch,Neutral,Resolved
+TCK000463,ORD0004162,CUST00898,2026-09-10,Live Chat,The product looks different from the advertisement.,Description Mismatch,Negative,Pending
+TCK000464,ORD0000881,CUST01113,2026-01-17,WhatsApp,The bag is smaller than expected.,Quality,Neutral,Resolved
+TCK000465,ORD0000916,CUST00535,2026-11-03,Phone,My laptop does not fit properly.,Description Mismatch,Negative,Resolved
+TCK000466,ORD0002399,CUST00160,2026-02-20,Phone,The colour looks different.,Size,Neutral,Pending
+TCK000467,ORD0003460,CUST00872,2026-05-21,Phone,The colour looks different.,Size,Neutral,Pending
+TCK000468,ORD0001503,CUST00452,2026-05-20,Phone,The product looks different from the advertisement.,Quality,Positive,Escalated
+TCK000469,ORD0002611,CUST00440,2026-03-29,Live Chat,The bag is smaller than expected.,Colour,Neutral,Resolved
+TCK000470,ORD0003380,CUST00633,2025-12-16,Phone,My laptop does not fit properly.,Description Mismatch,Negative,Pending
+TCK000471,ORD0002142,CUST00652,2026-02-06,Live Chat,The product looks different from the advertisement.,Colour,Positive,Escalated
+TCK000472,ORD0004320,CUST01015,2026-08-09,WhatsApp,The zip is difficult to close.,Size,Neutral,Escalated
+TCK000473,ORD0002746,CUST00763,2025-12-31,Live Chat,The colour looks different.,Description Mismatch,Negative,Pending
+TCK000474,ORD0004483,CUST00429,2026-10-17,WhatsApp,The zip is difficult to close.,Colour,Positive,Escalated
+TCK000475,ORD0003030,CUST01375,2026-11-03,Live Chat,The product looks different from the advertisement.,Description Mismatch,Negative,Pending
+TCK000476,ORD0004618,CUST00755,2025-12-18,Live Chat,My laptop does not fit properly.,Fit,Positive,Pending
+TCK000477,ORD0001101,CUST01497,2025-12-18,Email,My laptop does not fit properly.,Fit,Positive,Escalated
+TCK000478,ORD0004667,CUST00870,2026-03-23,Phone,The bag is smaller than expected.,Quality,Positive,Escalated
+TCK000479,ORD0002254,CUST00697,2026-10-14,Live Chat,The product looks different from the advertisement.,Colour,Neutral,Resolved
+TCK000480,ORD0004203,CUST00548,2026-10-03,Phone,The bag is smaller than expected.,Description Mismatch,Negative,Pending
+TCK000481,ORD0002541,CUST00579,2026-04-25,Phone,The zip is difficult to close.,Description Mismatch,Neutral,Escalated
+TCK000482,ORD0004452,CUST01088,2026-07-22,Email,The product looks different from the advertisement.,Size,Neutral,Escalated
+TCK000483,ORD0002003,CUST00999,2026-01-08,WhatsApp,The product looks different from the advertisement.,Colour,Neutral,Escalated
+TCK000484,ORD0000087,CUST00006,2026-09-22,Email,The bag is smaller than expected.,Colour,Neutral,Escalated
+TCK000485,ORD0003869,CUST01070,2026-06-07,Email,The zip is difficult to close.,Colour,Negative,Pending
+TCK000486,ORD0003713,CUST00825,2026-03-13,Phone,The zip is difficult to close.,Quality,Neutral,Resolved
+TCK000487,ORD0004945,CUST01180,2026-02-02,WhatsApp,The product looks different from the advertisement.,Quality,Neutral,Pending
+TCK000488,ORD0003416,CUST01138,2026-09-21,Email,The zip is difficult to close.,Fit,Neutral,Resolved
+TCK000489,ORD0004480,CUST00095,2026-04-07,Email,The product looks different from the advertisement.,Description Mismatch,Neutral,Resolved
+TCK000490,ORD0003888,CUST00349,2026-08-20,Live Chat,The zip is difficult to close.,Description Mismatch,Positive,Resolved
+TCK000491,ORD0003057,CUST01494,2026-06-09,Live Chat,The colour looks different.,Quality,Positive,Pending
+TCK000492,ORD0003735,CUST00678,2026-06-10,WhatsApp,The product looks different from the advertisement.,Size,Neutral,Resolved
+TCK000493,ORD0003378,CUST01052,2026-05-07,WhatsApp,The product looks different from the advertisement.,Quality,Positive,Resolved
+TCK000494,ORD0001574,CUST00153,2025-12-14,Live Chat,My laptop does not fit properly.,Quality,Neutral,Pending
+TCK000495,ORD0003084,CUST01006,2026-09-22,Email,The product looks different from the advertisement.,Description Mismatch,Neutral,Resolved
+TCK000496,ORD0003558,CUST00947,2026-08-19,Live Chat,The product looks different from the advertisement.,Fit,Positive,Pending
+TCK000497,ORD0003245,CUST01428,2026-05-25,Email,The zip is difficult to close.,Size,Negative,Resolved
+TCK000498,ORD0000157,CUST01389,2026-02-02,Live Chat,The product looks different from the advertisement.,Quality,Positive,Pending
+TCK000499,ORD0003643,CUST01248,2026-06-10,WhatsApp,The bag is smaller than expected.,Fit,Neutral,Resolved
+TCK000500,ORD0004739,CUST01326,2025-12-24,Email,The product looks different from the advertisement.,Colour,Positive,Resolved
+TCK000501,ORD0000522,CUST01011,2025-12-31,Live Chat,The product looks different from the advertisement.,Quality,Positive,Resolved
+TCK000502,ORD0001021,CUST00611,2026-11-04,Phone,The colour looks different.,Colour,Neutral,Pending
+TCK000503,ORD0004966,CUST00208,2026-06-30,WhatsApp,The bag is smaller than expected.,Size,Negative,Pending
+TCK000504,ORD0002722,CUST00107,2026-10-13,Phone,The product looks different from the advertisement.,Colour,Negative,Pending
+TCK000505,ORD0000447,CUST00637,2026-07-09,WhatsApp,The product looks different from the advertisement.,Quality,Positive,Escalated
+TCK000506,ORD0003946,CUST01245,2026-09-11,WhatsApp,The bag is smaller than expected.,Fit,Neutral,Resolved
+TCK000507,ORD0001544,CUST00934,2026-06-30,Live Chat,The product looks different from the advertisement.,Quality,Negative,Escalated
+TCK000508,ORD0002800,CUST00877,2026-06-10,Phone,My laptop does not fit properly.,Description Mismatch,Positive,Pending
+TCK000509,ORD0000650,CUST00719,2026-02-13,Live Chat,The product looks different from the advertisement.,Fit,Positive,Escalated
+TCK000510,ORD0000293,CUST00830,2026-03-10,Phone,The colour looks different.,Description Mismatch,Positive,Escalated
+TCK000511,ORD0004368,CUST00316,2026-09-18,Email,The product looks different from the advertisement.,Colour,Negative,Escalated
+TCK000512,ORD0004947,CUST00775,2026-09-21,Live Chat,The colour looks different.,Quality,Negative,Pending
+TCK000513,ORD0004434,CUST00728,2026-11-23,WhatsApp,The bag is smaller than expected.,Fit,Negative,Pending
+TCK000514,ORD0000673,CUST00494,2026-04-15,Live Chat,My laptop does not fit properly.,Description Mismatch,Positive,Escalated
+TCK000515,ORD0001791,CUST00959,2026-10-31,Live Chat,The bag is smaller than expected.,Fit,Positive,Escalated
+TCK000516,ORD0002180,CUST01370,2026-06-22,Live Chat,The bag is smaller than expected.,Quality,Neutral,Pending
+TCK000517,ORD0004924,CUST00736,2026-01-25,Live Chat,The zip is difficult to close.,Fit,Neutral,Pending
+TCK000518,ORD0004994,CUST00955,2025-12-30,Phone,My laptop does not fit properly.,Description Mismatch,Positive,Pending
+TCK000519,ORD0003380,CUST00633,2025-12-16,WhatsApp,My laptop does not fit properly.,Quality,Positive,Pending
+TCK000520,ORD0002256,CUST00219,2026-09-22,Email,The zip is difficult to close.,Fit,Negative,Resolved
+TCK000521,ORD0000464,CUST00255,2026-03-25,Email,The bag is smaller than expected.,Description Mismatch,Neutral,Escalated
+TCK000522,ORD0000589,CUST01287,2026-05-10,WhatsApp,The zip is difficult to close.,Size,Positive,Pending
+TCK000523,ORD0001516,CUST00329,2025-12-10,Email,The zip is difficult to close.,Description Mismatch,Neutral,Resolved
+TCK000524,ORD0001911,CUST00106,2026-12-13,Live Chat,My laptop does not fit properly.,Quality,Negative,Pending
+TCK000525,ORD0002487,CUST00561,2026-09-24,Email,The product looks different from the advertisement.,Description Mismatch,Negative,Resolved
+TCK000526,ORD0001445,CUST00012,2026-08-29,WhatsApp,My laptop does not fit properly.,Quality,Negative,Resolved
+TCK000527,ORD0004228,CUST01399,2026-02-16,Email,The bag is smaller than expected.,Size,Positive,Escalated
+TCK000528,ORD0002703,CUST00026,2026-01-26,Email,My laptop does not fit properly.,Fit,Negative,Escalated
+TCK000529,ORD0000420,CUST01030,2026-11-03,Live Chat,My laptop does not fit properly.,Description Mismatch,Positive,Escalated
+TCK000530,ORD0002690,CUST00546,2026-08-08,Phone,The colour looks different.,Description Mismatch,Neutral,Resolved
+TCK000531,ORD0002059,CUST00741,2026-03-22,WhatsApp,The colour looks different.,Quality,Neutral,Resolved
+TCK000532,ORD0003638,CUST00095,2026-06-14,Phone,The zip is difficult to close.,Size,Neutral,Escalated
+TCK000533,ORD0001435,CUST00183,2026-01-06,Email,The colour looks different.,Fit,Negative,Resolved
+TCK000534,ORD0002560,CUST00656,2026-03-08,Live Chat,The zip is difficult to close.,Size,Positive,Resolved
+TCK000535,ORD0003683,CUST00514,2026-03-24,Live Chat,The product looks different from the advertisement.,Colour,Positive,Escalated
+TCK000536,ORD0003422,CUST01427,2026-04-13,Email,The product looks different from the advertisement.,Fit,Negative,Escalated
+TCK000537,ORD0003117,CUST01195,2026-03-12,WhatsApp,The bag is smaller than expected.,Description Mismatch,Positive,Escalated
+TCK000538,ORD0000630,CUST00119,2026-07-22,Live Chat,The bag is smaller than expected.,Quality,Neutral,Resolved
+TCK000539,ORD0004739,CUST01326,2026-01-23,Email,My laptop does not fit properly.,Description Mismatch,Negative,Escalated
+TCK000540,ORD0004346,CUST01347,2026-09-07,Email,The product looks different from the advertisement.,Colour,Negative,Escalated
+TCK000541,ORD0002677,CUST00061,2026-03-30,Live Chat,The bag is smaller than expected.,Fit,Positive,Escalated
+TCK000542,ORD0002647,CUST01104,2026-02-19,WhatsApp,My laptop does not fit properly.,Colour,Positive,Escalated
+TCK000543,ORD0004001,CUST00656,2026-01-18,Phone,The product looks different from the advertisement.,Fit,Positive,Resolved
+TCK000544,ORD0001091,CUST00803,2026-11-03,Live Chat,My laptop does not fit properly.,Size,Positive,Escalated
+TCK000545,ORD0000085,CUST00875,2026-10-31,WhatsApp,The colour looks different.,Fit,Neutral,Escalated
+TCK000546,ORD0004326,CUST00611,2026-02-07,WhatsApp,The bag is smaller than expected.,Fit,Neutral,Escalated
+TCK000547,ORD0004769,CUST01326,2025-12-19,Live Chat,The colour looks different.,Quality,Positive,Escalated
+TCK000548,ORD0000075,CUST00452,2026-01-07,Phone,The bag is smaller than expected.,Fit,Neutral,Pending
+TCK000549,ORD0000436,CUST01142,2026-10-06,Phone,My laptop does not fit properly.,Colour,Positive,Resolved
+TCK000550,ORD0001486,CUST00620,2026-06-29,Email,The colour looks different.,Fit,Neutral,Escalated
+TCK000551,ORD0002171,CUST01436,2026-03-10,Live Chat,The colour looks different.,Size,Positive,Resolved
+TCK000552,ORD0000773,CUST00914,2026-12-13,Email,The product looks different from the advertisement.,Fit,Positive,Resolved
+TCK000553,ORD0000946,CUST01164,2025-12-28,WhatsApp,The colour looks different.,Quality,Neutral,Escalated
+TCK000554,ORD0000733,CUST00764,2026-08-07,Email,The zip is difficult to close.,Description Mismatch,Positive,Escalated
+TCK000555,ORD0002685,CUST00557,2026-07-20,Email,The zip is difficult to close.,Fit,Neutral,Pending
+TCK000556,ORD0000515,CUST01130,2026-04-06,Email,The product looks different from the advertisement.,Description Mismatch,Negative,Escalated
+TCK000557,ORD0004895,CUST00045,2026-01-10,WhatsApp,The bag is smaller than expected.,Description Mismatch,Negative,Resolved
+TCK000558,ORD0003566,CUST00697,2026-08-14,Email,The bag is smaller than expected.,Fit,Neutral,Resolved
+TCK000559,ORD0002056,CUST00458,2026-10-27,Live Chat,The product looks different from the advertisement.,Colour,Negative,Pending
+TCK000560,ORD0003481,CUST00927,2026-09-12,Email,The product looks different from the advertisement.,Size,Negative,Resolved
+TCK000561,ORD0002169,CUST00633,2026-03-06,Phone,My laptop does not fit properly.,Quality,Neutral,Escalated
+TCK000562,ORD0001467,CUST00911,2026-05-25,Live Chat,My laptop does not fit properly.,Quality,Neutral,Resolved
+TCK000563,ORD0003374,CUST00213,2026-05-07,Phone,The zip is difficult to close.,Size,Negative,Resolved
+TCK000564,ORD0001689,CUST01330,2026-08-18,Phone,My laptop does not fit properly.,Quality,Negative,Pending
+TCK000565,ORD0004136,CUST01246,2026-01-05,Phone,My laptop does not fit properly.,Size,Neutral,Escalated
+TCK000566,ORD0003583,CUST01255,2026-01-20,Live Chat,The colour looks different.,Colour,Neutral,Escalated
+TCK000567,ORD0002806,CUST00231,2026-08-08,Phone,The zip is difficult to close.,Quality,Positive,Resolved
+TCK000568,ORD0000767,CUST01223,2026-08-25,Live Chat,My laptop does not fit properly.,Size,Positive,Resolved
+TCK000569,ORD0000029,CUST00207,2026-09-12,WhatsApp,The product looks different from the advertisement.,Description Mismatch,Negative,Resolved
+TCK000570,ORD0004537,CUST01253,2026-09-12,WhatsApp,The product looks different from the advertisement.,Colour,Positive,Pending
+TCK000571,ORD0003868,CUST00823,2026-02-05,Email,My laptop does not fit properly.,Fit,Neutral,Resolved
+TCK000572,ORD0004536,CUST00907,2026-04-21,Phone,The zip is difficult to close.,Fit,Neutral,Pending
+TCK000573,ORD0001869,CUST00334,2026-11-03,Phone,The bag is smaller than expected.,Quality,Positive,Escalated
+TCK000574,ORD0001318,CUST00352,2026-06-07,Phone,The product looks different from the advertisement.,Description Mismatch,Positive,Resolved
+TCK000575,ORD0004473,CUST00051,2026-10-03,Email,My laptop does not fit properly.,Description Mismatch,Positive,Escalated
+TCK000576,ORD0002777,CUST00946,2026-09-02,Phone,The bag is smaller than expected.,Colour,Positive,Escalated
+TCK000577,ORD0004281,CUST01476,2026-02-19,Email,The colour looks different.,Colour,Negative,Pending
+TCK000578,ORD0003924,CUST01111,2026-07-17,WhatsApp,The bag is smaller than expected.,Quality,Positive,Pending
+TCK000579,ORD0002281,CUST00901,2026-04-02,Email,The colour looks different.,Quality,Negative,Escalated
+TCK000580,ORD0001620,CUST00692,2026-08-31,Phone,The bag is smaller than expected.,Size,Negative,Pending
+TCK000581,ORD0003765,CUST01299,2026-03-02,Email,The colour looks different.,Colour,Negative,Escalated
+TCK000582,ORD0003974,CUST00404,2026-05-04,Live Chat,The colour looks different.,Description Mismatch,Negative,Resolved
+TCK000583,ORD0004561,CUST00135,2026-01-06,Phone,My laptop does not fit properly.,Colour,Positive,Pending
+TCK000584,ORD0004893,CUST01488,2026-03-19,Email,The product looks different from the advertisement.,Fit,Negative,Resolved
+TCK000585,ORD0001793,CUST00702,2026-11-24,Phone,The zip is difficult to close.,Size,Neutral,Escalated
+TCK000586,ORD0004069,CUST00764,2026-01-07,WhatsApp,The product looks different from the advertisement.,Quality,Neutral,Resolved
+TCK000587,ORD0002178,CUST00959,2026-11-10,Live Chat,The colour looks different.,Size,Positive,Escalated
+TCK000588,ORD0002313,CUST01151,2026-03-02,WhatsApp,The colour looks different.,Description Mismatch,Neutral,Escalated
+TCK000589,ORD0001414,CUST01119,2026-05-30,Email,The bag is smaller than expected.,Colour,Neutral,Pending
+TCK000590,ORD0004743,CUST00169,2026-10-07,Live Chat,The product looks different from the advertisement.,Description Mismatch,Negative,Escalated
+TCK000591,ORD0002216,CUST01103,2026-12-09,Phone,The bag is smaller than expected.,Colour,Negative,Resolved
+TCK000592,ORD0002814,CUST01063,2026-02-22,Phone,The zip is difficult to close.,Colour,Negative,Pending
+TCK000593,ORD0004266,CUST01298,2026-10-23,Live Chat,The colour looks different.,Fit,Positive,Escalated
+TCK000594,ORD0000781,CUST01482,2026-07-31,Live Chat,The bag is smaller than expected.,Description Mismatch,Neutral,Pending
+TCK000595,ORD0002415,CUST00511,2026-03-07,Live Chat,The colour looks different.,Size,Negative,Escalated
+TCK000596,ORD0002564,CUST01134,2026-08-10,Live Chat,The bag is smaller than expected.,Fit,Neutral,Pending
+TCK000597,ORD0003468,CUST00858,2026-02-23,Email,My laptop does not fit properly.,Fit,Negative,Escalated
+TCK000598,ORD0001745,CUST00587,2026-05-02,Live Chat,The product looks different from the advertisement.,Quality,Positive,Escalated
+TCK000599,ORD0003910,CUST01430,2026-11-20,Live Chat,The bag is smaller than expected.,Size,Positive,Resolved

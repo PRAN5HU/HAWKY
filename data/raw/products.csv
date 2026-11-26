@@ -1,0 +1,21 @@
+sku,product_name,category,colour,capacity_litres,official_laptop_limit,product_version,manufacturing_vendor,product_cost,selling_price,product_description
+SKU0000,Commuter 28L,Laptop Backpacks,Sand,35,15.6,v1,VendorA,2604.71,3914.9,Commuter 28L in Sand with 35L capacity.
+SKU0001,Commuter 28L,Kids School Bags,Black,28,15.6,v1,VendorA,2258.03,2953.41,Commuter 28L in Black with 28L capacity.
+SKU0002,Voyager 40L,Kids School Bags,Navy,40,16.0,v1,VendorA,2547.21,3571.38,Voyager 40L in Navy with 40L capacity.
+SKU0003,Voyager 40L,Everyday Commuter Bags,Sage Green,28,15.6,v2,VendorA,2038.47,2860.35,Voyager 40L in Sage Green with 28L capacity.
+SKU0004,Kids School Bag,Laptop Backpacks,Sand,40,15.6,v2,VendorA,2328.06,3605.75,Kids School Bag in Sand with 40L capacity.
+SKU0005,Kids School Bag,Everyday Commuter Bags,Sand,28,15.6,v1,VendorB,2977.83,4635.28,Kids School Bag in Sand with 28L capacity.
+SKU0006,Commuter 28L,Kids School Bags,Sage Green,40,16.0,v1,VendorB,2032.91,3051.5,Commuter 28L in Sage Green with 40L capacity.
+SKU0007,Commuter 28L,Everyday Commuter Bags,Charcoal,30,15.6,v2,VendorB,1904.92,3005.23,Commuter 28L in Charcoal with 30L capacity.
+SKU0008,Voyager 40L,Travel Backpacks,Black,30,15.6,v2,VendorB,1901.61,2592.46,Voyager 40L in Black with 30L capacity.
+SKU0009,Kids School Bag,Everyday Commuter Bags,Sand,40,16.0,v2,VendorA,1897.32,2606.9,Kids School Bag in Sand with 40L capacity.
+SKU0010,Kids School Bag,Kids School Bags,Charcoal,40,16.0,v1,VendorA,2264.29,3005.33,Kids School Bag in Charcoal with 40L capacity.
+SKU0011,Commuter 28L,Laptop Backpacks,Navy,30,16.0,v1,VendorB,2072.43,3313.48,Commuter 28L in Navy with 30L capacity.
+SKU0012,Kids School Bag,Laptop Backpacks,Sand,28,16.0,v2,VendorA,1940.25,2614.38,Kids School Bag in Sand with 28L capacity.
+SKU0013,Commuter 28L,Travel Backpacks,Charcoal,30,15.6,v2,VendorC,2261.49,3074.89,Commuter 28L in Charcoal with 30L capacity.
+SKU0014,Kids School Bag,Everyday Commuter Bags,Charcoal,28,16.0,v2,VendorA,1667.8,2349.75,Kids School Bag in Charcoal with 28L capacity.
+SKU0015,Kids School Bag,Everyday Commuter Bags,Black,30,15.6,v1,VendorC,2228.99,2943.97,Kids School Bag in Black with 30L capacity.
+SKU0016,Voyager 40L,Everyday Commuter Bags,Sand,40,15.6,v2,VendorC,2808.65,4007.78,Voyager 40L in Sand with 40L capacity.
+SKU0017,Voyager 40L,Everyday Commuter Bags,Sand,35,16.0,v2,VendorB,2849.42,4090.19,Voyager 40L in Sand with 35L capacity.
+SKU0018,Voyager 40L,Everyday Commuter Bags,Black,35,15.6,v1,VendorC,1830.33,2418.41,Voyager 40L in Black with 35L capacity.
+SKU0019,Commuter 28L,Everyday Commuter Bags,Black,28,16.0,v1,VendorC,1857.01,2786.8,Commuter 28L in Black with 28L capacity.

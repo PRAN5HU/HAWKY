@@ -1,0 +1,1501 @@
+customer_id,customer_segment,first_order_date,total_orders,lifetime_revenue,customer_type,city,acquisition_channel
+CUST00000,Urban,2025-07-31,9,8350.97,Guest,North Judithbury,Amazon
+CUST00001,Suburban,2025-02-19,7,11139.68,New,Lake Curtis,Corporate/Pop-up
+CUST00002,Suburban,2025-09-08,7,21732.91,New,New Roberttown,Website
+CUST00003,Urban,2024-12-31,7,36954.25,New,East William,Amazon
+CUST00004,Urban,2024-12-05,4,27741.72,Returning,Lake Debra,Corporate/Pop-up
+CUST00005,Urban,2025-06-24,5,24206.15,New,Robinsonshire,Corporate/Pop-up
+CUST00006,Rural,2025-03-13,2,4428.24,New,Port Lindachester,Website
+CUST00007,Urban,2025-04-06,3,21507.87,Guest,Ericmouth,Amazon
+CUST00008,Suburban,2025-01-03,1,9902.58,New,South Colinstad,Corporate/Pop-up
+CUST00009,Suburban,2025-07-17,8,15691.96,Guest,Lindsaymouth,Amazon
+CUST00010,Urban,2025-06-21,5,12449.64,New,South Christianport,Website
+CUST00011,Rural,2025-10-13,6,4743.93,Guest,Barbaraland,Amazon
+CUST00012,Urban,2024-12-12,9,5845.35,Returning,Port Keith,Website
+CUST00013,Rural,2024-12-25,2,34410.2,Returning,Port Craig,Corporate/Pop-up
+CUST00014,Urban,2025-03-12,10,13818.34,New,Reidstad,Website
+CUST00015,Suburban,2025-01-27,10,29130.89,Loyal,Michaelview,Myntra
+CUST00016,Urban,2025-08-24,6,13456.93,Guest,New Cynthiaside,Amazon
+CUST00017,Rural,2025-09-04,5,23946.78,New,East Steven,Website
+CUST00018,Suburban,2025-03-09,10,49925.81,New,Lake Mark,Website
+CUST00019,Rural,2025-09-19,4,26282.47,Returning,East Lydiamouth,Myntra
+CUST00020,Urban,2025-04-29,4,19737.3,Returning,Carlshire,Corporate/Pop-up
+CUST00021,Rural,2025-10-31,5,31360.53,New,Jasonfort,Myntra
+CUST00022,Rural,2025-04-27,2,47068.64,Returning,Thomasberg,Myntra
+CUST00023,Urban,2025-02-28,2,37636.0,Returning,Juliechester,Myntra
+CUST00024,Suburban,2025-11-08,10,12110.22,Loyal,Coxberg,Amazon
+CUST00025,Rural,2025-06-10,5,26259.63,Loyal,Daviston,Website
+CUST00026,Urban,2025-10-25,7,41808.71,New,East Courtneychester,Website
+CUST00027,Suburban,2025-07-14,3,32581.44,Loyal,South Patrickmouth,Amazon
+CUST00028,Rural,2025-06-18,8,28480.66,Guest,Tashatown,Website
+CUST00029,Urban,2025-08-16,2,47362.45,Returning,Lake Nicoleview,Website
+CUST00030,Suburban,2025-09-19,10,28521.2,Guest,Danielchester,Amazon
+CUST00031,Urban,2025-01-25,5,19503.27,New,Smithview,Myntra
+CUST00032,Urban,2025-06-07,4,34012.8,Loyal,New Rita,Corporate/Pop-up
+CUST00033,Rural,2025-10-29,3,46436.66,Returning,Meaganhaven,Amazon
+CUST00034,Urban,2025-07-19,7,3189.75,Loyal,East Nathaniel,Corporate/Pop-up
+CUST00035,Rural,2025-01-26,4,14806.67,New,New Mariotown,Corporate/Pop-up
+CUST00036,Urban,2025-01-07,8,12676.82,Guest,Natashaport,Myntra
+CUST00037,Suburban,2025-02-25,4,12700.33,Returning,East Natalieland,Corporate/Pop-up
+CUST00038,Suburban,2024-12-28,5,43488.94,Loyal,Cabreraside,Myntra
+CUST00039,Rural,2025-09-18,9,21184.56,Loyal,East Donna,Website
+CUST00040,Urban,2025-06-26,5,10571.26,Loyal,West Allison,Website
+CUST00041,Urban,2025-07-18,10,22859.06,Loyal,Brandtside,Corporate/Pop-up
+CUST00042,Rural,2025-09-14,9,7551.0,Returning,Lake Larry,Myntra
+CUST00043,Urban,2025-08-12,7,2081.18,Returning,Samuelhaven,Myntra
+CUST00044,Suburban,2025-05-19,2,47545.98,Loyal,East Jeffreymouth,Myntra
+CUST00045,Rural,2024-12-03,2,36548.2,Loyal,New Jeffrey,Myntra
+CUST00046,Rural,2024-12-22,7,17656.78,Loyal,East Carloston,Amazon
+CUST00047,Urban,2025-10-24,7,33916.61,Guest,Chadbury,Amazon
+CUST00048,Rural,2025-03-13,10,16445.59,New,Lewisberg,Myntra
+CUST00049,Suburban,2025-09-01,4,22634.63,Loyal,Sanchezfort,Corporate/Pop-up
+CUST00050,Suburban,2025-10-04,8,34430.11,Guest,Leeville,Amazon
+CUST00051,Rural,2025-08-07,2,15621.75,Loyal,Gomezchester,Website
+CUST00052,Urban,2025-05-25,5,12782.75,Returning,Lake Deniseville,Amazon
+CUST00053,Urban,2024-12-18,1,13752.44,Guest,Chandlerville,Website
+CUST00054,Suburban,2025-03-01,7,44534.57,Returning,East Amanda,Corporate/Pop-up
+CUST00055,Suburban,2025-01-18,7,13711.25,New,Whitemouth,Website
+CUST00056,Suburban,2025-03-02,4,10442.56,Guest,South Lindseyside,Website
+CUST00057,Rural,2025-01-02,4,46038.56,New,Lake Yvettetown,Corporate/Pop-up
+CUST00058,Urban,2024-12-31,8,34043.73,Loyal,East Richard,Corporate/Pop-up
+CUST00059,Rural,2025-05-30,9,22483.56,Guest,Port Richard,Amazon
+CUST00060,Rural,2024-12-17,8,23603.35,Returning,South Aaron,Myntra
+CUST00061,Rural,2025-04-25,8,32083.92,Loyal,Saramouth,Corporate/Pop-up
+CUST00062,Urban,2025-03-15,5,13255.69,Loyal,Hortonside,Myntra
+CUST00063,Rural,2025-08-09,2,8641.95,Returning,Mooreport,Corporate/Pop-up
+CUST00064,Rural,2025-02-17,3,35908.12,New,New Jillton,Corporate/Pop-up
+CUST00065,Suburban,2025-09-11,6,28045.33,Guest,Brianshire,Website
+CUST00066,Urban,2025-05-29,7,20694.89,New,North Susan,Corporate/Pop-up
+CUST00067,Suburban,2024-12-26,1,47251.6,Loyal,North Brooke,Corporate/Pop-up
+CUST00068,Suburban,2025-08-14,9,37880.75,Returning,South David,Corporate/Pop-up
+CUST00069,Urban,2025-11-05,5,22920.13,New,New Brooke,Corporate/Pop-up
+CUST00070,Suburban,2025-07-23,7,36760.71,Guest,South Dianeshire,Amazon
+CUST00071,Rural,2025-06-16,9,3294.39,Guest,Sarahborough,Website
+CUST00072,Urban,2025-08-12,7,8513.58,Guest,Johnfurt,Amazon
+CUST00073,Urban,2025-01-14,5,20196.99,Returning,Stephenland,Corporate/Pop-up
+CUST00074,Suburban,2024-11-28,6,38539.03,Guest,Howellshire,Myntra
+CUST00075,Suburban,2025-01-02,5,42075.72,Guest,New Jasonview,Website
+CUST00076,Rural,2025-01-15,9,4500.11,Loyal,Nicolebury,Amazon
+CUST00077,Rural,2025-04-17,2,39499.19,New,Ericside,Website
+CUST00078,Urban,2025-08-25,4,42282.98,Returning,Cherylhaven,Amazon
+CUST00079,Urban,2024-11-28,8,34134.02,Returning,Sarahville,Corporate/Pop-up
+CUST00080,Rural,2025-11-24,5,38811.11,Returning,West Darrell,Website
+CUST00081,Urban,2025-01-05,5,7188.74,New,West Juan,Myntra
+CUST00082,Rural,2025-02-14,7,21039.41,Returning,Jamesview,Website
+CUST00083,Rural,2025-06-09,4,6891.26,Loyal,Kington,Website
+CUST00084,Rural,2024-12-30,1,18665.78,Guest,Calderonton,Myntra
+CUST00085,Urban,2024-11-26,9,33082.08,New,Kellieview,Corporate/Pop-up
+CUST00086,Suburban,2025-01-26,2,22809.12,Loyal,Arnoldchester,Corporate/Pop-up
+CUST00087,Rural,2025-06-30,3,22903.38,Loyal,North Charlesberg,Corporate/Pop-up
+CUST00088,Suburban,2025-06-24,7,41635.26,Loyal,Port Mikeside,Myntra
+CUST00089,Urban,2025-01-21,2,15388.56,Guest,Andersonport,Amazon
+CUST00090,Suburban,2025-04-15,10,31295.92,Guest,West Jasonbury,Myntra
+CUST00091,Urban,2025-08-11,8,42845.74,Returning,West Kimberlychester,Corporate/Pop-up
+CUST00092,Urban,2025-07-24,6,40295.95,Loyal,East Michelle,Myntra
+CUST00093,Rural,2025-10-01,5,28677.97,Returning,South Angel,Website
+CUST00094,Urban,2025-09-07,7,25451.74,Returning,Kimberlychester,Corporate/Pop-up
+CUST00095,Rural,2025-10-02,8,23512.38,New,West Erik,Website
+CUST00096,Suburban,2025-08-24,4,21411.25,Returning,South Monicafort,Myntra
+CUST00097,Rural,2025-02-19,10,19712.98,Loyal,Port Samantha,Corporate/Pop-up
+CUST00098,Rural,2025-04-09,9,17877.98,Guest,Loribury,Myntra
+CUST00099,Suburban,2025-02-19,5,13065.83,Returning,Lake Jamesmouth,Myntra
+CUST00100,Urban,2025-03-13,9,47642.12,Returning,Port Joshuahaven,Amazon
+CUST00101,Urban,2025-04-29,8,15271.98,Loyal,Sheilaville,Website
+CUST00102,Urban,2025-10-31,5,12919.19,Returning,Gregoryview,Myntra
+CUST00103,Urban,2024-12-09,9,8075.98,New,New Ryanmouth,Website
+CUST00104,Rural,2025-05-13,5,35476.03,Returning,South Rachelborough,Corporate/Pop-up
+CUST00105,Urban,2025-03-03,1,29555.08,Guest,Lake Ryanhaven,Corporate/Pop-up
+CUST00106,Suburban,2025-11-19,6,10849.46,New,West Ryan,Myntra
+CUST00107,Suburban,2025-08-09,2,41461.55,Guest,Cindyville,Corporate/Pop-up
+CUST00108,Urban,2025-08-31,10,32213.39,New,Williamchester,Amazon
+CUST00109,Urban,2025-03-31,10,47558.03,New,Terryside,Amazon
+CUST00110,Urban,2025-01-13,9,38693.29,Returning,South Elizabeth,Corporate/Pop-up
+CUST00111,Suburban,2025-04-21,8,16272.95,Guest,New Ashley,Myntra
+CUST00112,Rural,2025-05-01,10,4891.05,New,West Justinchester,Amazon
+CUST00113,Rural,2025-09-26,4,14703.01,New,Stevenmouth,Amazon
+CUST00114,Urban,2025-08-14,3,28495.63,Returning,New Thomas,Website
+CUST00115,Suburban,2025-11-09,8,35089.81,Guest,Lake Christopher,Myntra
+CUST00116,Urban,2025-06-13,4,15829.03,Loyal,Clarencebury,Corporate/Pop-up
+CUST00117,Urban,2025-08-13,4,46347.73,Returning,Jeffreyborough,Corporate/Pop-up
+CUST00118,Urban,2025-01-21,9,12790.85,Returning,North Johnfort,Myntra
+CUST00119,Urban,2025-07-20,2,4862.63,Loyal,South Robertshire,Myntra
+CUST00120,Suburban,2025-02-08,2,24497.5,Loyal,Snyderbury,Corporate/Pop-up
+CUST00121,Suburban,2025-01-21,9,27919.12,Guest,Port Michelleville,Website
+CUST00122,Rural,2025-09-23,1,44692.3,Loyal,Robinsonhaven,Myntra
+CUST00123,Urban,2025-05-24,2,12988.37,New,New Johnville,Myntra
+CUST00124,Rural,2025-05-21,1,38629.23,Returning,Port Steven,Corporate/Pop-up
+CUST00125,Rural,2025-06-19,8,45971.49,Returning,Stephaniemouth,Corporate/Pop-up
+CUST00126,Rural,2025-07-20,8,48514.65,Guest,Rivasside,Myntra
+CUST00127,Suburban,2025-05-17,6,17410.8,New,Lake Michelle,Amazon
+CUST00128,Suburban,2025-05-18,7,35296.34,Loyal,Karenview,Corporate/Pop-up
+CUST00129,Rural,2025-09-18,1,23831.64,Loyal,Simsview,Myntra
+CUST00130,Suburban,2025-05-14,2,48568.87,Guest,Lake Justinview,Website
+CUST00131,Rural,2025-04-04,9,24174.86,New,Patricialand,Amazon
+CUST00132,Rural,2025-01-17,6,31886.43,Guest,East Patrick,Corporate/Pop-up
+CUST00133,Urban,2025-01-23,4,14818.7,Returning,North Robert,Myntra
+CUST00134,Suburban,2025-04-02,8,7828.45,Returning,Perryborough,Amazon
+CUST00135,Suburban,2025-10-14,9,2656.37,Guest,Priceshire,Website
+CUST00136,Urban,2025-08-22,2,24149.5,New,Port Nicoleshire,Amazon
+CUST00137,Suburban,2025-04-21,5,26425.86,Loyal,Smithstad,Corporate/Pop-up
+CUST00138,Suburban,2025-03-20,8,13699.08,Returning,Castanedachester,Corporate/Pop-up
+CUST00139,Urban,2025-06-22,10,26395.56,Returning,South Jeffrey,Website
+CUST00140,Suburban,2025-05-13,7,18314.01,Loyal,Johnsonmouth,Website
+CUST00141,Suburban,2025-08-11,5,42198.84,Guest,Ramseymouth,Amazon
+CUST00142,Suburban,2025-11-17,9,25248.39,Loyal,New Amanda,Corporate/Pop-up
+CUST00143,Suburban,2025-11-12,6,43740.88,Returning,Vargastown,Corporate/Pop-up
+CUST00144,Urban,2024-12-27,7,4095.07,Guest,Taylormouth,Corporate/Pop-up
+CUST00145,Suburban,2025-02-03,3,25775.78,New,West Nicholasborough,Amazon
+CUST00146,Rural,2025-05-20,10,17935.75,New,Matthewfurt,Corporate/Pop-up
+CUST00147,Urban,2025-03-13,9,45701.2,New,Kingland,Amazon
+CUST00148,Suburban,2025-05-26,3,5591.76,Loyal,Lake Amberstad,Myntra
+CUST00149,Rural,2025-02-20,7,33192.16,Loyal,Port Susanton,Corporate/Pop-up
+CUST00150,Suburban,2025-09-13,8,43874.38,New,East Jamestown,Website
+CUST00151,Urban,2025-07-24,5,49876.44,New,East David,Corporate/Pop-up
+CUST00152,Urban,2025-08-11,2,23296.57,Loyal,New Staciemouth,Website
+CUST00153,Urban,2025-08-23,6,40214.89,Loyal,Katieburgh,Myntra
+CUST00154,Suburban,2025-07-18,7,8987.35,Guest,Port Loriport,Amazon
+CUST00155,Urban,2025-01-05,3,5790.48,Guest,West Barbarafurt,Amazon
+CUST00156,Suburban,2025-04-28,10,8869.65,Guest,North Brittany,Myntra
+CUST00157,Suburban,2025-10-13,5,34008.35,Guest,North Heidi,Myntra
+CUST00158,Rural,2025-03-22,9,9582.83,Guest,Port Tonyaton,Myntra
+CUST00159,Rural,2025-04-08,5,32669.06,Guest,Stanleyland,Myntra
+CUST00160,Suburban,2025-06-09,5,11562.42,Guest,Alexanderchester,Corporate/Pop-up
+CUST00161,Urban,2025-10-10,4,20305.49,Loyal,Garciastad,Myntra
+CUST00162,Rural,2025-07-29,5,3053.1,Guest,Zimmermanchester,Myntra
+CUST00163,Urban,2025-02-01,10,43523.24,New,Christinaside,Corporate/Pop-up
+CUST00164,Suburban,2025-09-21,4,31139.12,Loyal,Marshallshire,Amazon
+CUST00165,Rural,2025-03-09,4,31802.78,Returning,Melissaland,Website
+CUST00166,Rural,2025-03-13,1,16828.78,Guest,Sanchezmouth,Website
+CUST00167,Rural,2025-07-04,6,37153.27,New,Rogersfort,Myntra
+CUST00168,Suburban,2025-10-21,7,10430.72,Returning,Hunterborough,Myntra
+CUST00169,Rural,2025-04-11,9,45847.37,Returning,Matthewview,Myntra
+CUST00170,Suburban,2025-06-28,5,37834.85,Loyal,New Stacyland,Website
+CUST00171,Suburban,2025-02-26,2,8756.34,Returning,Freemanbury,Corporate/Pop-up
+CUST00172,Rural,2025-08-20,6,6334.54,Guest,Brewerfort,Website
+CUST00173,Suburban,2025-05-18,9,7932.26,Loyal,North Kellyfurt,Myntra
+CUST00174,Rural,2025-08-20,7,41476.03,Loyal,West Elizabeth,Website
+CUST00175,Rural,2025-04-17,4,24630.89,Loyal,Transtad,Amazon
+CUST00176,Rural,2025-05-09,2,32499.39,Guest,Michaelmouth,Myntra
+CUST00177,Rural,2025-03-10,7,7600.44,New,Johnville,Website
+CUST00178,Suburban,2025-09-01,8,7573.78,Returning,West David,Amazon
+CUST00179,Suburban,2025-06-21,8,19808.55,Guest,East Javier,Amazon
+CUST00180,Suburban,2025-06-01,2,42017.27,Guest,Jennyhaven,Myntra
+CUST00181,Urban,2025-07-14,6,12428.94,Guest,Tinaborough,Amazon
+CUST00182,Suburban,2025-03-20,2,49084.53,Loyal,West Harry,Myntra
+CUST00183,Urban,2024-11-30,7,15242.31,New,West Brandon,Corporate/Pop-up
+CUST00184,Urban,2024-12-16,4,32801.81,New,Heidiberg,Website
+CUST00185,Suburban,2025-07-30,4,49463.4,Returning,Garciatown,Website
+CUST00186,Rural,2025-07-05,4,30146.39,Returning,Taylormouth,Myntra
+CUST00187,Urban,2025-04-06,10,2136.11,Returning,North Johnny,Amazon
+CUST00188,Rural,2025-10-25,5,40328.66,New,Wilsonland,Website
+CUST00189,Urban,2025-04-29,1,19195.63,Returning,Joneston,Myntra
+CUST00190,Urban,2025-01-22,3,14737.64,Returning,Port Anna,Corporate/Pop-up
+CUST00191,Rural,2025-03-22,2,37791.93,Guest,East Davidchester,Corporate/Pop-up
+CUST00192,Suburban,2025-07-18,9,30495.97,Guest,Port Alexandra,Amazon
+CUST00193,Rural,2025-05-18,1,36907.66,Loyal,Evansshire,Corporate/Pop-up
+CUST00194,Rural,2025-05-10,1,4919.62,Guest,Ashleyton,Corporate/Pop-up
+CUST00195,Suburban,2025-07-19,2,25532.9,Guest,Port Jaredborough,Website
+CUST00196,Urban,2025-03-07,6,31198.28,New,East Johnside,Amazon
+CUST00197,Suburban,2024-12-24,10,32387.68,Loyal,North Ricky,Corporate/Pop-up
+CUST00198,Rural,2025-08-19,9,16155.09,Guest,Carterbury,Website
+CUST00199,Rural,2025-03-16,2,42934.05,Returning,Jacquelinemouth,Corporate/Pop-up
+CUST00200,Suburban,2024-12-22,4,21863.05,Guest,West Kristin,Corporate/Pop-up
+CUST00201,Suburban,2025-07-25,2,17002.32,Loyal,South Danny,Myntra
+CUST00202,Suburban,2025-02-20,3,34967.41,Guest,West Margaret,Website
+CUST00203,Urban,2024-12-22,2,6475.04,New,East Laurashire,Myntra
+CUST00204,Urban,2025-11-17,9,4879.09,Loyal,Scottmouth,Website
+CUST00205,Suburban,2025-08-19,6,43933.15,Guest,Hollyview,Website
+CUST00206,Suburban,2025-06-07,10,16997.55,New,Kimton,Amazon
+CUST00207,Urban,2025-11-05,8,12763.75,New,Navarroview,Myntra
+CUST00208,Rural,2024-12-05,6,7514.5,Loyal,East Suzanneshire,Amazon
+CUST00209,Suburban,2025-07-11,9,48778.24,New,Port Emilyview,Myntra
+CUST00210,Urban,2025-07-06,3,15116.98,Loyal,Port Katelynfort,Myntra
+CUST00211,Suburban,2025-06-14,1,10707.47,Returning,Moonburgh,Corporate/Pop-up
+CUST00212,Urban,2025-07-10,3,37566.51,New,Waltersfort,Website
+CUST00213,Rural,2024-12-30,9,12326.38,Guest,Baileymouth,Corporate/Pop-up
+CUST00214,Suburban,2025-03-29,3,19762.55,Loyal,Port Eugenechester,Website
+CUST00215,Urban,2025-08-21,3,9555.68,New,Robertsfurt,Website
+CUST00216,Suburban,2025-10-06,8,33773.06,Guest,South Christopherview,Corporate/Pop-up
+CUST00217,Suburban,2025-03-30,5,12347.31,New,Port Richardhaven,Myntra
+CUST00218,Suburban,2025-10-11,2,15595.83,Guest,Lake Mollymouth,Myntra
+CUST00219,Urban,2025-05-04,4,20972.64,New,East Aprilfort,Website
+CUST00220,Urban,2025-07-25,5,47375.56,Returning,Wolfborough,Myntra
+CUST00221,Suburban,2025-03-08,6,7759.25,Guest,West Samuel,Corporate/Pop-up
+CUST00222,Urban,2025-08-23,3,20249.96,Returning,Martinezbury,Myntra
+CUST00223,Urban,2025-08-27,7,43364.69,New,West Andrea,Corporate/Pop-up
+CUST00224,Urban,2025-06-27,8,46215.8,Loyal,Davisville,Corporate/Pop-up
+CUST00225,Rural,2025-05-23,7,36055.95,Guest,Lake Marilynfort,Myntra
+CUST00226,Urban,2025-11-22,7,3001.11,Loyal,Williamview,Amazon
+CUST00227,Rural,2025-05-05,8,41937.24,Loyal,Bairdbury,Website
+CUST00228,Suburban,2025-05-21,2,13679.19,Guest,South James,Website
+CUST00229,Suburban,2025-07-15,5,37798.63,Returning,Port Chad,Myntra
+CUST00230,Urban,2025-09-21,2,26503.2,New,Morganhaven,Amazon
+CUST00231,Suburban,2025-03-08,6,36914.2,Returning,West Jessicashire,Amazon
+CUST00232,Urban,2025-07-08,3,14286.47,Returning,Grimesmouth,Amazon
+CUST00233,Rural,2025-06-22,2,10503.01,Guest,Reedside,Corporate/Pop-up
+CUST00234,Rural,2025-09-17,10,23547.45,Loyal,Gibsonmouth,Myntra
+CUST00235,Urban,2025-10-28,8,5277.74,Guest,Lake John,Myntra
+CUST00236,Suburban,2025-04-22,10,4696.26,New,Port Kimberly,Myntra
+CUST00237,Suburban,2024-12-11,8,3805.15,Loyal,Juliefurt,Myntra
+CUST00238,Urban,2025-04-23,2,31520.4,Guest,South Tammie,Corporate/Pop-up
+CUST00239,Rural,2025-01-13,9,47803.11,New,Mollymouth,Corporate/Pop-up
+CUST00240,Rural,2025-01-02,4,17433.28,Guest,Smithberg,Amazon
+CUST00241,Urban,2025-05-03,8,6968.09,Loyal,North Terrance,Website
+CUST00242,Rural,2025-03-07,3,3878.82,Guest,Cindyfurt,Corporate/Pop-up
+CUST00243,Rural,2025-08-04,9,31270.66,Loyal,Port Markside,Myntra
+CUST00244,Suburban,2025-04-21,7,21620.93,Loyal,Courtneyfort,Website
+CUST00245,Rural,2025-10-29,6,5163.77,New,New Caseyport,Corporate/Pop-up
+CUST00246,Suburban,2025-02-21,5,36739.22,Returning,South Tiffanyville,Myntra
+CUST00247,Urban,2025-05-16,10,33853.38,Loyal,Lake Kevin,Myntra
+CUST00248,Rural,2024-12-06,7,8189.68,New,West Lauraport,Myntra
+CUST00249,Rural,2025-04-13,7,32887.68,Loyal,Ryanbury,Amazon
+CUST00250,Rural,2025-06-19,9,6485.74,Guest,Knightburgh,Myntra
+CUST00251,Urban,2025-01-30,6,16825.57,Returning,North Chelsea,Myntra
+CUST00252,Suburban,2025-04-22,4,12874.07,Returning,South Roberta,Amazon
+CUST00253,Urban,2025-01-19,5,42532.56,New,South Dana,Website
+CUST00254,Rural,2025-05-22,6,44066.85,Returning,Elizabethmouth,Corporate/Pop-up
+CUST00255,Urban,2025-11-09,3,10680.61,Returning,Ericaburgh,Corporate/Pop-up
+CUST00256,Urban,2024-12-23,7,19486.37,Returning,Landryshire,Corporate/Pop-up
+CUST00257,Rural,2025-03-21,5,38114.78,Guest,Vaughnmouth,Amazon
+CUST00258,Rural,2025-10-19,4,16854.46,Guest,Jamesfurt,Amazon
+CUST00259,Suburban,2025-10-22,10,49253.11,Guest,Rodriguezfurt,Myntra
+CUST00260,Suburban,2025-07-05,9,27318.07,Returning,Baileyport,Amazon
+CUST00261,Rural,2024-12-03,3,43904.09,New,Hillshire,Corporate/Pop-up
+CUST00262,Suburban,2025-10-26,9,46846.09,New,New Julieport,Myntra
+CUST00263,Urban,2025-09-22,3,15093.98,Returning,New Laurie,Corporate/Pop-up
+CUST00264,Urban,2025-02-18,4,41201.76,Loyal,New John,Website
+CUST00265,Suburban,2025-09-14,1,21029.79,Loyal,Lake Colton,Amazon
+CUST00266,Suburban,2025-07-26,2,19995.81,New,West Kristinaton,Myntra
+CUST00267,Urban,2025-07-08,6,39986.27,Returning,Jessicaland,Website
+CUST00268,Suburban,2025-11-13,8,35411.46,Returning,Markchester,Corporate/Pop-up
+CUST00269,Suburban,2025-02-01,10,2252.06,New,East Kristin,Website
+CUST00270,Suburban,2025-10-31,4,42078.23,Guest,Alyssaview,Website
+CUST00271,Suburban,2025-10-13,4,16455.26,New,West Robin,Amazon
+CUST00272,Suburban,2025-05-31,10,23941.45,New,Juliemouth,Corporate/Pop-up
+CUST00273,Rural,2025-10-03,9,2788.9,Returning,South Sydneyberg,Amazon
+CUST00274,Suburban,2025-09-13,7,2075.09,Loyal,Port Erica,Amazon
+CUST00275,Rural,2025-08-13,7,10991.07,New,Coffeyside,Myntra
+CUST00276,Urban,2025-04-16,9,28115.93,New,Port Ralphview,Corporate/Pop-up
+CUST00277,Suburban,2025-06-21,1,32512.2,Loyal,South Miguelview,Myntra
+CUST00278,Rural,2025-07-10,1,19140.51,New,Carsonstad,Myntra
+CUST00279,Urban,2025-01-06,2,39032.07,Loyal,South Angel,Amazon
+CUST00280,Urban,2025-11-03,6,28208.66,Returning,Rosebury,Corporate/Pop-up
+CUST00281,Rural,2025-08-03,8,32323.32,Returning,Lake Madisonport,Website
+CUST00282,Rural,2025-08-04,8,3775.22,Returning,Wilsonton,Website
+CUST00283,Urban,2024-12-09,1,17148.6,Loyal,Wendyville,Corporate/Pop-up
+CUST00284,Rural,2025-01-01,8,14159.06,Returning,New Derek,Myntra
+CUST00285,Suburban,2025-05-20,1,43558.32,Loyal,Ellenside,Myntra
+CUST00286,Urban,2025-05-06,6,22973.67,Guest,South Diana,Corporate/Pop-up
+CUST00287,Suburban,2025-10-14,6,48738.73,Guest,Gilbertview,Corporate/Pop-up
+CUST00288,Suburban,2024-12-07,9,14802.59,New,Jeffmouth,Corporate/Pop-up
+CUST00289,Urban,2025-02-24,7,30917.76,Returning,Corystad,Myntra
+CUST00290,Suburban,2025-06-24,2,5843.31,Loyal,Bruceview,Myntra
+CUST00291,Suburban,2025-02-06,10,36447.82,Returning,Port Madisonland,Corporate/Pop-up
+CUST00292,Suburban,2025-08-09,8,4033.05,Loyal,Lake Danielle,Corporate/Pop-up
+CUST00293,Suburban,2024-12-03,1,5601.98,Guest,Port Matthewberg,Myntra
+CUST00294,Rural,2025-09-26,3,47733.89,Returning,North Maria,Corporate/Pop-up
+CUST00295,Urban,2025-06-28,3,5227.2,Loyal,New Jason,Myntra
+CUST00296,Suburban,2025-10-28,10,3554.5,Returning,West Kim,Corporate/Pop-up
+CUST00297,Suburban,2025-09-27,6,23309.09,New,West Micheleberg,Amazon
+CUST00298,Rural,2025-01-14,6,21105.63,Loyal,Laurenville,Amazon
+CUST00299,Urban,2025-08-08,1,37312.39,Guest,East Alexisbury,Corporate/Pop-up
+CUST00300,Rural,2025-07-11,2,14565.28,Loyal,Alfredview,Corporate/Pop-up
+CUST00301,Urban,2024-12-15,10,15707.69,Guest,Lake Robert,Amazon
+CUST00302,Urban,2025-01-08,3,42935.66,Guest,South Shanestad,Amazon
+CUST00303,Rural,2025-06-12,8,49868.6,Loyal,South Williamton,Myntra
+CUST00304,Rural,2025-09-03,2,28399.86,Loyal,Stephentown,Myntra
+CUST00305,Urban,2024-12-18,3,40097.43,Returning,Boonechester,Website
+CUST00306,Urban,2025-08-18,3,13363.34,Guest,South Jennifermouth,Website
+CUST00307,Suburban,2024-12-23,9,29469.32,Guest,West Charleneland,Amazon
+CUST00308,Rural,2025-01-13,2,5155.91,Guest,Claudiashire,Corporate/Pop-up
+CUST00309,Rural,2025-06-25,7,38919.9,New,Oscarhaven,Amazon
+CUST00310,Suburban,2025-03-19,2,23598.78,Loyal,Wagnerchester,Amazon
+CUST00311,Rural,2025-01-02,10,10734.23,Returning,Port Dianaside,Corporate/Pop-up
+CUST00312,Rural,2025-08-31,1,41906.76,Returning,South Shannon,Myntra
+CUST00313,Urban,2025-02-21,3,17487.72,Returning,Morganmouth,Myntra
+CUST00314,Rural,2025-04-28,5,42604.82,Loyal,Blairmouth,Amazon
+CUST00315,Rural,2025-05-09,9,15173.65,Loyal,Elizabethstad,Website
+CUST00316,Rural,2025-01-23,3,30406.81,Returning,Jonesland,Amazon
+CUST00317,Rural,2024-12-31,10,36590.37,Loyal,Davisstad,Website
+CUST00318,Urban,2025-10-06,2,4182.17,Loyal,New Brian,Amazon
+CUST00319,Rural,2025-07-01,7,31669.2,New,Elizabethchester,Corporate/Pop-up
+CUST00320,Rural,2025-04-11,9,15904.24,Loyal,Parrishton,Corporate/Pop-up
+CUST00321,Urban,2025-03-16,7,16276.83,New,Michaelshire,Website
+CUST00322,Urban,2025-06-10,8,21949.84,Guest,East Diane,Amazon
+CUST00323,Suburban,2025-02-20,10,8896.1,Loyal,West Meganstad,Myntra
+CUST00324,Suburban,2025-01-08,3,38511.92,New,Audreychester,Myntra
+CUST00325,Urban,2025-10-19,8,7881.05,Guest,New Sarahview,Amazon
+CUST00326,Urban,2024-12-06,2,4429.05,Guest,West Jacqueline,Corporate/Pop-up
+CUST00327,Urban,2025-03-24,3,41046.94,Loyal,Michaelburgh,Amazon
+CUST00328,Urban,2025-10-28,8,49806.53,Guest,New Diane,Corporate/Pop-up
+CUST00329,Suburban,2024-12-22,8,3112.46,Guest,Lake Cynthia,Corporate/Pop-up
+CUST00330,Urban,2024-12-06,4,30000.52,New,Lake Alyssafurt,Website
+CUST00331,Suburban,2025-05-07,8,30680.9,Guest,Petersonstad,Myntra
+CUST00332,Rural,2025-03-26,1,42664.27,Guest,Kimberlyshire,Amazon
+CUST00333,Suburban,2025-07-14,6,38665.12,Loyal,North Ericton,Website
+CUST00334,Suburban,2025-08-13,1,29373.52,Returning,West Scottchester,Myntra
+CUST00335,Rural,2025-06-01,5,5529.52,Guest,Perryborough,Myntra
+CUST00336,Rural,2025-09-14,10,7702.93,New,West Russellport,Corporate/Pop-up
+CUST00337,Suburban,2025-08-15,6,28775.93,Loyal,Roseport,Amazon
+CUST00338,Urban,2024-12-12,10,26437.88,New,South Tracey,Website
+CUST00339,Urban,2024-12-16,3,36252.41,Guest,East Kevinborough,Corporate/Pop-up
+CUST00340,Urban,2025-09-19,10,44870.32,Returning,Port Jonathan,Myntra
+CUST00341,Rural,2025-04-01,6,9800.1,Loyal,North Tylerchester,Myntra
+CUST00342,Rural,2025-02-01,9,27552.31,Loyal,South Amanda,Corporate/Pop-up
+CUST00343,Urban,2025-02-22,6,17899.5,New,Charleston,Corporate/Pop-up
+CUST00344,Rural,2025-05-13,5,40244.23,New,South Samanthamouth,Corporate/Pop-up
+CUST00345,Suburban,2025-07-06,10,29726.45,New,Berrychester,Corporate/Pop-up
+CUST00346,Urban,2025-03-17,9,32193.21,Guest,South Andrewmouth,Amazon
+CUST00347,Rural,2025-01-30,4,3515.38,New,Collierstad,Amazon
+CUST00348,Urban,2024-12-29,8,17057.24,Returning,Richardbury,Corporate/Pop-up
+CUST00349,Rural,2025-05-13,4,21698.12,Guest,Warrenfurt,Website
+CUST00350,Rural,2025-10-29,3,26896.79,Loyal,Juliebury,Corporate/Pop-up
+CUST00351,Rural,2025-04-03,7,17060.12,Returning,North William,Corporate/Pop-up
+CUST00352,Rural,2025-01-08,6,28221.11,Loyal,Port Michael,Corporate/Pop-up
+CUST00353,Urban,2025-09-03,4,15392.31,Loyal,East Curtis,Amazon
+CUST00354,Suburban,2025-03-04,5,35835.24,Guest,East Carrie,Myntra
+CUST00355,Suburban,2025-09-16,6,28903.4,Loyal,East Stephaniefort,Myntra
+CUST00356,Urban,2025-05-24,10,34477.87,Guest,Maldonadoshire,Corporate/Pop-up
+CUST00357,Suburban,2025-08-01,3,15941.73,Loyal,Michellemouth,Website
+CUST00358,Suburban,2025-01-22,8,33486.66,Guest,Jonesmouth,Amazon
+CUST00359,Urban,2025-07-28,9,15014.37,Loyal,Laurashire,Amazon
+CUST00360,Urban,2024-12-16,10,37562.77,Returning,Williamport,Amazon
+CUST00361,Urban,2025-05-23,9,12832.24,Returning,Johnsonstad,Website
+CUST00362,Urban,2025-10-13,7,17854.09,Guest,Chaseland,Website
+CUST00363,Rural,2025-07-21,3,2248.71,Returning,Fordside,Corporate/Pop-up
+CUST00364,Rural,2025-09-28,8,24917.53,Returning,South Reginashire,Myntra
+CUST00365,Suburban,2025-08-05,5,33003.1,New,West Cassidy,Amazon
+CUST00366,Rural,2025-06-07,1,45835.03,Returning,North Shannon,Corporate/Pop-up
+CUST00367,Urban,2025-10-05,1,49864.25,Guest,Toniland,Corporate/Pop-up
+CUST00368,Urban,2025-06-08,5,44083.67,New,North John,Myntra
+CUST00369,Rural,2025-05-14,10,7150.43,Loyal,Warrenburgh,Myntra
+CUST00370,Suburban,2025-04-15,9,27167.29,Returning,Samanthafurt,Corporate/Pop-up
+CUST00371,Suburban,2025-05-02,4,40823.07,Loyal,Erikaton,Amazon
+CUST00372,Rural,2025-09-27,8,33117.7,Returning,Cameronville,Website
+CUST00373,Rural,2025-06-29,6,39956.85,Returning,Mitchellberg,Amazon
+CUST00374,Rural,2025-04-03,7,41695.51,Loyal,New Elizabethstad,Website
+CUST00375,Suburban,2025-03-25,2,10869.5,Returning,Andersonland,Corporate/Pop-up
+CUST00376,Suburban,2025-03-25,4,2327.85,Guest,Schneidermouth,Amazon
+CUST00377,Suburban,2025-10-06,5,47793.67,Loyal,Lake Jacqueline,Website
+CUST00378,Suburban,2025-09-07,6,35252.89,New,Lake Ellenhaven,Website
+CUST00379,Suburban,2025-04-14,5,9666.41,Loyal,West Kyleborough,Website
+CUST00380,Rural,2025-04-06,5,19642.11,Returning,Leeberg,Amazon
+CUST00381,Urban,2025-01-24,8,9352.91,Loyal,West Meganville,Corporate/Pop-up
+CUST00382,Rural,2025-06-10,9,45814.25,Returning,Lake Matthewberg,Amazon
+CUST00383,Rural,2025-07-14,10,43910.48,New,Mooreburgh,Corporate/Pop-up
+CUST00384,Rural,2025-10-13,6,5748.93,New,Lake Samuel,Website
+CUST00385,Rural,2025-05-03,9,11703.53,Returning,Ericabury,Amazon
+CUST00386,Suburban,2025-05-16,9,23208.35,Returning,Karenmouth,Corporate/Pop-up
+CUST00387,Urban,2025-02-23,9,23383.17,New,West Tammy,Corporate/Pop-up
+CUST00388,Urban,2025-09-25,9,21940.38,New,Mckeeborough,Corporate/Pop-up
+CUST00389,Rural,2025-04-16,5,36717.44,Guest,Murrayport,Myntra
+CUST00390,Urban,2025-09-23,4,29758.94,New,Shawchester,Corporate/Pop-up
+CUST00391,Suburban,2025-01-26,2,27975.85,New,Port Cassandra,Website
+CUST00392,Suburban,2025-10-30,1,15780.35,Returning,Brettfort,Amazon
+CUST00393,Rural,2025-10-30,7,19974.12,Guest,Angelaville,Corporate/Pop-up
+CUST00394,Suburban,2025-08-28,7,5852.0,Returning,West Christopherburgh,Myntra
+CUST00395,Urban,2025-03-10,3,49656.65,Guest,Whiteheadberg,Amazon
+CUST00396,Rural,2025-10-13,4,42071.44,New,Davisbury,Myntra
+CUST00397,Suburban,2025-10-08,9,22358.15,Guest,Wilkersontown,Amazon
+CUST00398,Urban,2025-05-05,8,18615.67,Loyal,South Waynebury,Amazon
+CUST00399,Rural,2025-04-23,2,3546.43,Guest,West Jeffreymouth,Website
+CUST00400,Urban,2025-11-21,4,5229.96,New,Port Jennifermouth,Corporate/Pop-up
+CUST00401,Rural,2025-09-28,1,13747.24,New,East Benjamin,Corporate/Pop-up
+CUST00402,Suburban,2025-11-16,4,27908.47,New,Hortonberg,Amazon
+CUST00403,Rural,2025-09-15,5,13239.75,Loyal,Westtown,Myntra
+CUST00404,Urban,2025-11-11,5,44060.4,Returning,North Jonathanberg,Corporate/Pop-up
+CUST00405,Suburban,2025-06-26,5,4925.97,Returning,Rodriguezport,Corporate/Pop-up
+CUST00406,Rural,2025-02-25,8,4250.44,Loyal,Davidbury,Corporate/Pop-up
+CUST00407,Rural,2025-05-07,6,35422.8,Guest,Brownfort,Amazon
+CUST00408,Suburban,2025-07-14,7,10826.19,Guest,Lake Zacharybury,Amazon
+CUST00409,Urban,2025-08-31,5,43161.98,Returning,West Ruben,Corporate/Pop-up
+CUST00410,Urban,2025-07-21,9,21808.52,Guest,Johnchester,Amazon
+CUST00411,Suburban,2025-02-05,4,14239.79,Loyal,New Theresaland,Website
+CUST00412,Suburban,2025-06-17,6,6438.27,Returning,South Morganton,Website
+CUST00413,Suburban,2025-07-29,7,34336.25,New,Zavalaview,Website
+CUST00414,Urban,2025-09-11,10,36766.65,Returning,West Kristinastad,Corporate/Pop-up
+CUST00415,Urban,2025-02-26,6,16553.03,New,Port Bonniemouth,Amazon
+CUST00416,Urban,2025-01-15,2,37850.2,Guest,West Amyburgh,Amazon
+CUST00417,Rural,2025-10-13,10,35780.89,Guest,Pollardfort,Amazon
+CUST00418,Rural,2025-07-28,6,39224.67,Guest,Port Dennis,Corporate/Pop-up
+CUST00419,Rural,2025-08-30,6,16804.27,Loyal,Johnsonborough,Corporate/Pop-up
+CUST00420,Suburban,2024-12-12,2,40535.2,Guest,North Leslie,Myntra
+CUST00421,Urban,2025-03-25,6,17020.26,New,Haysside,Amazon
+CUST00422,Rural,2025-05-27,3,2778.56,Guest,Benjaminborough,Myntra
+CUST00423,Urban,2025-03-16,4,17833.53,Guest,Michelleton,Amazon
+CUST00424,Suburban,2025-10-27,9,33421.18,Loyal,Joshuastad,Myntra
+CUST00425,Suburban,2025-05-13,8,24119.79,Loyal,Paulfurt,Amazon
+CUST00426,Urban,2025-04-05,9,25439.18,New,South Heather,Website
+CUST00427,Urban,2025-04-16,1,38688.26,Guest,Lauriechester,Amazon
+CUST00428,Rural,2024-12-25,4,5262.46,Returning,Morrisonburgh,Website
+CUST00429,Urban,2025-06-24,9,23888.46,New,Manuelland,Corporate/Pop-up
+CUST00430,Rural,2025-04-01,8,2755.12,Guest,Kirkchester,Website
+CUST00431,Urban,2025-01-28,9,36665.25,Loyal,Bellton,Website
+CUST00432,Rural,2025-09-03,7,40696.05,Returning,Christinachester,Website
+CUST00433,Urban,2025-03-11,9,9147.08,Returning,North Emilyfurt,Myntra
+CUST00434,Suburban,2025-04-15,5,40156.94,New,North Douglas,Myntra
+CUST00435,Suburban,2025-07-18,8,29120.1,Returning,Johnsonland,Myntra
+CUST00436,Rural,2025-02-24,2,33379.31,New,Michaelshire,Website
+CUST00437,Suburban,2024-12-07,7,20104.14,Guest,Lake Shannon,Website
+CUST00438,Rural,2025-04-18,1,35736.57,New,Scottland,Corporate/Pop-up
+CUST00439,Suburban,2025-07-05,6,29161.12,New,New Michael,Website
+CUST00440,Urban,2025-03-27,4,45261.1,Guest,Johnville,Myntra
+CUST00441,Urban,2024-12-05,2,34852.58,Loyal,South April,Website
+CUST00442,Urban,2025-11-14,6,2751.59,Returning,West Kimberlymouth,Amazon
+CUST00443,Rural,2025-02-16,7,46586.0,Loyal,Heatherfort,Amazon
+CUST00444,Rural,2025-02-10,4,29201.4,Guest,East Melissamouth,Myntra
+CUST00445,Suburban,2025-01-31,3,39943.91,New,Osbornmouth,Myntra
+CUST00446,Urban,2025-08-11,2,22980.24,New,Jennaside,Myntra
+CUST00447,Rural,2025-06-23,10,47833.2,Guest,Patriciaburgh,Myntra
+CUST00448,Urban,2025-08-28,5,39610.31,Guest,Port Michael,Corporate/Pop-up
+CUST00449,Urban,2025-02-20,6,28545.81,Guest,East Laurabury,Corporate/Pop-up
+CUST00450,Urban,2025-09-27,10,33712.25,New,Johnsonside,Myntra
+CUST00451,Urban,2025-07-05,2,5937.82,Returning,Tannerside,Corporate/Pop-up
+CUST00452,Rural,2025-01-14,3,37503.45,Loyal,North Kylefort,Myntra
+CUST00453,Urban,2025-06-17,2,2249.37,Loyal,Hammondshire,Corporate/Pop-up
+CUST00454,Suburban,2024-12-23,5,6907.11,New,West Dawn,Amazon
+CUST00455,Suburban,2025-05-18,8,28735.28,Guest,Frazierstad,Website
+CUST00456,Urban,2025-01-13,2,18987.89,New,Port Tammy,Myntra
+CUST00457,Suburban,2025-05-12,1,16008.67,Guest,Port Davidberg,Website
+CUST00458,Rural,2025-03-23,9,45449.96,Returning,East Marcus,Amazon
+CUST00459,Rural,2025-08-27,7,10136.08,Loyal,West Stacey,Myntra
+CUST00460,Suburban,2025-06-14,8,9004.87,Returning,Meghanview,Corporate/Pop-up
+CUST00461,Suburban,2025-02-09,7,16388.11,New,Davidport,Myntra
+CUST00462,Suburban,2025-07-21,4,36603.17,Guest,New Danielleshire,Amazon
+CUST00463,Suburban,2025-07-08,2,8503.5,New,East Donna,Corporate/Pop-up
+CUST00464,Suburban,2025-08-31,10,20234.72,Loyal,Meganshire,Corporate/Pop-up
+CUST00465,Suburban,2024-12-10,7,41142.82,Returning,North Brandonshire,Myntra
+CUST00466,Suburban,2025-03-07,10,47469.39,Returning,Port Ashley,Corporate/Pop-up
+CUST00467,Suburban,2025-07-23,3,48299.58,Loyal,South Pamelaside,Myntra
+CUST00468,Rural,2025-03-17,8,48452.63,Returning,Timothyfurt,Myntra
+CUST00469,Suburban,2025-03-20,5,41191.74,Guest,Joneston,Myntra
+CUST00470,Urban,2025-01-25,10,11590.4,Returning,Perrymouth,Website
+CUST00471,Rural,2025-02-12,8,47262.8,Returning,Catherinemouth,Corporate/Pop-up
+CUST00472,Suburban,2025-10-25,2,41310.35,Guest,Jessicastad,Corporate/Pop-up
+CUST00473,Urban,2025-04-28,5,13617.02,Returning,Port Mitchell,Corporate/Pop-up
+CUST00474,Suburban,2025-07-01,2,23555.2,Guest,West Johnville,Corporate/Pop-up
+CUST00475,Rural,2025-03-08,9,46327.8,Guest,Wrightville,Website
+CUST00476,Suburban,2024-12-14,9,30503.36,New,Soniachester,Website
+CUST00477,Urban,2025-03-01,6,9984.25,New,Port Mark,Corporate/Pop-up
+CUST00478,Suburban,2025-07-07,7,7085.34,New,Jamesburgh,Myntra
+CUST00479,Urban,2025-06-06,9,37848.95,Returning,Jimenezport,Corporate/Pop-up
+CUST00480,Suburban,2025-06-06,7,24227.03,Returning,North Sierrahaven,Myntra
+CUST00481,Urban,2025-05-21,8,7018.37,Guest,East Brandy,Website
+CUST00482,Urban,2024-12-13,3,18719.78,Loyal,West Troyfort,Corporate/Pop-up
+CUST00483,Urban,2025-03-15,9,25180.45,Guest,Port Danielberg,Website
+CUST00484,Suburban,2025-11-02,8,17307.65,Loyal,Jessicafurt,Website
+CUST00485,Rural,2025-04-16,2,3084.09,Loyal,South Brettside,Website
+CUST00486,Rural,2025-02-08,3,46636.28,Returning,Angelaland,Amazon
+CUST00487,Rural,2025-04-24,3,17887.5,Guest,Duranview,Corporate/Pop-up
+CUST00488,Urban,2025-10-11,7,32228.5,Returning,East Theresafurt,Corporate/Pop-up
+CUST00489,Suburban,2025-04-18,1,37394.64,Returning,Angelastad,Corporate/Pop-up
+CUST00490,Rural,2025-09-14,7,20664.12,Returning,East Carrie,Amazon
+CUST00491,Suburban,2025-04-29,2,29712.7,Returning,North Benjaminmouth,Myntra
+CUST00492,Suburban,2025-10-03,4,23962.42,Loyal,Stoneberg,Corporate/Pop-up
+CUST00493,Rural,2025-07-18,6,30654.6,Guest,West Sarah,Website
+CUST00494,Suburban,2025-03-28,6,42584.85,Returning,South Vicki,Myntra
+CUST00495,Rural,2025-09-08,10,6068.09,Returning,Brittneyhaven,Myntra
+CUST00496,Urban,2025-10-12,4,16658.24,Returning,Ericksonport,Myntra
+CUST00497,Rural,2025-05-28,3,26519.59,Guest,West Markville,Amazon
+CUST00498,Rural,2025-05-05,7,22305.86,Guest,Lauratown,Amazon
+CUST00499,Rural,2025-07-14,3,25502.82,Returning,Bakershire,Amazon
+CUST00500,Suburban,2025-07-07,8,31731.68,Loyal,Lake Brett,Website
+CUST00501,Suburban,2025-05-30,3,11366.17,Guest,New Cristina,Corporate/Pop-up
+CUST00502,Suburban,2025-07-23,8,21950.26,Guest,Hernandezbury,Corporate/Pop-up
+CUST00503,Urban,2024-12-07,2,29139.09,Returning,East Andrewmouth,Myntra
+CUST00504,Urban,2025-05-06,5,12792.48,Loyal,South Hannah,Amazon
+CUST00505,Suburban,2025-05-03,10,37640.88,Guest,Salaston,Website
+CUST00506,Rural,2025-08-26,2,14858.67,Loyal,New Jared,Website
+CUST00507,Rural,2025-03-31,8,28224.96,Guest,Foxmouth,Website
+CUST00508,Rural,2025-01-31,4,16290.03,New,Barrmouth,Corporate/Pop-up
+CUST00509,Suburban,2025-06-25,6,43385.58,New,Ericaview,Corporate/Pop-up
+CUST00510,Urban,2025-07-19,4,12074.15,Loyal,Leebury,Corporate/Pop-up
+CUST00511,Urban,2025-03-13,10,8683.28,Returning,Jeffreyport,Amazon
+CUST00512,Urban,2025-09-20,10,18839.14,Loyal,Janetfort,Amazon
+CUST00513,Suburban,2025-03-28,5,15888.0,Loyal,Baileyview,Website
+CUST00514,Urban,2025-03-16,7,46100.9,Loyal,New Ericafurt,Amazon
+CUST00515,Rural,2025-11-07,3,13984.51,Loyal,Cardenasberg,Amazon
+CUST00516,Rural,2025-03-17,7,25494.02,Loyal,West Stephanieland,Corporate/Pop-up
+CUST00517,Suburban,2025-04-08,8,5624.78,New,Douglasfort,Corporate/Pop-up
+CUST00518,Rural,2025-02-16,5,35345.77,Loyal,Port Amanda,Corporate/Pop-up
+CUST00519,Suburban,2025-11-22,6,29933.87,New,Derrickshire,Corporate/Pop-up
+CUST00520,Rural,2025-02-25,6,42805.1,Guest,North Elizabeth,Amazon
+CUST00521,Suburban,2025-06-19,4,25746.32,Loyal,Lake Jesse,Myntra
+CUST00522,Suburban,2025-01-02,9,29740.81,Guest,Riverafort,Myntra
+CUST00523,Rural,2025-01-03,1,4205.26,Guest,North Tamara,Website
+CUST00524,Urban,2025-11-20,3,23181.73,New,South Denise,Corporate/Pop-up
+CUST00525,Urban,2025-11-02,3,44343.09,Loyal,Woodsborough,Amazon
+CUST00526,Suburban,2025-09-14,2,33420.22,Loyal,Manuelton,Website
+CUST00527,Suburban,2025-11-12,3,4485.79,Loyal,Lake Audreyside,Amazon
+CUST00528,Suburban,2025-09-07,2,35777.51,New,East Robertburgh,Amazon
+CUST00529,Suburban,2025-11-22,2,8369.59,Returning,Port Randyfort,Corporate/Pop-up
+CUST00530,Urban,2025-02-05,1,35388.66,New,Nancytown,Corporate/Pop-up
+CUST00531,Rural,2025-03-20,3,24929.61,Returning,West Justinside,Corporate/Pop-up
+CUST00532,Urban,2025-06-16,2,6953.67,Loyal,Smallberg,Myntra
+CUST00533,Urban,2025-10-21,7,39126.1,Returning,Nelsonville,Amazon
+CUST00534,Urban,2025-04-02,9,29037.98,Returning,Lake Stephen,Corporate/Pop-up
+CUST00535,Suburban,2025-03-04,4,32147.84,Returning,North Jill,Corporate/Pop-up
+CUST00536,Rural,2025-09-28,8,43278.2,New,Ashleyborough,Website
+CUST00537,Urban,2025-02-01,2,30299.55,Guest,Wilcoxhaven,Myntra
+CUST00538,Suburban,2025-04-01,6,39971.68,Returning,South Elizabethburgh,Myntra
+CUST00539,Rural,2025-01-18,2,13912.02,Loyal,Morrisbury,Website
+CUST00540,Rural,2024-11-27,5,11861.39,Returning,Patrickmouth,Corporate/Pop-up
+CUST00541,Suburban,2025-09-13,1,39622.48,Returning,Stephanieport,Corporate/Pop-up
+CUST00542,Suburban,2025-07-09,2,13571.92,New,West Desireebury,Website
+CUST00543,Suburban,2024-12-19,6,8335.18,Guest,South Kurtfurt,Myntra
+CUST00544,Rural,2025-08-18,3,38610.85,New,Hannahport,Website
+CUST00545,Rural,2025-04-16,2,2662.08,Returning,East Susan,Website
+CUST00546,Urban,2025-05-29,7,26317.31,Guest,South Julie,Corporate/Pop-up
+CUST00547,Rural,2025-07-18,7,5956.53,Returning,Robertside,Myntra
+CUST00548,Urban,2025-11-14,5,5793.03,Returning,Toddborough,Amazon
+CUST00549,Rural,2025-09-16,6,20755.11,New,Lake Karen,Myntra
+CUST00550,Rural,2025-10-30,7,37038.0,Returning,New Seanstad,Website
+CUST00551,Urban,2024-12-25,2,46382.13,New,North Mariahaven,Corporate/Pop-up
+CUST00552,Rural,2025-02-11,10,4641.37,Returning,East Mark,Website
+CUST00553,Urban,2025-06-15,3,35671.98,Returning,Wilsonborough,Corporate/Pop-up
+CUST00554,Suburban,2025-08-30,9,26826.7,Loyal,Davishaven,Amazon
+CUST00555,Suburban,2025-05-17,3,37989.27,Loyal,South Davidchester,Website
+CUST00556,Urban,2025-05-21,6,40741.18,Loyal,New Stevenport,Website
+CUST00557,Suburban,2025-09-01,10,32121.58,Guest,South Jonathantown,Corporate/Pop-up
+CUST00558,Rural,2025-09-10,6,4661.08,Returning,New Charles,Myntra
+CUST00559,Urban,2025-05-08,5,39119.79,New,Isabellaside,Amazon
+CUST00560,Rural,2024-12-18,9,2123.29,New,South Anthonychester,Amazon
+CUST00561,Urban,2025-02-02,8,19470.87,Returning,Port Darlene,Amazon
+CUST00562,Urban,2025-09-04,9,40549.54,Guest,Brooksfurt,Amazon
+CUST00563,Suburban,2025-05-18,4,21980.32,Loyal,Bennettside,Myntra
+CUST00564,Urban,2025-01-15,10,19894.79,New,Davidside,Amazon
+CUST00565,Urban,2025-04-26,9,49107.87,Guest,Lake Tiffany,Website
+CUST00566,Suburban,2025-10-15,5,39129.32,Loyal,Port Andrewport,Myntra
+CUST00567,Urban,2025-05-23,9,23923.82,Loyal,Patelbury,Amazon
+CUST00568,Suburban,2025-03-01,10,39656.35,Returning,Reedview,Corporate/Pop-up
+CUST00569,Suburban,2025-02-06,10,48649.17,Returning,North Lisachester,Amazon
+CUST00570,Urban,2025-07-21,1,46755.08,New,East Jamieville,Amazon
+CUST00571,Rural,2025-07-13,6,32525.21,New,South Carlaton,Myntra
+CUST00572,Urban,2025-02-28,7,42752.29,Loyal,South Scottside,Website
+CUST00573,Urban,2025-02-17,9,49189.56,Guest,East Williamport,Corporate/Pop-up
+CUST00574,Urban,2025-02-23,3,36159.32,New,Barbaramouth,Website
+CUST00575,Urban,2025-02-25,9,21826.73,Loyal,Nancyhaven,Corporate/Pop-up
+CUST00576,Rural,2025-02-18,2,29876.99,Returning,Turnerton,Corporate/Pop-up
+CUST00577,Urban,2025-06-29,10,29255.39,Guest,Lake Erika,Amazon
+CUST00578,Urban,2025-06-28,5,14527.57,Loyal,Williamsstad,Corporate/Pop-up
+CUST00579,Rural,2025-08-01,6,17266.77,Loyal,Floydmouth,Amazon
+CUST00580,Urban,2025-08-22,4,8533.37,New,Russellport,Amazon
+CUST00581,Urban,2025-04-20,3,23579.2,Loyal,Port Amanda,Corporate/Pop-up
+CUST00582,Urban,2025-02-26,9,19197.8,Returning,West Meredith,Corporate/Pop-up
+CUST00583,Suburban,2025-01-20,8,14720.38,New,Melendezside,Website
+CUST00584,Urban,2025-05-04,5,41666.56,New,Grantberg,Amazon
+CUST00585,Suburban,2025-04-24,3,6378.22,Returning,West James,Myntra
+CUST00586,Suburban,2025-08-03,9,4349.63,Loyal,South Melanieland,Myntra
+CUST00587,Urban,2025-06-21,1,47700.64,Guest,North Joseph,Amazon
+CUST00588,Urban,2025-08-13,8,6891.55,Returning,Port Charlesshire,Website
+CUST00589,Urban,2025-09-02,1,41857.87,Returning,South Jason,Amazon
+CUST00590,Urban,2025-11-12,7,19867.51,New,Kevintown,Myntra
+CUST00591,Urban,2025-02-15,1,49863.75,Returning,Lake David,Corporate/Pop-up
+CUST00592,Urban,2025-09-13,2,45443.74,Loyal,Rochaborough,Website
+CUST00593,Urban,2025-04-28,8,4430.61,Guest,New Marc,Corporate/Pop-up
+CUST00594,Suburban,2025-03-14,1,20371.01,Guest,Owensstad,Amazon
+CUST00595,Suburban,2025-03-24,4,45598.6,Loyal,Michaelfort,Myntra
+CUST00596,Suburban,2025-05-24,3,3663.17,Returning,Port Tinafort,Myntra
+CUST00597,Suburban,2025-09-16,7,44373.37,Guest,Robinstad,Website
+CUST00598,Urban,2025-03-26,5,20384.73,Guest,Williamsbury,Amazon
+CUST00599,Rural,2025-09-08,9,13959.09,New,North Jose,Corporate/Pop-up
+CUST00600,Rural,2025-11-23,6,25024.85,Guest,Phillipsborough,Myntra
+CUST00601,Rural,2025-04-02,9,17437.01,Loyal,South Ashley,Amazon
+CUST00602,Urban,2025-02-28,6,30661.58,New,Piercemouth,Myntra
+CUST00603,Urban,2025-03-04,8,27412.75,Returning,Levyfort,Amazon
+CUST00604,Urban,2025-05-22,4,33529.49,Loyal,Lake Laura,Website
+CUST00605,Urban,2025-01-29,10,42632.24,Guest,Lake Amy,Myntra
+CUST00606,Urban,2025-02-04,3,13354.45,Loyal,New Arthurland,Myntra
+CUST00607,Rural,2025-10-08,1,35765.74,Loyal,Port Adamberg,Amazon
+CUST00608,Rural,2025-10-18,4,42161.45,Guest,North Jasmine,Myntra
+CUST00609,Urban,2024-11-28,8,3822.26,New,New Stephen,Amazon
+CUST00610,Rural,2024-12-18,4,2956.54,Guest,Hopkinstown,Website
+CUST00611,Suburban,2024-11-27,10,11670.29,Returning,Smithhaven,Myntra
+CUST00612,Rural,2025-09-01,3,46101.48,Loyal,Amandaport,Website
+CUST00613,Urban,2024-12-01,3,30157.24,Returning,Drakeburgh,Website
+CUST00614,Rural,2025-01-05,6,48106.82,Loyal,New Eduardoborough,Corporate/Pop-up
+CUST00615,Rural,2025-07-23,2,18154.93,Loyal,Lisaview,Amazon
+CUST00616,Urban,2025-09-29,7,40008.44,Guest,Millerfurt,Myntra
+CUST00617,Urban,2025-05-22,9,35290.9,Loyal,Lake Jeremiah,Amazon
+CUST00618,Rural,2025-08-17,10,41093.8,Guest,Lake Victoriaton,Myntra
+CUST00619,Rural,2024-12-31,5,8112.72,New,Grayside,Corporate/Pop-up
+CUST00620,Rural,2025-05-28,1,10739.92,Loyal,Lake Albertburgh,Amazon
+CUST00621,Rural,2024-12-27,10,6997.29,Guest,Brucemouth,Amazon
+CUST00622,Suburban,2025-07-02,2,13423.8,Loyal,New Samanthabury,Amazon
+CUST00623,Rural,2025-02-15,2,41439.77,Loyal,Nelsonland,Corporate/Pop-up
+CUST00624,Urban,2025-08-17,5,12064.85,New,Rachelshire,Myntra
+CUST00625,Suburban,2025-08-07,2,36579.85,New,East Sarahmouth,Corporate/Pop-up
+CUST00626,Suburban,2024-12-01,7,48516.89,Guest,New Douglas,Corporate/Pop-up
+CUST00627,Suburban,2025-10-09,6,28209.15,New,Hickmanport,Corporate/Pop-up
+CUST00628,Rural,2025-01-27,4,9807.51,New,New Mary,Website
+CUST00629,Suburban,2025-04-25,1,17298.41,New,Patrickberg,Website
+CUST00630,Suburban,2025-09-27,3,44620.7,Returning,New Juliestad,Website
+CUST00631,Rural,2024-12-15,2,18221.63,Guest,South Jesseland,Website
+CUST00632,Suburban,2025-04-06,3,31151.25,Guest,Novakmouth,Amazon
+CUST00633,Urban,2024-12-06,2,17892.54,Returning,Kristenmouth,Corporate/Pop-up
+CUST00634,Rural,2025-06-03,9,36657.83,Loyal,West Angela,Myntra
+CUST00635,Suburban,2025-04-19,4,6603.96,Guest,Lopezshire,Corporate/Pop-up
+CUST00636,Urban,2025-08-08,1,19319.79,Guest,Millerport,Website
+CUST00637,Suburban,2025-09-30,10,25055.76,New,Lake Charles,Website
+CUST00638,Urban,2025-03-09,3,32633.15,New,South Jennifer,Corporate/Pop-up
+CUST00639,Urban,2025-07-29,5,39674.08,Guest,Lake Peter,Corporate/Pop-up
+CUST00640,Rural,2025-04-14,5,6374.57,Guest,North Adamport,Amazon
+CUST00641,Suburban,2025-05-16,7,19731.28,Guest,Kathleenville,Website
+CUST00642,Suburban,2025-01-15,8,24322.78,Returning,East Ryanside,Myntra
+CUST00643,Rural,2025-06-28,1,9254.27,New,Garcialand,Website
+CUST00644,Rural,2025-04-11,6,40792.65,Guest,New Carlymouth,Amazon
+CUST00645,Rural,2025-10-26,1,42358.26,Guest,Smithchester,Corporate/Pop-up
+CUST00646,Rural,2025-04-24,4,24860.59,New,Lake Rachelbury,Corporate/Pop-up
+CUST00647,Rural,2025-07-05,1,26100.87,Returning,Lake Oscar,Website
+CUST00648,Suburban,2025-01-17,3,47554.95,Returning,Kevinfort,Amazon
+CUST00649,Urban,2025-01-20,3,4048.44,New,East Ryanchester,Corporate/Pop-up
+CUST00650,Urban,2025-03-21,3,42037.19,Loyal,Pattonstad,Myntra
+CUST00651,Rural,2025-03-02,2,6177.32,Guest,Lake Colleen,Myntra
+CUST00652,Suburban,2025-07-13,9,23991.54,New,South Daniel,Corporate/Pop-up
+CUST00653,Urban,2025-03-23,7,9182.83,New,South Martinfurt,Website
+CUST00654,Rural,2025-10-03,2,39715.79,Loyal,Scottchester,Corporate/Pop-up
+CUST00655,Suburban,2025-10-07,7,33429.81,Guest,West Malik,Website
+CUST00656,Urban,2025-08-22,5,21342.75,Guest,South Leon,Website
+CUST00657,Suburban,2025-04-28,6,35144.66,New,Kellyfort,Corporate/Pop-up
+CUST00658,Suburban,2025-07-06,6,2971.18,Loyal,West Nicholas,Myntra
+CUST00659,Suburban,2025-10-08,8,43195.27,New,Diazshire,Amazon
+CUST00660,Urban,2025-02-10,5,48762.53,Guest,Lake Katrina,Myntra
+CUST00661,Suburban,2024-12-05,7,31039.0,New,Hahnborough,Amazon
+CUST00662,Suburban,2025-05-14,4,45844.77,Guest,Marieland,Corporate/Pop-up
+CUST00663,Rural,2025-10-09,6,41408.83,Returning,Chambersberg,Website
+CUST00664,Suburban,2025-07-28,9,21362.49,New,Johnberg,Amazon
+CUST00665,Urban,2025-08-29,4,42174.88,Returning,Mccormickland,Website
+CUST00666,Suburban,2025-05-18,1,46065.49,Returning,Aguilarside,Myntra
+CUST00667,Suburban,2025-06-09,8,26246.07,New,Stephensstad,Website
+CUST00668,Urban,2025-08-24,6,25461.76,Guest,North Kaylastad,Amazon
+CUST00669,Suburban,2025-01-28,10,28464.02,Loyal,New Tonyafurt,Amazon
+CUST00670,Suburban,2025-09-13,2,15683.33,Guest,Tammychester,Website
+CUST00671,Urban,2025-01-05,10,39431.85,Returning,North Jonathanhaven,Amazon
+CUST00672,Rural,2025-09-11,4,34529.37,Loyal,South Neil,Corporate/Pop-up
+CUST00673,Rural,2025-05-23,1,43502.24,New,West Whitney,Corporate/Pop-up
+CUST00674,Urban,2025-05-31,3,30854.81,New,West Robertland,Amazon
+CUST00675,Suburban,2025-01-09,10,40644.11,Loyal,West Larry,Myntra
+CUST00676,Suburban,2025-05-20,7,42876.14,Guest,New Timothy,Myntra
+CUST00677,Urban,2025-05-28,8,16502.96,Guest,South Jennifermouth,Website
+CUST00678,Urban,2025-03-28,9,49972.61,Loyal,West Bradleyville,Myntra
+CUST00679,Suburban,2024-12-03,2,25123.44,Loyal,Deborahburgh,Myntra
+CUST00680,Rural,2025-11-21,6,43351.6,Loyal,New Greg,Myntra
+CUST00681,Urban,2025-01-26,3,26830.09,Returning,Anitamouth,Website
+CUST00682,Rural,2025-02-23,7,33705.46,Returning,Sotoburgh,Website
+CUST00683,Rural,2025-07-31,8,49878.52,Loyal,Fosterborough,Corporate/Pop-up
+CUST00684,Suburban,2025-05-18,7,37363.14,Returning,Priceborough,Myntra
+CUST00685,Rural,2025-02-12,4,34943.27,Guest,Karenland,Myntra
+CUST00686,Rural,2025-07-07,5,42580.12,Returning,Port Monicaburgh,Myntra
+CUST00687,Urban,2025-04-16,8,8141.32,Loyal,Jamesville,Amazon
+CUST00688,Rural,2025-03-06,6,33412.86,Returning,Rosemouth,Myntra
+CUST00689,Urban,2025-07-14,5,22182.68,Loyal,Carrshire,Myntra
+CUST00690,Suburban,2025-01-08,10,16114.45,New,Michaelmouth,Corporate/Pop-up
+CUST00691,Urban,2025-07-22,10,29855.03,New,Port Emily,Corporate/Pop-up
+CUST00692,Urban,2025-10-01,9,7751.16,Guest,Samanthashire,Myntra
+CUST00693,Suburban,2024-12-27,1,43800.76,Returning,West David,Amazon
+CUST00694,Urban,2025-03-23,6,21641.21,Guest,East Nathanielberg,Amazon
+CUST00695,Suburban,2025-06-11,3,39389.18,Guest,Barnesberg,Myntra
+CUST00696,Rural,2025-07-06,3,17043.88,New,Hendersonfort,Website
+CUST00697,Suburban,2025-07-29,5,12050.35,Returning,New Garrett,Amazon
+CUST00698,Suburban,2025-03-17,2,8211.49,Guest,East Leonard,Corporate/Pop-up
+CUST00699,Suburban,2025-05-19,7,48335.74,Guest,Port Michaeltown,Website
+CUST00700,Urban,2025-06-01,9,11571.88,Loyal,East Lisa,Website
+CUST00701,Suburban,2025-07-01,9,11147.68,New,Ortizfort,Amazon
+CUST00702,Urban,2025-05-05,6,16980.43,New,Burnsland,Corporate/Pop-up
+CUST00703,Rural,2025-07-02,10,16693.52,New,Port Kathleenport,Website
+CUST00704,Suburban,2024-12-07,5,23884.46,Loyal,Jeffreyport,Corporate/Pop-up
+CUST00705,Rural,2025-01-29,3,18451.18,Guest,Cunninghamfort,Myntra
+CUST00706,Urban,2025-06-26,3,47508.05,Guest,New Dannyside,Website
+CUST00707,Urban,2025-10-10,4,36904.1,Returning,Amberton,Amazon
+CUST00708,Rural,2025-09-16,1,30305.26,Returning,Paynechester,Website
+CUST00709,Suburban,2025-01-03,1,20009.24,Loyal,West Nancy,Website
+CUST00710,Rural,2024-12-07,1,33774.56,New,Bakerland,Website
+CUST00711,Rural,2025-05-14,2,22005.23,Guest,Port Lisaborough,Website
+CUST00712,Rural,2025-10-05,5,24771.02,Returning,Michellechester,Amazon
+CUST00713,Rural,2025-01-28,1,16453.59,New,Port Jamie,Myntra
+CUST00714,Rural,2025-02-13,10,35634.86,Guest,New Michaelview,Website
+CUST00715,Rural,2025-07-14,10,7651.26,New,West Tiffany,Website
+CUST00716,Suburban,2025-03-18,4,31232.09,Loyal,Ashleyhaven,Amazon
+CUST00717,Suburban,2025-11-09,7,16176.86,New,East Sydneychester,Corporate/Pop-up
+CUST00718,Urban,2025-11-16,8,17868.97,New,West Michelleberg,Website
+CUST00719,Rural,2025-08-24,2,45530.24,Guest,East Dustin,Amazon
+CUST00720,Urban,2025-03-30,9,5602.31,New,Port Megan,Myntra
+CUST00721,Rural,2025-04-26,4,23924.06,Loyal,Thomasview,Myntra
+CUST00722,Suburban,2025-07-26,1,6790.83,Returning,Brooksland,Website
+CUST00723,Suburban,2025-07-29,6,40476.61,Loyal,South Zacharyview,Corporate/Pop-up
+CUST00724,Rural,2025-08-21,2,6559.93,New,Shawnfort,Website
+CUST00725,Urban,2025-04-01,3,17775.72,Guest,Port Kimland,Myntra
+CUST00726,Rural,2025-09-04,2,19885.86,Loyal,Reidstad,Amazon
+CUST00727,Urban,2025-10-21,7,21212.01,Guest,Port Amandaborough,Myntra
+CUST00728,Suburban,2025-05-10,8,40395.16,Returning,South Joseph,Website
+CUST00729,Urban,2025-10-12,1,49115.32,Returning,Matthewshire,Website
+CUST00730,Suburban,2025-01-14,10,25168.39,Guest,Kramerton,Amazon
+CUST00731,Rural,2024-12-12,7,39399.89,New,Lake Kristenmouth,Amazon
+CUST00732,Suburban,2024-12-01,8,7421.0,Guest,Port Ericmouth,Corporate/Pop-up
+CUST00733,Urban,2024-11-25,2,14557.42,Loyal,Harrisberg,Website
+CUST00734,Rural,2025-11-02,9,38841.38,Returning,Erikview,Myntra
+CUST00735,Rural,2024-12-31,9,35035.6,New,Johnstad,Corporate/Pop-up
+CUST00736,Rural,2025-08-10,4,25132.62,Guest,North Randy,Amazon
+CUST00737,Rural,2025-03-23,10,4619.17,Returning,South Diana,Corporate/Pop-up
+CUST00738,Suburban,2025-08-25,3,5593.53,Guest,North Jasonland,Myntra
+CUST00739,Urban,2025-01-15,6,48566.96,New,New Erin,Amazon
+CUST00740,Rural,2024-11-28,7,21357.3,Returning,Lake Matthewville,Website
+CUST00741,Suburban,2025-10-25,8,40460.54,Guest,Bensonfort,Website
+CUST00742,Suburban,2024-12-22,8,17170.95,Guest,South Christopher,Website
+CUST00743,Urban,2025-10-04,7,21792.25,New,North Lawrenceport,Website
+CUST00744,Rural,2025-01-17,10,32601.83,Returning,Ayalaberg,Corporate/Pop-up
+CUST00745,Suburban,2025-08-01,6,41614.93,Returning,North Alyssa,Corporate/Pop-up
+CUST00746,Suburban,2024-11-28,9,38835.99,Guest,South Michael,Myntra
+CUST00747,Rural,2025-02-15,8,7473.12,Returning,South Christina,Website
+CUST00748,Suburban,2025-05-15,6,41834.43,Loyal,North Peggy,Myntra
+CUST00749,Rural,2025-01-18,2,4197.35,Returning,New Jessicastad,Corporate/Pop-up
+CUST00750,Urban,2025-05-10,7,7134.15,Returning,Kyliebury,Amazon
+CUST00751,Urban,2025-03-12,7,12348.3,Returning,East Angelaport,Myntra
+CUST00752,Urban,2025-09-23,7,4232.02,New,Port Melanieport,Corporate/Pop-up
+CUST00753,Suburban,2025-02-12,10,47897.14,Returning,Lake Peter,Corporate/Pop-up
+CUST00754,Urban,2025-08-02,9,37338.27,Guest,Port Rachaelbury,Corporate/Pop-up
+CUST00755,Rural,2025-06-05,3,35207.25,Returning,Rodriguezfort,Amazon
+CUST00756,Urban,2025-07-30,7,33561.05,Loyal,New Pamelatown,Corporate/Pop-up
+CUST00757,Suburban,2025-04-14,10,45963.69,Returning,Davidshire,Myntra
+CUST00758,Suburban,2025-05-07,6,48583.6,Guest,Amyburgh,Amazon
+CUST00759,Urban,2025-09-17,7,30921.17,Loyal,Bestland,Myntra
+CUST00760,Rural,2024-12-01,9,32364.0,Returning,North Joseton,Amazon
+CUST00761,Rural,2025-11-18,5,34957.34,Returning,Port Raymondport,Amazon
+CUST00762,Rural,2025-07-27,9,35326.97,Loyal,Hendersonfurt,Website
+CUST00763,Suburban,2024-12-27,9,25057.76,Guest,West Christopher,Myntra
+CUST00764,Suburban,2024-12-25,1,27091.04,New,Port Eric,Corporate/Pop-up
+CUST00765,Urban,2025-03-31,1,34172.2,Returning,Willisland,Myntra
+CUST00766,Urban,2025-03-25,5,34802.74,Returning,Blairbury,Website
+CUST00767,Rural,2024-12-17,5,11792.04,New,North Sandy,Myntra
+CUST00768,Suburban,2025-01-09,2,31573.22,Returning,Salazarton,Corporate/Pop-up
+CUST00769,Urban,2025-03-25,9,39646.74,Loyal,North Alexander,Website
+CUST00770,Suburban,2025-01-17,7,21995.18,Loyal,East Tylerstad,Website
+CUST00771,Urban,2025-06-16,5,11748.19,Guest,Garyberg,Amazon
+CUST00772,Rural,2025-09-12,6,38245.17,Returning,Jessicaville,Amazon
+CUST00773,Suburban,2025-09-20,8,10516.44,New,West Lindsayview,Amazon
+CUST00774,Urban,2025-06-16,9,7728.98,New,West Jennifershire,Corporate/Pop-up
+CUST00775,Suburban,2025-07-26,9,14683.5,Returning,South Spencerstad,Myntra
+CUST00776,Urban,2024-12-16,6,24383.9,Returning,Villarrealburgh,Website
+CUST00777,Urban,2025-04-16,6,30650.26,Loyal,West Kerri,Corporate/Pop-up
+CUST00778,Rural,2025-11-07,9,19188.11,Loyal,East Joycetown,Amazon
+CUST00779,Urban,2024-12-12,9,5272.47,Returning,East Brandonstad,Corporate/Pop-up
+CUST00780,Rural,2025-04-22,9,21364.02,Loyal,East Sarah,Amazon
+CUST00781,Urban,2025-10-24,6,17891.19,Loyal,New Lindachester,Amazon
+CUST00782,Rural,2025-02-20,9,24793.15,New,Johnmouth,Website
+CUST00783,Rural,2025-03-10,6,23392.03,Returning,New Nathanhaven,Website
+CUST00784,Rural,2025-08-13,6,20305.89,New,East Jeffreyhaven,Corporate/Pop-up
+CUST00785,Suburban,2024-12-12,9,36750.83,New,Jonesmouth,Myntra
+CUST00786,Rural,2025-10-27,9,23386.73,New,Kiaraport,Myntra
+CUST00787,Rural,2025-04-01,4,17375.01,New,New Stephenstad,Website
+CUST00788,Urban,2025-02-10,9,27593.88,New,Anneport,Amazon
+CUST00789,Rural,2025-09-08,4,43517.64,Guest,South Micheal,Website
+CUST00790,Urban,2025-06-04,9,41779.94,Guest,Lake Rachel,Website
+CUST00791,Rural,2025-09-16,3,3140.14,Loyal,East Adam,Website
+CUST00792,Urban,2025-05-03,2,4604.87,Loyal,East Ambertown,Website
+CUST00793,Rural,2025-04-04,4,45727.36,Guest,Port Dianeport,Corporate/Pop-up
+CUST00794,Suburban,2025-01-04,7,22785.2,New,New Tonya,Corporate/Pop-up
+CUST00795,Rural,2025-05-07,2,27672.05,New,Woodwardberg,Website
+CUST00796,Rural,2025-08-28,2,19169.61,New,Christopherbury,Myntra
+CUST00797,Rural,2025-11-08,5,31115.16,Loyal,Haynesstad,Corporate/Pop-up
+CUST00798,Suburban,2025-05-22,7,41461.87,New,New Codyberg,Corporate/Pop-up
+CUST00799,Urban,2025-07-30,9,12553.55,Guest,Jonesshire,Myntra
+CUST00800,Rural,2024-12-19,3,16306.71,Loyal,Batesberg,Website
+CUST00801,Rural,2025-02-24,9,8785.95,New,Josemouth,Website
+CUST00802,Rural,2025-11-19,10,20915.92,New,Haynesmouth,Myntra
+CUST00803,Urban,2025-03-28,6,12163.37,Returning,Nelsonland,Amazon
+CUST00804,Urban,2025-02-11,4,31610.48,Loyal,Port Kayla,Amazon
+CUST00805,Urban,2025-01-06,3,34206.94,New,North Frank,Corporate/Pop-up
+CUST00806,Rural,2025-05-24,9,5510.94,New,Richardside,Myntra
+CUST00807,Urban,2025-04-13,4,36828.28,Guest,South Kyle,Myntra
+CUST00808,Suburban,2025-03-07,3,34222.19,Returning,North Ericport,Website
+CUST00809,Suburban,2025-10-11,10,5350.83,Returning,East Marymouth,Myntra
+CUST00810,Suburban,2025-01-21,8,17760.61,Loyal,Lake Johnstad,Amazon
+CUST00811,Rural,2025-04-27,10,19495.68,Loyal,Lake Kentburgh,Corporate/Pop-up
+CUST00812,Urban,2024-12-07,1,17034.31,Returning,Bondside,Corporate/Pop-up
+CUST00813,Suburban,2025-09-11,6,8446.68,Loyal,North Steven,Corporate/Pop-up
+CUST00814,Suburban,2025-10-03,8,19219.6,Loyal,North Alexander,Corporate/Pop-up
+CUST00815,Rural,2025-10-13,2,10436.97,New,East James,Myntra
+CUST00816,Urban,2025-04-29,9,11428.73,New,Ginaland,Website
+CUST00817,Urban,2025-07-09,9,32318.07,Guest,Samanthaland,Amazon
+CUST00818,Urban,2024-12-03,9,14509.58,Guest,East Rachelmouth,Amazon
+CUST00819,Suburban,2025-10-05,7,12718.72,Loyal,North Rebecca,Amazon
+CUST00820,Suburban,2025-10-13,9,26499.78,Guest,Davidmouth,Myntra
+CUST00821,Rural,2024-12-14,1,33808.57,Returning,New Ryan,Amazon
+CUST00822,Suburban,2025-09-02,3,10598.97,Returning,Crawfordfurt,Corporate/Pop-up
+CUST00823,Suburban,2025-08-17,1,12503.32,Guest,Thompsonborough,Amazon
+CUST00824,Urban,2025-11-12,5,19732.89,New,West Joshua,Amazon
+CUST00825,Rural,2025-11-03,6,20628.47,Guest,North Christina,Website
+CUST00826,Urban,2025-07-22,6,6954.8,Loyal,Lake Kenneth,Myntra
+CUST00827,Rural,2025-05-04,9,29367.69,Guest,Brownview,Corporate/Pop-up
+CUST00828,Suburban,2025-04-22,10,33360.15,New,South James,Myntra
+CUST00829,Suburban,2025-11-03,4,26785.85,Loyal,Lake Virginia,Myntra
+CUST00830,Suburban,2025-06-24,8,44584.25,New,South Kimberlystad,Amazon
+CUST00831,Suburban,2025-05-30,3,13039.56,Loyal,Coopershire,Amazon
+CUST00832,Urban,2025-06-08,3,9553.15,New,Paulburgh,Amazon
+CUST00833,Suburban,2024-12-05,6,36572.27,Guest,Carlatown,Corporate/Pop-up
+CUST00834,Suburban,2025-11-07,4,30357.96,Guest,Brianfort,Website
+CUST00835,Urban,2025-06-18,1,8138.49,Returning,Katiebury,Amazon
+CUST00836,Rural,2025-01-25,9,3881.16,Returning,East Dianeview,Website
+CUST00837,Urban,2025-06-20,5,46277.45,Guest,Port Wendybury,Website
+CUST00838,Rural,2025-07-06,5,47468.19,Returning,Kellyburgh,Corporate/Pop-up
+CUST00839,Rural,2025-02-01,8,43630.52,Returning,New Louis,Amazon
+CUST00840,Suburban,2025-09-07,10,8850.18,Returning,Robintown,Myntra
+CUST00841,Urban,2025-08-25,6,46272.89,New,Staceyshire,Amazon
+CUST00842,Suburban,2025-01-19,7,8346.23,New,Port Vanessa,Amazon
+CUST00843,Rural,2025-11-02,9,34849.66,Returning,Weaverburgh,Website
+CUST00844,Urban,2025-06-03,8,45277.19,New,North Brianbury,Website
+CUST00845,Urban,2024-12-02,8,33650.85,New,Smithborough,Corporate/Pop-up
+CUST00846,Rural,2025-10-04,7,19778.12,New,West Jennifer,Corporate/Pop-up
+CUST00847,Urban,2025-11-16,8,39898.67,Guest,Brianberg,Myntra
+CUST00848,Rural,2025-07-10,10,6690.41,Returning,Port Daniel,Myntra
+CUST00849,Suburban,2025-06-17,4,45684.1,New,Susanstad,Myntra
+CUST00850,Rural,2025-08-25,9,21615.04,Returning,Willismouth,Website
+CUST00851,Rural,2025-03-22,1,29743.38,New,Derekburgh,Website
+CUST00852,Suburban,2025-09-05,4,35012.8,Loyal,Connerfort,Corporate/Pop-up
+CUST00853,Suburban,2025-08-04,2,9429.37,Loyal,Grantside,Myntra
+CUST00854,Rural,2025-08-21,7,29104.17,Loyal,Jeffreyshire,Corporate/Pop-up
+CUST00855,Urban,2025-10-07,7,28501.04,Guest,South Kurt,Amazon
+CUST00856,Suburban,2025-08-19,9,28635.75,Loyal,Davidtown,Myntra
+CUST00857,Rural,2025-08-24,6,39161.34,Guest,Rosalesshire,Amazon
+CUST00858,Rural,2024-12-07,2,37895.08,Guest,New Lucas,Amazon
+CUST00859,Urban,2025-10-05,4,26400.49,Loyal,Lake Ariana,Website
+CUST00860,Urban,2025-11-23,7,48299.37,New,Taylorland,Website
+CUST00861,Urban,2025-02-25,8,46441.37,Guest,Toniburgh,Website
+CUST00862,Urban,2025-07-30,5,12644.97,New,Port Jennamouth,Website
+CUST00863,Rural,2025-05-17,7,46672.88,Guest,West Jasonland,Myntra
+CUST00864,Rural,2025-04-10,10,4758.23,Returning,Kristintown,Corporate/Pop-up
+CUST00865,Suburban,2024-12-13,1,11681.95,Loyal,Kimchester,Amazon
+CUST00866,Urban,2025-01-28,10,26506.3,Returning,Snyderfurt,Amazon
+CUST00867,Rural,2025-04-10,1,19267.52,New,Garciafort,Amazon
+CUST00868,Urban,2025-09-27,5,39424.3,Loyal,East Shannon,Corporate/Pop-up
+CUST00869,Suburban,2025-10-01,10,11614.9,New,West Andrewview,Website
+CUST00870,Urban,2025-01-04,9,15655.7,Loyal,West Georgefurt,Myntra
+CUST00871,Suburban,2025-01-26,4,31105.44,Returning,New Shellyland,Corporate/Pop-up
+CUST00872,Suburban,2025-04-05,10,2223.27,Returning,Bushchester,Corporate/Pop-up
+CUST00873,Rural,2025-08-05,2,28814.27,Loyal,New Pamela,Myntra
+CUST00874,Urban,2025-01-25,9,47922.05,Loyal,North Markborough,Corporate/Pop-up
+CUST00875,Suburban,2025-05-02,10,25214.23,Returning,Donnaport,Myntra
+CUST00876,Suburban,2025-02-25,8,45033.14,New,North Philipside,Corporate/Pop-up
+CUST00877,Urban,2025-10-17,5,5242.6,Returning,Hernandezstad,Amazon
+CUST00878,Suburban,2024-11-26,7,47861.39,New,Millerfort,Myntra
+CUST00879,Urban,2025-02-10,5,6464.45,Loyal,North Jamieport,Website
+CUST00880,Rural,2024-12-26,3,24874.66,Loyal,Anthonyport,Amazon
+CUST00881,Rural,2025-09-25,5,10773.65,Returning,Ruizview,Corporate/Pop-up
+CUST00882,Rural,2024-12-30,4,13273.35,Returning,Lopezfurt,Myntra
+CUST00883,Urban,2025-04-17,4,11732.79,Returning,South Bradley,Myntra
+CUST00884,Urban,2025-05-14,2,7754.17,New,Bakerview,Corporate/Pop-up
+CUST00885,Rural,2025-07-02,1,38683.72,New,East Karenville,Corporate/Pop-up
+CUST00886,Suburban,2024-12-28,10,17140.01,Loyal,Lindseychester,Corporate/Pop-up
+CUST00887,Urban,2025-09-14,9,15452.8,Returning,New Bruce,Amazon
+CUST00888,Urban,2025-04-24,9,40364.96,Guest,Sheppardfort,Website
+CUST00889,Rural,2025-07-05,6,20898.41,Returning,South Kent,Corporate/Pop-up
+CUST00890,Urban,2025-04-27,9,24083.39,New,New Ashleyhaven,Website
+CUST00891,Rural,2025-10-01,4,20212.54,New,North Stacy,Myntra
+CUST00892,Suburban,2025-05-18,10,43368.42,Returning,East Teresa,Myntra
+CUST00893,Urban,2025-10-04,5,24624.58,Loyal,East Brad,Myntra
+CUST00894,Urban,2024-12-25,8,22349.26,Guest,Harrisberg,Myntra
+CUST00895,Suburban,2025-10-14,7,15422.22,Returning,Luisland,Amazon
+CUST00896,Rural,2024-12-28,4,41081.15,Loyal,Hawkinsside,Amazon
+CUST00897,Rural,2025-03-31,7,43102.82,Returning,Apriltown,Amazon
+CUST00898,Rural,2025-09-26,3,24703.38,New,Rodriguezberg,Amazon
+CUST00899,Suburban,2025-01-21,8,8454.64,Loyal,North Annaville,Corporate/Pop-up
+CUST00900,Suburban,2025-09-26,5,28982.65,New,Mikaylastad,Corporate/Pop-up
+CUST00901,Urban,2025-10-31,3,4881.75,Loyal,Bakerfort,Corporate/Pop-up
+CUST00902,Rural,2025-07-05,2,23593.03,Loyal,Johnsonview,Myntra
+CUST00903,Suburban,2025-04-30,6,28896.8,Loyal,New Charlotte,Myntra
+CUST00904,Urban,2025-08-21,7,7819.4,Returning,Williamsmouth,Amazon
+CUST00905,Suburban,2025-08-20,6,17604.33,Guest,North Julie,Corporate/Pop-up
+CUST00906,Urban,2025-11-17,7,31455.86,Guest,Pennytown,Amazon
+CUST00907,Urban,2025-04-05,6,22247.19,Guest,Larryfort,Website
+CUST00908,Urban,2025-10-24,3,18494.02,Loyal,Port Jeremyport,Myntra
+CUST00909,Rural,2025-09-09,5,36100.81,Guest,Schroedermouth,Myntra
+CUST00910,Suburban,2025-03-09,6,37898.98,Guest,Jacobsland,Corporate/Pop-up
+CUST00911,Urban,2025-02-05,3,43002.17,Returning,Lewischester,Amazon
+CUST00912,Rural,2025-09-08,5,47140.99,New,Malonestad,Amazon
+CUST00913,Urban,2025-10-09,7,6944.45,New,New Laceyland,Corporate/Pop-up
+CUST00914,Rural,2025-03-25,1,3265.52,Guest,Taylorhaven,Website
+CUST00915,Urban,2025-11-01,5,31668.9,New,East Jamesborough,Corporate/Pop-up
+CUST00916,Suburban,2025-10-16,4,13875.03,Loyal,East Antonioton,Corporate/Pop-up
+CUST00917,Rural,2025-11-16,3,8301.3,Returning,Janetview,Website
+CUST00918,Urban,2025-04-17,6,43297.7,Loyal,Wagnerville,Corporate/Pop-up
+CUST00919,Suburban,2025-08-16,9,46873.16,Guest,East Nathanmouth,Amazon
+CUST00920,Rural,2025-02-01,9,10497.76,Guest,Matthewsstad,Corporate/Pop-up
+CUST00921,Rural,2025-04-07,9,16863.74,Loyal,Port Patricia,Corporate/Pop-up
+CUST00922,Rural,2025-09-11,4,40625.97,Guest,West Anthonyton,Myntra
+CUST00923,Suburban,2025-01-27,7,14470.74,Loyal,Port Jeffrey,Website
+CUST00924,Urban,2025-02-20,9,41138.23,Returning,West Denise,Myntra
+CUST00925,Suburban,2025-06-12,8,27684.75,Guest,Port Kimberlytown,Corporate/Pop-up
+CUST00926,Suburban,2025-05-28,1,38761.72,Loyal,Lake Glen,Amazon
+CUST00927,Urban,2025-10-02,9,19934.91,Guest,East Johnnyport,Corporate/Pop-up
+CUST00928,Suburban,2025-08-28,4,9836.94,Guest,Rodneyfurt,Corporate/Pop-up
+CUST00929,Urban,2025-10-21,5,5802.07,Returning,Stephenborough,Myntra
+CUST00930,Suburban,2025-05-25,9,40822.82,Guest,Ericafurt,Amazon
+CUST00931,Urban,2025-07-09,3,8557.95,New,North Williamstad,Corporate/Pop-up
+CUST00932,Rural,2025-07-01,8,15062.44,Guest,Kennethville,Amazon
+CUST00933,Suburban,2025-05-31,1,9303.17,New,West Vanessamouth,Amazon
+CUST00934,Urban,2025-10-25,5,14921.37,Guest,Joseport,Website
+CUST00935,Urban,2025-02-06,2,9232.82,Guest,New Kathy,Amazon
+CUST00936,Suburban,2025-11-09,7,16955.68,Guest,Port Meredithfurt,Myntra
+CUST00937,Suburban,2025-08-08,1,17851.94,Returning,Erintown,Website
+CUST00938,Suburban,2025-08-06,7,5426.47,Guest,Brightview,Amazon
+CUST00939,Urban,2025-11-12,5,41228.03,New,Sullivanton,Website
+CUST00940,Rural,2025-07-09,4,20470.3,Guest,West Jessica,Amazon
+CUST00941,Rural,2025-02-19,1,11560.63,New,Knoxstad,Amazon
+CUST00942,Suburban,2025-06-10,7,34709.23,Loyal,Meganside,Myntra
+CUST00943,Urban,2025-02-03,1,37746.78,New,Connorberg,Myntra
+CUST00944,Suburban,2025-09-08,5,11538.73,New,Jessicaside,Amazon
+CUST00945,Urban,2025-09-17,4,32379.63,Loyal,Lake Rachel,Website
+CUST00946,Urban,2025-08-06,5,30065.45,Guest,East Michaelport,Amazon
+CUST00947,Urban,2025-05-07,1,29891.7,Guest,Nathanshire,Amazon
+CUST00948,Suburban,2025-03-19,2,13938.67,Guest,Yorkfort,Website
+CUST00949,Rural,2024-12-15,10,18244.26,New,South Pamelahaven,Website
+CUST00950,Suburban,2025-01-10,3,35663.75,New,Morenochester,Amazon
+CUST00951,Suburban,2024-12-15,4,17203.5,Loyal,East Victoria,Corporate/Pop-up
+CUST00952,Rural,2025-04-07,4,3024.94,Guest,Benitezmouth,Myntra
+CUST00953,Rural,2025-01-19,3,14033.42,New,Michelleburgh,Corporate/Pop-up
+CUST00954,Rural,2025-09-23,8,28833.19,Guest,South Marvinburgh,Amazon
+CUST00955,Rural,2025-03-26,3,28093.79,Loyal,North Shannonborough,Corporate/Pop-up
+CUST00956,Suburban,2025-09-16,10,45894.75,Returning,New Kathy,Website
+CUST00957,Rural,2025-06-03,3,23570.44,Loyal,East Christinachester,Myntra
+CUST00958,Suburban,2025-04-30,1,39244.06,Guest,Sanfordfurt,Amazon
+CUST00959,Urban,2024-11-26,10,43127.81,Returning,New Jamesstad,Myntra
+CUST00960,Rural,2024-11-30,2,33597.89,Guest,Katherinehaven,Amazon
+CUST00961,Rural,2025-02-07,8,38755.24,Returning,Lake Adambury,Myntra
+CUST00962,Suburban,2025-02-20,7,32763.39,New,Larryville,Website
+CUST00963,Rural,2025-04-22,2,4101.31,Returning,Garyton,Amazon
+CUST00964,Urban,2025-03-20,4,7138.65,Returning,Stephenhaven,Website
+CUST00965,Urban,2025-07-14,10,32804.08,Guest,Ryanberg,Corporate/Pop-up
+CUST00966,Rural,2025-04-07,10,35663.07,Loyal,Howardborough,Website
+CUST00967,Suburban,2025-01-28,4,31085.77,New,Smithbury,Website
+CUST00968,Urban,2025-09-03,8,46563.38,New,East Jessica,Corporate/Pop-up
+CUST00969,Rural,2025-07-12,1,19324.45,Guest,North Michael,Myntra
+CUST00970,Rural,2025-08-04,1,41534.86,Loyal,South Nancyview,Website
+CUST00971,Rural,2025-09-20,2,42053.91,New,New Virginiaville,Amazon
+CUST00972,Rural,2025-08-05,2,6858.81,Returning,North Hannahchester,Corporate/Pop-up
+CUST00973,Urban,2025-05-16,4,27257.22,Returning,Martinezview,Amazon
+CUST00974,Rural,2025-05-28,9,21928.86,New,East Heather,Myntra
+CUST00975,Rural,2025-07-27,8,35722.42,Guest,West Robertville,Website
+CUST00976,Urban,2025-08-09,3,28398.34,Loyal,Cindyberg,Amazon
+CUST00977,Rural,2025-05-06,10,23264.58,Loyal,New Jenniferville,Myntra
+CUST00978,Rural,2025-03-14,6,42552.99,Guest,Port Danielborough,Corporate/Pop-up
+CUST00979,Rural,2025-07-19,6,31203.84,Returning,Port Jose,Corporate/Pop-up
+CUST00980,Rural,2025-06-16,5,19280.41,Guest,West Jade,Corporate/Pop-up
+CUST00981,Suburban,2025-03-19,1,36863.04,Loyal,North Amy,Website
+CUST00982,Rural,2025-11-13,3,49683.78,Loyal,Lake Sarah,Website
+CUST00983,Suburban,2025-04-02,4,12311.5,Loyal,North Alexander,Website
+CUST00984,Rural,2024-12-29,5,46117.38,Returning,Port Audreyfort,Website
+CUST00985,Urban,2025-01-21,8,19071.48,Returning,Port Williamville,Myntra
+CUST00986,Suburban,2025-11-11,10,13993.13,Loyal,Dawnmouth,Myntra
+CUST00987,Urban,2025-03-19,10,21190.32,Returning,Stevenville,Website
+CUST00988,Rural,2025-10-06,6,40059.4,Returning,Port Benjamin,Corporate/Pop-up
+CUST00989,Rural,2025-03-17,10,41336.73,New,Lauriemouth,Myntra
+CUST00990,Urban,2025-05-09,10,20314.21,New,North Melissaton,Myntra
+CUST00991,Suburban,2024-11-28,7,21993.04,New,Lake Deborah,Amazon
+CUST00992,Rural,2025-04-01,10,46575.35,Guest,Patriciaview,Website
+CUST00993,Suburban,2025-11-01,9,3976.75,Returning,West Lisaburgh,Myntra
+CUST00994,Rural,2025-01-08,4,9353.48,Guest,Rossmouth,Corporate/Pop-up
+CUST00995,Rural,2025-03-10,10,26227.01,Returning,Vaughnfort,Corporate/Pop-up
+CUST00996,Suburban,2025-10-01,7,9104.6,Loyal,Banksburgh,Website
+CUST00997,Suburban,2025-01-07,10,37775.12,Guest,Lake Jessica,Myntra
+CUST00998,Urban,2025-10-18,7,26087.51,Returning,North Robert,Amazon
+CUST00999,Suburban,2025-07-12,9,11509.21,Guest,Phammouth,Amazon
+CUST01000,Rural,2025-02-03,10,49859.78,Returning,Maxwelltown,Amazon
+CUST01001,Urban,2025-10-25,5,39285.05,Loyal,South Samantha,Website
+CUST01002,Urban,2025-01-07,7,22329.95,Loyal,Alexanderland,Amazon
+CUST01003,Suburban,2025-03-06,6,30506.1,New,Alexanderhaven,Myntra
+CUST01004,Urban,2025-09-19,6,31578.61,Guest,Lake Morgan,Amazon
+CUST01005,Suburban,2025-06-14,1,46362.23,Returning,South Dorothybury,Amazon
+CUST01006,Rural,2025-05-31,6,9487.58,New,Elizabethfurt,Website
+CUST01007,Rural,2025-01-21,1,13666.32,Returning,North Dawnburgh,Myntra
+CUST01008,Urban,2025-06-09,6,35302.17,New,Christianburgh,Myntra
+CUST01009,Suburban,2024-12-24,8,3091.91,Returning,Floresmouth,Amazon
+CUST01010,Urban,2025-03-13,9,27116.76,Loyal,New Jeffreyfurt,Corporate/Pop-up
+CUST01011,Rural,2025-04-30,3,35363.41,New,North Stephen,Corporate/Pop-up
+CUST01012,Rural,2025-10-02,9,4087.14,Returning,Millerfort,Website
+CUST01013,Suburban,2025-05-17,4,39881.05,Loyal,Davidfort,Website
+CUST01014,Suburban,2025-09-10,1,5196.69,Loyal,North Richardton,Myntra
+CUST01015,Urban,2025-06-29,1,16039.79,Guest,Port Christopherport,Amazon
+CUST01016,Suburban,2025-11-05,9,48877.37,New,Lake Emily,Myntra
+CUST01017,Suburban,2025-04-06,10,27514.91,Returning,Marciabury,Amazon
+CUST01018,Rural,2025-10-18,8,28913.0,New,Riverafort,Website
+CUST01019,Urban,2025-08-30,9,16636.52,Guest,Jenniferville,Corporate/Pop-up
+CUST01020,Rural,2025-01-01,3,2881.87,Loyal,North Matthew,Myntra
+CUST01021,Rural,2025-10-13,5,13337.83,Loyal,Amystad,Website
+CUST01022,Rural,2025-08-24,5,44176.51,New,North Pennyfort,Myntra
+CUST01023,Urban,2025-01-18,3,18405.74,Guest,Rodriguezborough,Amazon
+CUST01024,Urban,2025-02-05,7,26994.46,Returning,Port Philipmouth,Corporate/Pop-up
+CUST01025,Urban,2025-10-11,10,9331.96,Loyal,Lake Matthew,Myntra
+CUST01026,Suburban,2025-09-15,9,8325.06,Returning,Williamsshire,Amazon
+CUST01027,Urban,2025-01-11,5,35049.54,Returning,Ellisshire,Corporate/Pop-up
+CUST01028,Urban,2025-06-08,10,46021.38,Loyal,South Adam,Website
+CUST01029,Rural,2025-09-06,9,47532.88,New,New Savannahshire,Amazon
+CUST01030,Suburban,2025-05-31,3,36899.82,Loyal,Lake Beth,Corporate/Pop-up
+CUST01031,Suburban,2025-09-04,5,23264.22,Loyal,North Paul,Amazon
+CUST01032,Urban,2025-07-16,2,8314.2,New,Williamfurt,Myntra
+CUST01033,Rural,2025-05-06,10,31393.38,Returning,West Raymond,Amazon
+CUST01034,Rural,2025-04-07,1,19244.54,Guest,Shawnberg,Amazon
+CUST01035,Rural,2025-01-17,10,24500.65,Loyal,Morrisonhaven,Amazon
+CUST01036,Suburban,2025-03-21,8,24744.65,Returning,Jenniferside,Amazon
+CUST01037,Urban,2025-07-28,1,21612.28,New,East Jason,Myntra
+CUST01038,Suburban,2025-08-29,4,37633.6,Returning,Glendaberg,Amazon
+CUST01039,Urban,2025-08-27,3,46500.95,Guest,New Amy,Corporate/Pop-up
+CUST01040,Rural,2025-07-30,6,43605.2,Returning,Jenniferstad,Corporate/Pop-up
+CUST01041,Suburban,2025-07-01,1,31180.64,Guest,Aguilarchester,Myntra
+CUST01042,Suburban,2025-08-13,10,47078.68,New,Nataliechester,Website
+CUST01043,Suburban,2025-10-04,8,41696.48,New,New Danielfurt,Amazon
+CUST01044,Rural,2025-01-20,9,20989.34,New,Lake Brianview,Corporate/Pop-up
+CUST01045,Rural,2025-09-12,1,11112.82,Guest,West Frances,Corporate/Pop-up
+CUST01046,Suburban,2025-01-20,5,24144.66,Guest,Lake Kristenborough,Myntra
+CUST01047,Rural,2025-09-13,1,35117.74,Returning,West Lisaville,Corporate/Pop-up
+CUST01048,Rural,2025-07-22,8,6341.16,New,Lake Deborah,Amazon
+CUST01049,Rural,2025-04-25,9,8494.72,Guest,New Kristen,Myntra
+CUST01050,Suburban,2025-10-01,1,10586.17,Returning,Heatherton,Corporate/Pop-up
+CUST01051,Urban,2025-11-19,5,17555.59,Returning,Hughesmouth,Website
+CUST01052,Urban,2025-06-27,2,35898.88,Loyal,North Juliaborough,Website
+CUST01053,Rural,2025-07-24,7,36889.94,Returning,Greerstad,Corporate/Pop-up
+CUST01054,Rural,2025-09-14,7,4107.49,Returning,Port Jenny,Myntra
+CUST01055,Rural,2025-02-08,3,9781.96,Returning,Shaneland,Amazon
+CUST01056,Rural,2025-02-05,1,22139.92,Loyal,Lake Willie,Corporate/Pop-up
+CUST01057,Suburban,2025-04-20,3,7642.59,Returning,South Joshuaview,Amazon
+CUST01058,Urban,2025-01-14,10,38739.0,New,New Meghan,Corporate/Pop-up
+CUST01059,Suburban,2024-11-27,8,28088.06,New,Stevenberg,Corporate/Pop-up
+CUST01060,Urban,2024-12-10,4,30265.39,Guest,West Candice,Corporate/Pop-up
+CUST01061,Suburban,2025-09-21,8,5811.44,New,Tracyshire,Amazon
+CUST01062,Rural,2025-06-26,5,31748.77,Returning,Charlesmouth,Website
+CUST01063,Urban,2025-06-17,3,4643.07,Loyal,East Abigail,Website
+CUST01064,Urban,2025-09-26,1,34015.83,Loyal,South Amy,Myntra
+CUST01065,Urban,2025-04-30,1,7226.61,Returning,West Jeffreyborough,Amazon
+CUST01066,Rural,2025-08-09,5,31332.31,Returning,Markport,Corporate/Pop-up
+CUST01067,Rural,2025-02-17,10,19289.06,New,Barajastown,Website
+CUST01068,Suburban,2025-01-08,6,19691.33,Guest,Seanbury,Website
+CUST01069,Suburban,2024-12-10,9,5116.44,Guest,Patrickville,Amazon
+CUST01070,Urban,2025-04-23,5,17802.01,Guest,Amberport,Amazon
+CUST01071,Rural,2024-12-04,4,31378.58,New,Williehaven,Website
+CUST01072,Suburban,2025-05-17,10,46826.8,Loyal,Williamsborough,Corporate/Pop-up
+CUST01073,Rural,2025-03-29,6,14463.68,Loyal,North Garyside,Amazon
+CUST01074,Rural,2025-06-20,10,25827.05,Guest,Lake Cameronborough,Corporate/Pop-up
+CUST01075,Urban,2025-10-26,10,13170.64,Loyal,Houstonborough,Amazon
+CUST01076,Urban,2025-06-21,2,3151.37,New,Lucasland,Amazon
+CUST01077,Rural,2025-09-11,7,21873.97,Loyal,North Stephen,Myntra
+CUST01078,Rural,2025-04-02,4,2542.27,Returning,North Charlesburgh,Myntra
+CUST01079,Suburban,2025-09-29,2,16773.08,Loyal,Angelashire,Website
+CUST01080,Urban,2025-10-10,6,18385.36,New,West Rickey,Amazon
+CUST01081,Urban,2025-05-19,6,42023.61,Guest,Hamiltontown,Corporate/Pop-up
+CUST01082,Urban,2025-04-25,3,25111.79,Guest,New Adamland,Myntra
+CUST01083,Suburban,2025-09-14,7,46533.92,New,Lake Melaniestad,Myntra
+CUST01084,Rural,2025-11-20,6,28648.51,New,West Kristinport,Amazon
+CUST01085,Rural,2025-07-18,6,40377.7,Loyal,West Kathymouth,Website
+CUST01086,Urban,2025-04-22,5,42355.48,Loyal,Shorttown,Corporate/Pop-up
+CUST01087,Rural,2025-05-28,9,42435.48,Guest,New Jeffrey,Amazon
+CUST01088,Rural,2025-09-11,2,43500.5,Loyal,Roblesside,Myntra
+CUST01089,Rural,2025-03-19,1,15031.88,New,West Erica,Corporate/Pop-up
+CUST01090,Urban,2025-11-15,6,23691.5,Loyal,Susantown,Amazon
+CUST01091,Rural,2025-06-27,5,10400.61,Loyal,North Bobby,Website
+CUST01092,Urban,2025-07-05,2,23301.16,New,Medinaland,Corporate/Pop-up
+CUST01093,Rural,2025-03-23,3,11130.16,Guest,Lake Judith,Myntra
+CUST01094,Suburban,2025-09-02,3,38935.11,New,Jasonhaven,Amazon
+CUST01095,Urban,2025-01-19,1,24049.68,New,East Jeffrey,Website
+CUST01096,Suburban,2025-10-15,1,34978.51,New,Jamesburgh,Myntra
+CUST01097,Suburban,2025-08-12,1,6948.94,Loyal,Port Karenside,Website
+CUST01098,Rural,2025-05-23,5,32664.84,Returning,West Emilyview,Myntra
+CUST01099,Urban,2025-01-02,4,15755.23,Loyal,Lake Beverly,Corporate/Pop-up
+CUST01100,Rural,2025-04-02,2,15087.4,Returning,Davidbury,Myntra
+CUST01101,Urban,2025-01-02,1,47998.31,New,Christineborough,Amazon
+CUST01102,Rural,2025-03-28,6,28369.55,Loyal,Hayesport,Amazon
+CUST01103,Rural,2025-08-21,5,29555.98,Returning,New Ashley,Website
+CUST01104,Suburban,2025-10-04,10,44827.67,Guest,Susanburgh,Website
+CUST01105,Urban,2024-11-26,1,24595.31,New,Johnbury,Website
+CUST01106,Suburban,2025-08-28,1,6133.74,Guest,Hillstad,Amazon
+CUST01107,Rural,2025-01-16,10,44781.24,Guest,Nataliemouth,Myntra
+CUST01108,Suburban,2025-05-16,6,41237.21,New,Kimfort,Corporate/Pop-up
+CUST01109,Rural,2025-06-27,3,6459.98,Guest,East Debbieland,Website
+CUST01110,Suburban,2025-10-17,5,34854.94,Guest,Micheleberg,Corporate/Pop-up
+CUST01111,Urban,2025-11-06,4,8898.64,Loyal,West Jessica,Myntra
+CUST01112,Suburban,2025-07-26,3,35581.5,Loyal,Lake Charlestown,Myntra
+CUST01113,Suburban,2025-10-20,8,3452.68,Guest,Port Bonniefurt,Website
+CUST01114,Suburban,2025-09-19,8,24139.6,Returning,North Andrea,Myntra
+CUST01115,Suburban,2025-06-24,10,29584.56,New,Valdezberg,Corporate/Pop-up
+CUST01116,Rural,2025-04-16,2,17641.75,New,Walkershire,Myntra
+CUST01117,Rural,2025-09-05,8,21239.19,Guest,Dennishaven,Amazon
+CUST01118,Rural,2025-06-11,4,28301.55,Guest,South Michaeltown,Corporate/Pop-up
+CUST01119,Urban,2025-08-09,6,11995.43,Guest,Port Tamara,Corporate/Pop-up
+CUST01120,Rural,2025-07-21,6,28137.29,Returning,Port Willie,Amazon
+CUST01121,Rural,2025-05-17,2,37489.62,Guest,East Ashley,Website
+CUST01122,Rural,2025-07-02,10,24219.6,New,Lake Jessica,Corporate/Pop-up
+CUST01123,Urban,2025-11-24,5,47882.41,New,Billyfort,Website
+CUST01124,Rural,2025-02-23,10,39024.48,Guest,West Miketon,Myntra
+CUST01125,Suburban,2025-08-11,1,6345.58,Returning,New Rebecca,Website
+CUST01126,Urban,2025-04-14,3,23742.77,Loyal,Harrisonmouth,Corporate/Pop-up
+CUST01127,Rural,2025-11-02,10,23463.67,Returning,North Tinamouth,Myntra
+CUST01128,Suburban,2025-01-04,10,40128.64,Loyal,Maryview,Corporate/Pop-up
+CUST01129,Rural,2025-07-07,6,49533.88,New,South Desiree,Corporate/Pop-up
+CUST01130,Urban,2025-04-15,5,4995.71,New,New Johnbury,Website
+CUST01131,Rural,2025-06-13,9,41396.16,Loyal,Gomezstad,Website
+CUST01132,Suburban,2025-06-02,1,13291.58,Guest,Eatontown,Myntra
+CUST01133,Rural,2025-06-07,7,21489.57,Guest,South Gabriel,Amazon
+CUST01134,Rural,2024-12-24,3,24793.83,Returning,Jasonburgh,Corporate/Pop-up
+CUST01135,Suburban,2025-01-25,7,9404.83,Returning,Carolynville,Amazon
+CUST01136,Urban,2025-08-08,2,33122.68,Returning,South Lisa,Corporate/Pop-up
+CUST01137,Rural,2025-08-31,7,48798.8,Returning,South Emmafort,Website
+CUST01138,Urban,2025-02-14,7,43287.33,Guest,Lake Martha,Amazon
+CUST01139,Suburban,2024-12-03,9,22357.98,Guest,North David,Corporate/Pop-up
+CUST01140,Suburban,2025-07-13,4,10917.97,New,East Crystal,Corporate/Pop-up
+CUST01141,Rural,2024-12-10,4,36182.24,Loyal,North Gabriel,Corporate/Pop-up
+CUST01142,Rural,2025-11-18,10,19614.56,New,New Susan,Corporate/Pop-up
+CUST01143,Rural,2025-07-15,6,7431.89,Guest,Lake Jessicaport,Website
+CUST01144,Urban,2024-12-28,9,49211.8,Loyal,South Catherine,Corporate/Pop-up
+CUST01145,Rural,2025-05-27,2,27121.13,New,Jacksonchester,Amazon
+CUST01146,Suburban,2025-07-16,2,34835.55,Loyal,Port Brandi,Website
+CUST01147,Suburban,2025-09-19,9,39369.3,Guest,New Donna,Corporate/Pop-up
+CUST01148,Rural,2025-03-07,8,29550.33,Loyal,Lake Gina,Corporate/Pop-up
+CUST01149,Suburban,2025-11-18,5,15882.01,New,Carlsonland,Myntra
+CUST01150,Rural,2025-02-22,10,14501.27,Guest,Cruzville,Amazon
+CUST01151,Rural,2024-12-01,1,33503.35,Loyal,New Michele,Website
+CUST01152,Suburban,2025-06-08,8,5960.49,New,Serranoville,Myntra
+CUST01153,Suburban,2025-02-01,3,31558.29,Loyal,Valenzuelaton,Myntra
+CUST01154,Urban,2025-10-31,2,30983.43,Returning,North Timothyberg,Corporate/Pop-up
+CUST01155,Suburban,2025-11-10,3,14540.12,Returning,Port Erikachester,Corporate/Pop-up
+CUST01156,Urban,2025-06-15,9,43376.69,Loyal,Woodton,Website
+CUST01157,Urban,2025-08-22,10,46829.21,Returning,Perezfort,Corporate/Pop-up
+CUST01158,Suburban,2025-09-27,7,13421.48,Guest,Bellshire,Amazon
+CUST01159,Urban,2025-01-01,10,37249.33,Loyal,Andersonfort,Website
+CUST01160,Rural,2025-09-18,5,38263.23,New,Port Christopher,Website
+CUST01161,Urban,2025-07-15,8,21139.75,Loyal,Scotttown,Corporate/Pop-up
+CUST01162,Rural,2025-08-27,9,13215.74,Guest,New Alexandrahaven,Corporate/Pop-up
+CUST01163,Suburban,2024-11-27,3,27461.22,Guest,Penamouth,Website
+CUST01164,Suburban,2025-05-02,8,20336.2,Loyal,Danielchester,Website
+CUST01165,Urban,2025-08-05,9,32596.36,Guest,Joseside,Myntra
+CUST01166,Suburban,2025-05-08,5,14820.22,New,Cherylfurt,Myntra
+CUST01167,Rural,2025-09-14,10,20775.38,Returning,South Andrea,Amazon
+CUST01168,Rural,2025-06-29,6,34530.47,Returning,Whiteside,Myntra
+CUST01169,Rural,2025-06-28,1,34294.49,New,Kingport,Website
+CUST01170,Suburban,2025-07-07,2,27212.68,Guest,Kimfurt,Myntra
+CUST01171,Urban,2025-09-06,5,14091.01,New,Port Michelle,Website
+CUST01172,Rural,2025-01-10,2,4730.33,Returning,South Krista,Website
+CUST01173,Rural,2025-01-26,2,6146.55,Returning,East Williammouth,Corporate/Pop-up
+CUST01174,Rural,2025-10-02,10,40553.6,Returning,East Paultown,Website
+CUST01175,Rural,2025-10-03,3,14160.12,Guest,Port Dustinchester,Website
+CUST01176,Rural,2024-12-29,8,46289.38,Loyal,West Jeffreyland,Corporate/Pop-up
+CUST01177,Rural,2025-07-19,6,14352.16,New,Lake Patrickfurt,Myntra
+CUST01178,Urban,2025-07-21,7,20652.34,New,Jenniferton,Myntra
+CUST01179,Suburban,2025-09-21,3,23147.59,Guest,Lake Troy,Amazon
+CUST01180,Rural,2024-11-29,7,10565.22,Guest,Port Diane,Website
+CUST01181,Urban,2025-10-03,9,38897.95,Returning,Jameshaven,Website
+CUST01182,Suburban,2025-06-13,5,6957.78,New,New Gavin,Website
+CUST01183,Rural,2024-12-09,5,39307.38,New,Johntown,Corporate/Pop-up
+CUST01184,Urban,2025-01-25,1,46778.9,Guest,West Kimberlystad,Myntra
+CUST01185,Urban,2025-08-12,6,45421.64,New,Sullivanborough,Corporate/Pop-up
+CUST01186,Suburban,2025-06-14,7,21387.81,New,Lake Janeland,Amazon
+CUST01187,Urban,2025-06-26,7,47799.46,Guest,Jessicaside,Website
+CUST01188,Rural,2025-11-15,9,46882.03,Loyal,Michaelview,Myntra
+CUST01189,Rural,2025-02-20,5,21229.51,New,South Sarah,Myntra
+CUST01190,Rural,2025-07-06,6,5861.93,Guest,West Gregoryhaven,Myntra
+CUST01191,Rural,2025-01-05,4,10477.68,New,New Kellyville,Corporate/Pop-up
+CUST01192,Rural,2025-10-02,4,16345.78,Guest,Nancyshire,Website
+CUST01193,Rural,2025-03-02,6,25352.17,Guest,Churchshire,Amazon
+CUST01194,Urban,2025-05-31,1,11268.45,Returning,Port Matthew,Corporate/Pop-up
+CUST01195,Suburban,2025-09-22,2,40051.48,Loyal,Maldonadoshire,Corporate/Pop-up
+CUST01196,Rural,2025-10-25,8,48395.56,New,South Darrenland,Website
+CUST01197,Suburban,2025-04-22,1,18210.49,New,Lake Jacqueline,Corporate/Pop-up
+CUST01198,Urban,2025-10-01,4,40740.98,Guest,Robertstad,Amazon
+CUST01199,Rural,2025-06-13,10,13183.31,New,Lake Marilynbury,Website
+CUST01200,Rural,2025-03-16,3,25466.95,New,South Emilymouth,Corporate/Pop-up
+CUST01201,Rural,2024-12-24,1,13648.76,Returning,South Lee,Website
+CUST01202,Urban,2025-02-17,1,45423.79,New,Ianborough,Corporate/Pop-up
+CUST01203,Rural,2025-06-06,3,42096.9,New,East Jill,Website
+CUST01204,Urban,2025-10-29,8,30558.92,Returning,Jamieborough,Website
+CUST01205,Urban,2025-10-15,7,18192.47,Guest,Port Christine,Myntra
+CUST01206,Urban,2025-01-24,10,28202.47,Loyal,North Samanthafort,Amazon
+CUST01207,Urban,2025-07-21,10,10325.49,New,Port Mercedeston,Website
+CUST01208,Suburban,2025-10-20,3,38362.4,Returning,Watsonmouth,Myntra
+CUST01209,Rural,2025-06-04,3,23055.74,New,Travishaven,Amazon
+CUST01210,Urban,2025-03-13,10,20054.29,Returning,Walkershire,Website
+CUST01211,Suburban,2025-01-13,2,2304.78,Returning,New Laurenfort,Website
+CUST01212,Rural,2025-11-24,10,44571.93,Guest,New Michaelburgh,Corporate/Pop-up
+CUST01213,Rural,2025-05-21,3,11895.69,Loyal,Lake Aprilmouth,Corporate/Pop-up
+CUST01214,Suburban,2025-08-19,4,47028.3,New,North Emilyfurt,Amazon
+CUST01215,Rural,2025-07-08,8,31378.39,New,West Michaelview,Myntra
+CUST01216,Suburban,2025-02-05,7,2219.36,Returning,Joelfort,Amazon
+CUST01217,Urban,2025-07-21,9,48885.99,Loyal,Michaelfort,Amazon
+CUST01218,Suburban,2025-05-08,4,15268.48,Returning,South Jaclyn,Website
+CUST01219,Urban,2025-04-18,8,25880.71,Returning,Melissaview,Website
+CUST01220,Urban,2025-05-19,6,15683.1,Guest,New David,Myntra
+CUST01221,Suburban,2025-07-06,10,40647.38,Guest,Port Cory,Website
+CUST01222,Urban,2025-03-09,1,46393.34,Returning,New Ryan,Amazon
+CUST01223,Urban,2025-04-21,8,26715.38,New,East Lauren,Amazon
+CUST01224,Rural,2025-09-07,8,30449.92,Loyal,South Linda,Corporate/Pop-up
+CUST01225,Urban,2025-02-01,6,13043.04,New,Porterhaven,Myntra
+CUST01226,Urban,2025-06-20,2,13381.68,Guest,Kristenport,Amazon
+CUST01227,Suburban,2025-03-02,4,5529.43,Guest,South Coreyburgh,Website
+CUST01228,Suburban,2024-12-18,3,12375.93,Guest,Port Jonathan,Amazon
+CUST01229,Suburban,2025-10-16,6,8547.42,Returning,South Julieview,Myntra
+CUST01230,Suburban,2025-04-14,4,18122.78,New,Annview,Website
+CUST01231,Suburban,2025-04-07,3,7333.24,Guest,South Davidborough,Corporate/Pop-up
+CUST01232,Suburban,2025-07-07,3,38496.3,Returning,Port Justin,Myntra
+CUST01233,Rural,2025-03-31,3,39898.25,Returning,Hamptonmouth,Amazon
+CUST01234,Urban,2025-11-05,7,43134.74,Guest,South Christinamouth,Amazon
+CUST01235,Rural,2025-07-28,8,42175.47,Loyal,Port Gary,Website
+CUST01236,Rural,2025-10-04,7,37336.59,Returning,Robertshire,Amazon
+CUST01237,Suburban,2025-05-01,7,29814.42,Returning,North Fernandobury,Website
+CUST01238,Suburban,2025-03-26,1,3922.82,Guest,Deniseview,Website
+CUST01239,Suburban,2025-07-18,9,20927.37,New,Nelsonmouth,Corporate/Pop-up
+CUST01240,Suburban,2025-09-24,4,5988.39,New,Juliehaven,Corporate/Pop-up
+CUST01241,Urban,2025-05-18,3,19203.47,Returning,Jacksontown,Website
+CUST01242,Urban,2025-01-12,8,34113.71,Returning,Lake Johnathan,Corporate/Pop-up
+CUST01243,Rural,2025-09-09,10,3171.85,Guest,East Garrettville,Corporate/Pop-up
+CUST01244,Urban,2025-01-01,7,10877.4,Loyal,South Amytown,Corporate/Pop-up
+CUST01245,Rural,2025-09-20,1,43298.37,New,Warrenland,Corporate/Pop-up
+CUST01246,Rural,2025-01-04,6,27484.18,Loyal,Christineland,Corporate/Pop-up
+CUST01247,Suburban,2025-08-06,10,28036.89,Returning,Parkerbury,Website
+CUST01248,Rural,2025-09-07,6,37316.52,New,Scottberg,Myntra
+CUST01249,Urban,2025-01-14,2,20381.84,Guest,North Austin,Website
+CUST01250,Suburban,2025-04-12,6,10412.84,New,Michellemouth,Amazon
+CUST01251,Urban,2025-10-29,6,13454.37,New,Amyberg,Corporate/Pop-up
+CUST01252,Rural,2025-08-22,10,43814.31,Returning,New Carla,Amazon
+CUST01253,Suburban,2025-07-28,6,45100.79,Guest,Millsside,Myntra
+CUST01254,Urban,2025-03-25,2,19895.06,Guest,Timothybury,Corporate/Pop-up
+CUST01255,Rural,2025-10-03,9,41818.87,Guest,South Kylechester,Myntra
+CUST01256,Suburban,2025-03-05,10,19671.0,New,West Alex,Amazon
+CUST01257,Suburban,2025-06-16,2,5848.18,Returning,West Justin,Myntra
+CUST01258,Urban,2025-06-20,2,9908.78,New,Lake Sandrafort,Amazon
+CUST01259,Suburban,2025-03-21,3,43999.67,New,Port Russellport,Myntra
+CUST01260,Suburban,2025-07-14,9,46722.63,Guest,Port Adrian,Myntra
+CUST01261,Suburban,2025-04-19,8,37410.04,New,South Nicole,Myntra
+CUST01262,Urban,2025-05-13,2,3057.76,Returning,Wrightfurt,Myntra
+CUST01263,Suburban,2025-10-12,10,18454.04,Loyal,Walkerland,Corporate/Pop-up
+CUST01264,Rural,2025-05-07,9,42411.58,Guest,New Kathy,Corporate/Pop-up
+CUST01265,Suburban,2025-11-13,10,8333.8,Loyal,Justinside,Amazon
+CUST01266,Suburban,2025-10-05,4,25243.67,Loyal,Robertland,Website
+CUST01267,Urban,2025-02-03,6,15650.34,Returning,West Daniel,Amazon
+CUST01268,Rural,2025-05-20,9,15691.84,Returning,Nelsonfort,Amazon
+CUST01269,Urban,2025-02-05,4,7612.03,Loyal,Andrewton,Amazon
+CUST01270,Suburban,2025-06-20,5,19744.26,Returning,East Teresaport,Website
+CUST01271,Rural,2025-03-09,6,48945.08,Returning,Lake Samuel,Myntra
+CUST01272,Suburban,2024-11-28,9,48822.35,Loyal,North Edward,Website
+CUST01273,Urban,2025-06-04,7,46691.31,Returning,West Robert,Corporate/Pop-up
+CUST01274,Suburban,2025-09-26,3,2206.13,Loyal,Boltonmouth,Myntra
+CUST01275,Suburban,2025-08-22,5,48541.07,Returning,West Christopherberg,Corporate/Pop-up
+CUST01276,Suburban,2024-12-16,2,37118.75,New,Kimberlyland,Amazon
+CUST01277,Rural,2025-06-23,9,7610.05,New,Whiteview,Corporate/Pop-up
+CUST01278,Rural,2025-10-08,4,23406.69,New,Claytonville,Myntra
+CUST01279,Urban,2025-09-19,10,32783.01,Returning,South Kelsey,Myntra
+CUST01280,Urban,2025-05-16,1,6012.3,Guest,Lake Virginia,Website
+CUST01281,Rural,2025-02-10,7,11333.6,Loyal,Mossville,Website
+CUST01282,Rural,2025-06-15,6,21082.78,Guest,South Paul,Myntra
+CUST01283,Suburban,2025-03-26,6,2585.16,Loyal,Ericton,Myntra
+CUST01284,Suburban,2025-09-10,8,43966.48,New,West Timothyport,Amazon
+CUST01285,Rural,2025-02-10,8,37593.33,Guest,Paigeborough,Corporate/Pop-up
+CUST01286,Suburban,2025-01-07,3,40672.29,Guest,Lake Ryan,Corporate/Pop-up
+CUST01287,Urban,2024-11-30,10,30700.91,Returning,Port Joshua,Amazon
+CUST01288,Suburban,2025-01-10,8,49442.36,Loyal,Mccormicktown,Website
+CUST01289,Rural,2024-12-11,7,6245.52,Guest,Barkerberg,Myntra
+CUST01290,Suburban,2025-04-18,3,28679.06,Returning,East Ericland,Amazon
+CUST01291,Urban,2025-08-18,7,15894.23,Guest,Sarahton,Website
+CUST01292,Suburban,2024-12-18,10,16587.89,Guest,Deannaside,Amazon
+CUST01293,Urban,2025-09-28,1,9393.15,Loyal,East Tonymouth,Corporate/Pop-up
+CUST01294,Urban,2025-06-29,5,22023.53,Guest,Lindamouth,Amazon
+CUST01295,Urban,2025-09-05,2,38706.48,Guest,North Hannah,Website
+CUST01296,Rural,2025-04-13,6,29891.16,Guest,West Rachel,Myntra
+CUST01297,Rural,2025-06-01,8,48764.42,New,Hansenside,Myntra
+CUST01298,Rural,2025-08-22,10,2842.16,Loyal,Lopezburgh,Amazon
+CUST01299,Rural,2025-06-24,1,9014.58,Guest,Mariomouth,Amazon
+CUST01300,Suburban,2025-03-11,3,4538.64,Loyal,North Amanda,Corporate/Pop-up
+CUST01301,Rural,2025-05-18,6,4338.32,Loyal,Loriside,Website
+CUST01302,Rural,2025-04-16,4,38789.24,Returning,Smithhaven,Website
+CUST01303,Rural,2025-04-21,3,28098.19,Loyal,North Christine,Myntra
+CUST01304,Suburban,2025-04-15,6,6600.0,Loyal,West Jennifer,Amazon
+CUST01305,Urban,2025-08-07,3,26872.2,Loyal,Leefort,Corporate/Pop-up
+CUST01306,Suburban,2025-09-18,6,46203.55,Returning,New Justin,Website
+CUST01307,Urban,2025-05-03,3,26162.38,Returning,Danielhaven,Website
+CUST01308,Suburban,2025-08-07,8,45969.5,New,North Maryberg,Amazon
+CUST01309,Urban,2025-02-02,8,18714.08,Loyal,East Danielborough,Amazon
+CUST01310,Suburban,2025-01-02,10,27109.81,Loyal,New Darlenefurt,Amazon
+CUST01311,Rural,2025-08-07,5,3380.46,New,Foxshire,Amazon
+CUST01312,Urban,2025-03-04,3,35026.26,Loyal,West Jeffreyland,Amazon
+CUST01313,Urban,2024-11-30,3,49093.26,Guest,Lake Travis,Website
+CUST01314,Urban,2025-11-05,1,39185.23,Guest,South Laurieton,Website
+CUST01315,Urban,2025-04-14,2,3574.05,New,Shortton,Corporate/Pop-up
+CUST01316,Urban,2025-10-10,5,4077.51,Loyal,Allisonland,Website
+CUST01317,Urban,2025-10-15,2,46164.71,Returning,Christianborough,Amazon
+CUST01318,Urban,2025-06-14,6,3404.44,Returning,North Jessicaside,Myntra
+CUST01319,Rural,2025-04-23,6,18905.76,Returning,East Alicia,Website
+CUST01320,Urban,2025-03-01,10,38635.71,Returning,New Kara,Amazon
+CUST01321,Suburban,2025-05-05,3,45279.69,New,Port Daniellestad,Website
+CUST01322,Urban,2025-08-13,9,42862.25,Guest,Parkchester,Myntra
+CUST01323,Rural,2025-11-02,10,10886.04,New,East Lauraside,Amazon
+CUST01324,Suburban,2025-04-29,7,22356.41,Returning,Dianeside,Corporate/Pop-up
+CUST01325,Urban,2025-07-15,6,7933.54,New,Mahoneymouth,Amazon
+CUST01326,Suburban,2025-06-26,6,35827.08,New,Meganchester,Website
+CUST01327,Suburban,2025-09-17,8,7554.69,Loyal,Mckenziemouth,Corporate/Pop-up
+CUST01328,Rural,2025-07-19,5,34978.23,Guest,New Amy,Amazon
+CUST01329,Rural,2025-04-19,7,15948.29,Guest,Michaelmouth,Amazon
+CUST01330,Urban,2025-05-17,8,47075.94,Loyal,Smithton,Amazon
+CUST01331,Urban,2025-03-15,8,34260.58,Guest,New Derekport,Corporate/Pop-up
+CUST01332,Rural,2024-11-27,2,7722.46,Guest,Traceyborough,Corporate/Pop-up
+CUST01333,Rural,2025-10-23,10,48923.4,Returning,Andrewview,Website
+CUST01334,Suburban,2025-11-16,4,18254.32,Guest,North Benjamin,Website
+CUST01335,Urban,2025-04-12,7,36809.62,Loyal,East Joseph,Myntra
+CUST01336,Rural,2025-11-05,7,19092.67,Guest,East Jonathan,Corporate/Pop-up
+CUST01337,Rural,2025-03-21,5,9073.96,Guest,New Ricardoborough,Website
+CUST01338,Urban,2025-09-06,5,25488.39,Returning,Lake Markfort,Amazon
+CUST01339,Urban,2025-01-31,2,37414.32,New,Petersenshire,Corporate/Pop-up
+CUST01340,Rural,2025-10-09,1,48659.48,Guest,New Dawnton,Myntra
+CUST01341,Urban,2025-09-04,5,31854.4,New,Millerton,Website
+CUST01342,Rural,2025-11-18,9,38843.46,Guest,Michaelchester,Amazon
+CUST01343,Suburban,2025-05-05,8,25532.02,Loyal,Port Kayleetown,Myntra
+CUST01344,Rural,2025-07-29,9,2848.18,New,Brownhaven,Corporate/Pop-up
+CUST01345,Urban,2024-12-10,7,23605.54,Guest,Amberberg,Corporate/Pop-up
+CUST01346,Suburban,2025-03-31,1,3577.27,Loyal,East Brent,Amazon
+CUST01347,Suburban,2025-09-05,7,8455.44,Guest,Maddoxshire,Corporate/Pop-up
+CUST01348,Urban,2025-06-09,10,34401.18,Guest,East Ryanfurt,Corporate/Pop-up
+CUST01349,Rural,2025-01-21,3,26320.88,Guest,West Christopher,Myntra
+CUST01350,Suburban,2025-07-04,10,48601.8,Loyal,New Raymondland,Myntra
+CUST01351,Suburban,2025-04-28,1,3351.06,New,Ayalaberg,Amazon
+CUST01352,Suburban,2025-09-16,6,40858.56,New,South Anita,Myntra
+CUST01353,Suburban,2025-06-02,2,22551.11,Loyal,Pearsonborough,Corporate/Pop-up
+CUST01354,Suburban,2025-06-30,1,33739.52,Returning,East Charles,Amazon
+CUST01355,Rural,2025-09-22,5,30441.52,New,Morrisshire,Myntra
+CUST01356,Urban,2024-12-29,6,10149.4,Loyal,Lake Robertstad,Website
+CUST01357,Suburban,2025-04-09,7,29266.37,Guest,West Melvin,Myntra
+CUST01358,Urban,2025-08-06,8,30223.48,Loyal,Port Kevinstad,Corporate/Pop-up
+CUST01359,Rural,2025-07-22,7,17476.23,New,Hansonmouth,Corporate/Pop-up
+CUST01360,Urban,2024-12-12,4,18126.44,Loyal,East Gina,Amazon
+CUST01361,Rural,2025-01-24,5,19440.05,Guest,North Jodibury,Amazon
+CUST01362,Suburban,2025-07-24,2,42338.26,Returning,Port Marissa,Myntra
+CUST01363,Suburban,2025-03-16,1,16271.37,Guest,West Heatherville,Amazon
+CUST01364,Rural,2025-03-23,2,36449.93,New,Ruizmouth,Myntra
+CUST01365,Suburban,2025-02-14,2,29188.56,Guest,East Amy,Corporate/Pop-up
+CUST01366,Urban,2025-09-12,6,40191.28,Loyal,Anaberg,Myntra
+CUST01367,Suburban,2025-08-21,9,17040.94,Guest,South Brandyhaven,Corporate/Pop-up
+CUST01368,Suburban,2024-12-11,10,26737.72,Returning,Georgeport,Website
+CUST01369,Rural,2025-02-10,9,43410.07,Guest,Briantown,Amazon
+CUST01370,Rural,2024-12-20,8,14860.93,Guest,Guerrerostad,Website
+CUST01371,Rural,2025-10-26,4,19485.18,Returning,North Kellyfurt,Amazon
+CUST01372,Urban,2025-02-22,5,42517.86,Guest,Romeroville,Myntra
+CUST01373,Urban,2025-11-11,4,42606.42,Loyal,Toddside,Myntra
+CUST01374,Rural,2024-12-29,3,14309.44,Returning,East Vincent,Corporate/Pop-up
+CUST01375,Urban,2025-05-21,2,9198.19,New,North Johnhaven,Amazon
+CUST01376,Suburban,2025-03-23,8,25298.35,Guest,Tracyburgh,Corporate/Pop-up
+CUST01377,Rural,2024-12-02,1,11695.54,Loyal,Gabriellestad,Amazon
+CUST01378,Urban,2025-07-25,5,39904.15,Loyal,Joelhaven,Amazon
+CUST01379,Rural,2025-03-12,1,48261.77,Guest,Lake Jonathanfurt,Website
+CUST01380,Urban,2025-11-05,2,17067.43,Loyal,New Stacybury,Website
+CUST01381,Suburban,2025-01-22,6,34240.26,New,Pennyberg,Corporate/Pop-up
+CUST01382,Rural,2024-12-29,3,13329.98,New,Meyerbury,Myntra
+CUST01383,Suburban,2025-05-06,2,13427.69,New,New Eric,Myntra
+CUST01384,Suburban,2025-03-26,10,37387.34,Returning,Shaneberg,Corporate/Pop-up
+CUST01385,Urban,2025-02-13,3,7127.07,Returning,New Amber,Myntra
+CUST01386,Suburban,2025-10-01,7,14206.68,New,Port Devin,Corporate/Pop-up
+CUST01387,Rural,2025-08-19,6,35581.65,New,South Wendy,Myntra
+CUST01388,Rural,2025-09-20,7,24793.0,Returning,Lake Sarah,Myntra
+CUST01389,Urban,2025-11-16,6,24810.65,Loyal,West Carlos,Myntra
+CUST01390,Urban,2025-06-19,10,3670.85,New,East Lonnieberg,Amazon
+CUST01391,Suburban,2025-09-03,9,20465.13,Loyal,Port Lucaschester,Website
+CUST01392,Rural,2025-05-03,4,43167.06,Guest,Scottview,Website
+CUST01393,Suburban,2025-01-23,5,16442.63,Returning,North David,Myntra
+CUST01394,Urban,2024-12-05,3,45962.76,Loyal,Catherinebury,Corporate/Pop-up
+CUST01395,Urban,2025-07-14,5,43589.34,Guest,East Grace,Corporate/Pop-up
+CUST01396,Rural,2025-04-13,7,46471.87,Loyal,Lake Kimberlyberg,Corporate/Pop-up
+CUST01397,Urban,2025-06-08,3,35527.15,New,Josephstad,Myntra
+CUST01398,Suburban,2025-02-04,10,37003.12,Loyal,Henryberg,Corporate/Pop-up
+CUST01399,Rural,2025-01-27,1,38574.82,Returning,East Antonio,Corporate/Pop-up
+CUST01400,Rural,2025-09-17,3,2147.64,Returning,West Stephaniebury,Myntra
+CUST01401,Suburban,2025-09-09,10,5947.14,Returning,Port James,Amazon
+CUST01402,Rural,2025-02-01,3,42654.1,Guest,Camachofort,Myntra
+CUST01403,Suburban,2025-08-19,8,43928.28,Returning,Michellebury,Myntra
+CUST01404,Urban,2025-05-10,10,41684.89,Loyal,Parsonsfurt,Amazon
+CUST01405,Urban,2025-08-31,7,19644.78,Guest,Phillipshire,Corporate/Pop-up
+CUST01406,Rural,2025-07-13,4,2995.26,New,New Danielmouth,Amazon
+CUST01407,Urban,2025-10-12,8,11516.78,Returning,East Aprilfurt,Website
+CUST01408,Suburban,2025-09-06,10,22587.36,Loyal,New Paulton,Amazon
+CUST01409,Urban,2025-02-06,6,10165.9,New,Scottport,Website
+CUST01410,Rural,2025-09-21,9,22887.62,Guest,Stevenchester,Corporate/Pop-up
+CUST01411,Urban,2025-03-19,4,36251.06,Returning,Lake Zacharyberg,Myntra
+CUST01412,Suburban,2025-05-24,8,20339.53,Guest,Davishaven,Amazon
+CUST01413,Rural,2025-01-07,4,49769.96,Loyal,Port Brenda,Amazon
+CUST01414,Suburban,2025-11-07,3,21609.16,Returning,South Robert,Website
+CUST01415,Suburban,2025-05-19,5,13303.31,Guest,East Shawnborough,Amazon
+CUST01416,Suburban,2025-11-02,10,34844.82,Guest,Davismouth,Website
+CUST01417,Urban,2025-08-20,8,8393.84,Loyal,Lake Jessica,Corporate/Pop-up
+CUST01418,Rural,2024-12-30,4,36240.13,Guest,Lake Shannonstad,Myntra
+CUST01419,Urban,2024-12-28,2,28736.0,New,Acostahaven,Myntra
+CUST01420,Urban,2025-07-20,8,45594.87,New,South Andrea,Website
+CUST01421,Suburban,2024-12-12,9,31743.58,Loyal,West Ariana,Corporate/Pop-up
+CUST01422,Rural,2025-08-08,6,8347.44,New,East Misty,Amazon
+CUST01423,Suburban,2025-02-02,3,26179.84,Loyal,South Kylemouth,Corporate/Pop-up
+CUST01424,Urban,2025-03-17,2,17231.23,Guest,North Rachel,Amazon
+CUST01425,Suburban,2025-02-11,2,17036.94,Returning,New Kathytown,Corporate/Pop-up
+CUST01426,Suburban,2025-05-22,6,46459.38,Loyal,Foleyside,Myntra
+CUST01427,Rural,2025-10-04,5,26814.69,Guest,New Nicolebury,Amazon
+CUST01428,Suburban,2025-02-17,8,38656.42,Returning,Chavezmouth,Corporate/Pop-up
+CUST01429,Urban,2024-12-25,4,9133.8,Returning,East Nicoleview,Amazon
+CUST01430,Urban,2025-07-23,8,14490.75,Guest,North Jack,Corporate/Pop-up
+CUST01431,Urban,2024-12-16,8,3958.0,Loyal,Benjaminton,Corporate/Pop-up
+CUST01432,Suburban,2025-08-11,8,7399.56,Returning,Markland,Website
+CUST01433,Suburban,2024-12-14,2,11779.22,Loyal,South Victoriaburgh,Amazon
+CUST01434,Urban,2025-08-13,9,41483.44,Returning,Cherylshire,Website
+CUST01435,Rural,2025-09-26,10,10667.3,New,South Kara,Amazon
+CUST01436,Suburban,2025-04-13,2,44593.65,New,North Kaylamouth,Myntra
+CUST01437,Rural,2025-04-17,2,20920.15,New,Wilkinschester,Myntra
+CUST01438,Urban,2025-10-18,1,5891.04,Guest,West Thomasville,Corporate/Pop-up
+CUST01439,Rural,2025-08-21,5,30521.8,New,Markchester,Myntra
+CUST01440,Urban,2025-06-16,10,47643.01,Loyal,Lake Jason,Amazon
+CUST01441,Urban,2024-12-17,1,40474.78,Loyal,New Jessicahaven,Myntra
+CUST01442,Urban,2024-12-29,2,28263.5,Guest,Ramseyport,Website
+CUST01443,Suburban,2025-05-09,5,10544.52,Guest,Jordanshire,Website
+CUST01444,Urban,2025-07-25,4,9821.15,Guest,Sarashire,Myntra
+CUST01445,Rural,2025-06-05,3,7788.9,Guest,Vasquezburgh,Corporate/Pop-up
+CUST01446,Rural,2025-11-03,5,45379.25,Returning,Lake Kelly,Myntra
+CUST01447,Rural,2025-02-08,2,41938.54,Returning,North Andrewville,Corporate/Pop-up
+CUST01448,Suburban,2025-09-07,7,24869.1,Guest,Port Christina,Website
+CUST01449,Suburban,2025-05-05,6,31465.65,Guest,Williamsstad,Corporate/Pop-up
+CUST01450,Urban,2025-06-30,1,26640.39,Guest,North Danielle,Amazon
+CUST01451,Rural,2025-08-19,3,46672.05,New,Jonathanland,Myntra
+CUST01452,Suburban,2025-03-24,7,5800.79,Guest,Williammouth,Myntra
+CUST01453,Urban,2025-09-18,3,34847.07,Loyal,North Ginamouth,Amazon
+CUST01454,Rural,2025-04-27,7,16183.12,New,Port Gregorymouth,Website
+CUST01455,Urban,2025-10-14,9,7166.34,Guest,Sandrafort,Corporate/Pop-up
+CUST01456,Urban,2025-11-15,8,33721.05,Loyal,Roblesberg,Myntra
+CUST01457,Suburban,2025-05-30,10,5924.94,New,Lake Steven,Website
+CUST01458,Rural,2025-10-27,8,10618.51,Returning,Stevenchester,Corporate/Pop-up
+CUST01459,Urban,2025-11-20,2,21980.07,Loyal,Port Adrianashire,Myntra
+CUST01460,Rural,2025-09-02,8,38353.0,Guest,Angelatown,Myntra
+CUST01461,Suburban,2025-02-13,3,12131.28,New,Laurenstad,Myntra
+CUST01462,Rural,2024-12-20,2,22822.35,New,West Mary,Website
+CUST01463,Suburban,2025-04-05,2,2638.62,Guest,Simsburgh,Corporate/Pop-up
+CUST01464,Rural,2025-07-04,7,43701.47,Guest,Lopezville,Myntra
+CUST01465,Rural,2025-10-26,10,19314.98,Guest,Janetmouth,Myntra
+CUST01466,Urban,2025-08-27,3,8485.47,Returning,West Robertfort,Website
+CUST01467,Urban,2025-10-31,4,43232.58,Returning,West Shannon,Corporate/Pop-up
+CUST01468,Rural,2025-03-22,3,33187.51,Guest,New Kevin,Amazon
+CUST01469,Urban,2025-01-07,5,38946.62,Returning,Kristenborough,Corporate/Pop-up
+CUST01470,Suburban,2025-11-14,1,7590.02,Returning,South Williamfort,Corporate/Pop-up
+CUST01471,Suburban,2025-11-11,8,2942.13,Guest,East Matthew,Amazon
+CUST01472,Urban,2025-05-31,5,29332.66,Guest,Kimberlyberg,Website
+CUST01473,Suburban,2025-09-19,1,6927.85,Guest,Port Tonihaven,Corporate/Pop-up
+CUST01474,Suburban,2025-08-14,10,30600.3,Loyal,East Jenny,Website
+CUST01475,Suburban,2025-05-22,7,25332.85,Guest,Reeveshaven,Amazon
+CUST01476,Rural,2025-01-08,1,27358.82,Guest,West Sarahland,Myntra
+CUST01477,Rural,2025-04-03,2,14856.75,Guest,Smallville,Corporate/Pop-up
+CUST01478,Urban,2025-06-15,8,31889.44,Loyal,Andrewport,Corporate/Pop-up
+CUST01479,Rural,2025-07-31,7,2998.73,Loyal,West James,Amazon
+CUST01480,Suburban,2025-03-16,6,23029.31,Returning,Amandamouth,Myntra
+CUST01481,Rural,2025-08-12,8,8295.61,Loyal,West Edwardview,Corporate/Pop-up
+CUST01482,Suburban,2025-01-08,6,40206.69,Returning,New Anitaville,Amazon
+CUST01483,Suburban,2025-02-13,2,34018.71,Returning,Andreaview,Amazon
+CUST01484,Urban,2025-01-18,3,31075.95,New,Audreyburgh,Corporate/Pop-up
+CUST01485,Suburban,2024-12-22,5,13266.51,New,Christinamouth,Website
+CUST01486,Suburban,2025-06-22,5,19138.11,Returning,Williamstown,Amazon
+CUST01487,Rural,2025-05-26,1,40727.15,Loyal,North Patrickland,Corporate/Pop-up
+CUST01488,Urban,2025-05-09,10,12881.13,Returning,Whiteshire,Corporate/Pop-up
+CUST01489,Suburban,2025-07-27,6,39674.52,New,Jensenport,Myntra
+CUST01490,Urban,2025-04-03,9,31005.9,New,Lake Katherine,Website
+CUST01491,Suburban,2025-10-05,8,48207.06,New,Port Kathyshire,Website
+CUST01492,Rural,2025-01-15,10,39543.5,New,Port Leahmouth,Website
+CUST01493,Rural,2025-01-01,2,10018.22,New,Collinsmouth,Amazon
+CUST01494,Suburban,2025-05-26,3,36960.77,Guest,East Douglas,Corporate/Pop-up
+CUST01495,Rural,2025-11-07,2,9406.2,Loyal,Robertafurt,Myntra
+CUST01496,Urban,2025-02-04,2,42732.56,Guest,Kristinamouth,Corporate/Pop-up
+CUST01497,Urban,2025-05-20,4,42071.04,Guest,Johnsonfort,Myntra
+CUST01498,Suburban,2025-01-07,9,10220.57,Loyal,Timothyburgh,Myntra
+CUST01499,Rural,2025-03-14,7,19310.88,Returning,Cassandraberg,Amazon

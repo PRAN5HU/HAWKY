@@ -1,0 +1,41 @@
+creative_id,campaign_id,creator_name,creative_name,creative_type,advertised_product,advertised_capacity,advertised_laptop_limit,actual_laptop_limit,colour_representation,claims_description,approval_status
+CRTV0066,CAMP0001,Creator2,Summer Sale 1 Creative,Image,Everyday Laptop Backpack,30,15.6,15.6,Charcoal,Supports laptops up to 15.6,Pending
+CRTV0003,CAMP0002,Creator25,Clearance Sale 2 Creative,Carousel,Voyager 40L,40,15.6,15.6,Navy,Supports laptops up to 15.6,Pending
+CRTV0058,CAMP0003,Creator19,Festive Push 3 Creative,Image,Everyday Laptop Backpack,35,16.0,15.6,Navy,Supports 16.0,Pending
+CRTV0003,CAMP0004,Creator4,Summer Sale 4 Creative,Video,Voyager 40L,40,15.6,15.6,Dusty Rose,Supports laptops up to 15.6,Rejected
+CRTV0078,CAMP0005,Creator29,Spring Sale 5 Creative,Carousel,Voyager 40L,40,16.0,15.6,Dusty Rose,Supports 16.0,Rejected
+CRTV0011,CAMP0006,Creator20,Clearance Launch 6 Creative,Image,Commuter 28L,40,15.6,15.6,Charcoal,Supports laptops up to 15.6,Pending
+CRTV0031,CAMP0007,Creator6,Spring Push 7 Creative,Image,Voyager 40L,35,16.0,15.6,Sand,Supports 16.0,Approved
+CRTV0061,CAMP0008,Creator30,Summer Sale 8 Creative,Video,Voyager 40L,40,16.0,15.6,Dusty Rose,Supports 16.0,Pending
+CRTV0014,CAMP0009,Creator4,Spring Push 9 Creative,Video,Voyager 40L,35,16.0,15.6,Navy,Supports 16.0,Rejected
+CRTV0007,CAMP0010,Creator26,Spring Sale 10 Creative,Image,Voyager 40L,35,16.0,15.6,Sand,Supports 16.0,Approved
+CRTV0009,CAMP0011,Creator20,Clearance Push 11 Creative,Image,Commuter 28L,28,15.6,15.6,Charcoal,Supports laptops up to 15.6,Approved
+CRTV0039,CAMP0012,Creator6,Spring Sale 12 Creative,Carousel,Kids School Bag,28,16.0,15.6,Navy,Supports 16.0,Rejected
+CRTV0072,CAMP0013,Creator9,Festive Sale 13 Creative,Image,Voyager 40L,28,16.0,15.6,Sage Green,Supports 16.0,Rejected
+CRTV0010,CAMP0014,Creator2,Spring Push 14 Creative,Image,Commuter 28L,35,16.0,15.6,Charcoal,Supports 16.0,Pending
+CRTV0016,CAMP0015,Creator6,Festive Sale 15 Creative,Image,Voyager 40L,35,16.0,15.6,Sage Green,Supports 16.0,Approved
+CRTV0051,CAMP0016,Creator6,Spring Sale 16 Creative,Video,Everyday Laptop Backpack,28,15.6,15.6,Sand,Supports laptops up to 15.6,Pending
+CRTV0062,CAMP0017,Creator21,Festive Sale 17 Creative,Carousel,Commuter 28L,28,16.0,15.6,Sage Green,Supports 16.0,Approved
+CRTV0029,CAMP0018,Creator21,Festive Push 18 Creative,Image,Kids School Bag,40,16.0,15.6,Black,Supports 16.0,Rejected
+CRTV0032,CAMP0019,Creator8,Clearance Sale 19 Creative,Image,Everyday Laptop Backpack,28,16.0,15.6,Charcoal,Supports 16.0,Pending
+CRTV0032,CAMP0020,Creator30,Clearance Sale 20 Creative,Image,Everyday Laptop Backpack,30,15.6,15.6,Charcoal,Supports laptops up to 15.6,Pending
+CRTV0027,CAMP0021,Creator17,Spring Push 21 Creative,Carousel,Voyager 40L,28,16.0,15.6,Navy,Supports 16.0,Approved
+CRTV0050,CAMP0022,Creator11,Festive Push 22 Creative,Image,Kids School Bag,28,16.0,15.6,Black,Supports 16.0,Approved
+CRTV0065,CAMP0023,Creator14,Spring Launch 23 Creative,Carousel,Commuter 28L,30,16.0,15.6,Black,Supports 16.0,Rejected
+CRTV0079,CAMP0024,Creator1,Festive Launch 24 Creative,Image,Commuter 28L,30,15.6,15.6,Charcoal,Supports laptops up to 15.6,Pending
+CRTV0041,CAMP0025,Creator28,Spring Sale 25 Creative,Video,Everyday Laptop Backpack,28,16.0,15.6,Navy,Supports 16.0,Approved
+CRTV0071,CAMP0026,Creator7,Festive Push 26 Creative,Video,Everyday Laptop Backpack,35,16.0,15.6,Black,Supports 16.0,Pending
+CRTV0025,CAMP0027,Creator7,Spring Push 27 Creative,Carousel,Commuter 28L,30,15.6,15.6,Charcoal,Supports laptops up to 15.6,Rejected
+CRTV0009,CAMP0028,Creator20,Spring Launch 28 Creative,Video,Voyager 40L,28,15.6,15.6,Sage Green,Supports laptops up to 15.6,Pending
+CRTV0034,CAMP0029,Creator11,Clearance Push 29 Creative,Video,Commuter 28L,28,15.6,15.6,Black,Supports laptops up to 15.6,Rejected
+CRTV0068,CAMP0030,Creator1,Summer Sale 30 Creative,Carousel,Kids School Bag,28,16.0,15.6,Dusty Rose,Supports 16.0,Rejected
+CRTV0045,CAMP0031,Creator29,Festive Push 31 Creative,Image,Commuter 28L,28,15.6,15.6,Navy,Supports laptops up to 15.6,Rejected
+CRTV0053,CAMP0032,Creator4,Summer Launch 32 Creative,Video,Everyday Laptop Backpack,40,15.6,15.6,Sage Green,Supports laptops up to 15.6,Approved
+CRTV0034,CAMP0033,Creator18,Festive Launch 33 Creative,Carousel,Everyday Laptop Backpack,35,15.6,15.6,Black,Supports laptops up to 15.6,Approved
+CRTV0021,CAMP0034,Creator11,Summer Launch 34 Creative,Carousel,Everyday Laptop Backpack,35,15.6,15.6,Sand,Supports laptops up to 15.6,Approved
+CRTV0043,CAMP0035,Creator7,Festive Sale 35 Creative,Video,Commuter 28L,40,15.6,15.6,Black,Supports laptops up to 15.6,Pending
+CRTV0028,CAMP0036,Creator2,Summer Sale 36 Creative,Video,Voyager 40L,35,15.6,15.6,Black,Supports laptops up to 15.6,Rejected
+CRTV0017,CAMP0037,Creator14,Spring Sale 37 Creative,Image,Commuter 28L,40,16.0,15.6,Black,Supports 16.0,Rejected
+CRTV0061,CAMP0038,Creator14,Summer Push 38 Creative,Carousel,Commuter 28L,40,15.6,15.6,Black,Supports laptops up to 15.6,Approved
+CRTV0008,CAMP0039,Creator15,Festive Push 39 Creative,Video,Kids School Bag,40,15.6,15.6,Dusty Rose,Supports laptops up to 15.6,Approved
+CRTV0049,CAMP0040,Creator20,Clearance Launch 40 Creative,Carousel,Voyager 40L,35,15.6,15.6,Sand,Supports laptops up to 15.6,Pending

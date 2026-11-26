@@ -1,0 +1,886 @@
+return_id,order_id,return_date,return_type,return_reason_raw,return_reason_category,customer_comment,qc_grade,reverse_pickup_cost,qc_cost,repacking_cost,inventory_loss,resale_status,refund_amount,return_status
+RET0002892,ORD0002892,2026-09-10,Exchange,Damaged in transit,Damaged in transit,Damaged in transit,A,179.98,33.31,31.24,0.0,Return to Vendor,5294.92,Processed
+RET0000949,ORD0000949,2025-12-28,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,141.17,40.77,25.96,0.0,Seconds Sale,2943.97,Processed
+RET0004608,ORD0004608,2026-02-24,Customer Return,Other,Generic preference,Other,A,152.43,32.14,22.33,0.0,Seconds Sale,5228.76,Rejected
+RET0001084,ORD0001084,2026-07-23,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,143.67,58.85,25.94,91.55,Return to Vendor,5797.85,Pending
+RET0000360,ORD0000360,2026-03-14,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,153.64,34.88,34.22,0.0,Seconds Sale,2431.2999999999997,Processed
+RET0003308,ORD0003308,2026-12-03,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,177.5,42.18,35.27,0.0,Seconds Sale,5593.54,Rejected
+RET0004334,ORD0004334,2026-01-29,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,156.2,40.41,23.25,0.0,Unsellable,2222.2200000000003,Processed
+RET0002651,ORD0002651,2026-02-13,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,175.43,43.95,36.5,0.0,Return to Vendor,2554.5299999999997,Pending
+RET0000174,ORD0000174,2026-08-19,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,156.14,34.13,26.72,0.0,Seconds Sale,6010.46,Processed
+RET0002776,ORD0002776,2026-09-30,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,175.8,50.68,33.59,0.0,Unsellable,6010.66,Processed
+RET0000606,ORD0000606,2026-06-29,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,151.9,49.84,26.13,25.18,Seconds Sale,5016.240000000001,Rejected
+RET0004836,ORD0004836,2026-05-03,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,153.66,45.59,32.61,0.0,Return to Vendor,5409.59,Rejected
+RET0003320,ORD0003320,2026-08-16,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,160.84,47.84,29.14,0.0,Return to Vendor,5964.26,Processed
+RET0004954,ORD0004954,2025-12-30,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,160.79,44.77,22.81,0.0,Seconds Sale,5299.15,Processed
+RET0002393,ORD0002393,2026-09-05,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,153.93,43.54,26.96,0.0,Seconds Sale,3406.61,Pending
+RET0001754,ORD0001754,2026-01-28,Customer Return,Did not like the product,Other,Did not like the product,A,154.31,35.74,28.57,0.0,Return to Vendor,6626.96,Rejected
+RET0001856,ORD0001856,2026-01-12,RTO,Damaged in transit,Damaged in transit,Damaged in transit,A,144.63,30.78,24.21,172.69,Return to Vendor,2476.56,Processed
+RET0000880,ORD0000880,2025-12-29,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,157.72,40.16,32.45,0.0,Unsellable,5593.54,Processed
+RET0004912,ORD0004912,2026-08-17,Customer Return,Other,Generic preference,Other,A,140.43,54.08,23.25,0.0,Return to Vendor,2222.2200000000003,Processed
+RET0004220,ORD0004220,2026-09-27,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,140.68,49.6,31.15,0.0,Unsellable,8180.38,Processed
+RET0001711,ORD0001711,2026-01-20,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,172.48,46.51,24.64,0.0,Seconds Sale,6785.62,Processed
+RET0000357,ORD0000357,2026-05-14,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,179.0,56.81,39.64,0.0,Unsellable,4111.299999999999,Pending
+RET0003021,ORD0003021,2026-05-16,Customer Return,Did not like the product,Other,Did not like the product,A,149.76,32.86,35.33,0.0,Seconds Sale,5593.54,Rejected
+RET0003124,ORD0003124,2026-03-11,Customer Return,Did not like the product,Other,Did not like the product,C,172.3,40.61,24.76,0.0,Seconds Sale,2333.21,Pending
+RET0003011,ORD0003011,2026-10-27,Customer Return,Did not like the product,Other,Did not like the product,A,150.1,35.67,31.5,179.54,Return to Vendor,2203.59,Pending
+RET0003487,ORD0003487,2026-02-11,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,145.29,53.16,23.72,0.0,Seconds Sale,2746.35,Processed
+RET0000464,ORD0000464,2026-03-10,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,158.11,49.7,33.15,0.0,Return to Vendor,8180.38,Rejected
+RET0003962,ORD0003962,2026-11-01,Customer Return,Other,Generic preference,Other,A,158.96,31.78,23.62,0.0,Unsellable,4407.18,Processed
+RET0000418,ORD0000418,2026-11-23,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,170.43,30.91,36.73,0.0,Seconds Sale,2510.3999999999996,Pending
+RET0000205,ORD0000205,2026-04-30,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,165.71,40.12,37.88,0.0,Unsellable,3392.81,Processed
+RET0004448,ORD0004448,2026-01-23,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,169.25,34.36,28.84,0.0,Return to Vendor,7829.8,Pending
+RET0003056,ORD0003056,2026-08-30,Customer Return,Other,Generic preference,Other,A,177.64,54.4,25.34,0.0,Unsellable,3681.17,Rejected
+RET0001811,ORD0001811,2026-05-05,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,C,147.49,36.36,38.17,0.0,Return to Vendor,5593.54,Rejected
+RET0000058,ORD0000058,2026-05-30,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,143.31,31.61,37.59,94.91,Unsellable,2476.56,Pending
+RET0000437,ORD0000437,2026-08-30,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,165.52,44.87,20.2,185.86,Seconds Sale,8015.56,Processed
+RET0002017,ORD0002017,2026-05-23,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,162.46,38.59,21.57,0.0,Return to Vendor,2222.2200000000003,Processed
+RET0003318,ORD0003318,2026-10-04,RTO,Wrong item shipped,Wrong item,Wrong item shipped,A,141.98,58.38,31.89,0.0,Seconds Sale,6010.66,Rejected
+RET0000894,ORD0000894,2026-11-13,Exchange,Damaged in transit,Damaged in transit,Damaged in transit,A,163.28,54.16,28.64,0.0,Seconds Sale,6850.92,Pending
+RET0001486,ORD0001486,2026-06-16,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,166.02,32.16,20.6,16.66,Unsellable,2476.56,Pending
+RET0002464,ORD0002464,2026-01-06,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,151.46,44.58,20.46,0.0,Return to Vendor,5108.89,Processed
+RET0000906,ORD0000906,2026-04-16,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,150.71,38.73,37.65,167.14,Unsellable,6010.66,Rejected
+RET0002431,ORD0002431,2026-06-06,Customer Return,Other,Generic preference,Other,A,149.39,44.51,27.93,0.0,Return to Vendor,4836.82,Pending
+RET0002402,ORD0002402,2026-10-15,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,171.9,31.51,36.93,0.0,Unsellable,3885.6800000000003,Rejected
+RET0000503,ORD0000503,2026-01-04,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,160.03,40.19,39.02,0.0,Return to Vendor,2613.66,Pending
+RET0001929,ORD0001929,2026-09-01,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,148.55,37.92,33.59,0.0,Seconds Sale,7829.8,Processed
+RET0001617,ORD0001617,2026-06-08,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,163.6,58.49,24.02,0.0,Unsellable,5299.15,Rejected
+RET0002337,ORD0002337,2026-04-07,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,B,152.28,38.99,24.21,0.0,Seconds Sale,4464.52,Pending
+RET0001254,ORD0001254,2026-04-21,Customer Return,Other,Generic preference,Other,A,140.44,47.87,32.74,0.0,Seconds Sale,2502.37,Rejected
+RET0003242,ORD0003242,2026-01-29,Exchange,Did not like the product,Other,Did not like the product,A,157.36,52.19,40.0,0.0,Seconds Sale,2574.31,Pending
+RET0002966,ORD0002966,2026-03-06,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,144.97,43.92,29.16,199.19,Unsellable,5534.799999999999,Processed
+RET0002482,ORD0002482,2026-01-15,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,148.07,37.84,28.24,0.0,Seconds Sale,2222.2200000000003,Processed
+RET0001970,ORD0001970,2026-01-21,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,179.58,47.21,39.15,0.0,Unsellable,5109.0599999999995,Rejected
+RET0002563,ORD0002563,2026-04-15,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,151.85,38.13,38.76,0.0,Return to Vendor,5148.63,Pending
+RET0002541,ORD0002541,2026-04-13,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,162.76,42.24,24.96,0.0,Unsellable,8015.56,Processed
+RET0000153,ORD0000153,2026-02-24,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,154.14,48.66,29.94,0.0,Return to Vendor,2786.8,Rejected
+RET0001432,ORD0001432,2026-07-31,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,172.26,41.88,38.87,0.0,Seconds Sale,3051.5,Pending
+RET0001184,ORD0001184,2026-01-26,Customer Return,Did not like the product,Other,Did not like the product,C,177.27,32.61,33.21,0.0,Seconds Sale,3074.89,Rejected
+RET0001603,ORD0001603,2026-07-13,Customer Return,Other,Generic preference,Other,A,147.58,34.31,33.62,141.43,Unsellable,4635.28,Pending
+RET0004653,ORD0004653,2026-06-21,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,149.47,40.19,34.6,0.0,Unsellable,2767.3999999999996,Rejected
+RET0000768,ORD0000768,2026-04-27,Exchange,Damaged in transit,Damaged in transit,Damaged in transit,A,155.41,55.38,37.37,0.0,Seconds Sale,2746.35,Processed
+RET0001514,ORD0001514,2026-09-12,RTO,Did not like the product,Other,Did not like the product,A,141.36,50.68,32.11,0.0,Unsellable,4836.82,Processed
+RET0000855,ORD0000855,2026-10-11,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,142.68,52.97,20.49,0.0,Unsellable,5842.29,Processed
+RET0002954,ORD0002954,2026-01-14,RTO,Damaged in transit,Damaged in transit,Damaged in transit,A,147.0,37.06,38.64,0.0,Unsellable,2462.84,Pending
+RET0001804,ORD0001804,2026-06-29,Customer Return,Did not like the product,Other,Did not like the product,A,169.37,47.52,33.35,0.0,Seconds Sale,2502.37,Rejected
+RET0000338,ORD0000338,2026-10-11,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,173.13,40.69,22.82,0.0,Seconds Sale,2554.45,Rejected
+RET0001668,ORD0001668,2025-12-29,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,168.06,33.04,30.63,0.0,Unsellable,2982.13,Pending
+RET0002649,ORD0002649,2026-06-08,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,148.16,31.37,28.78,0.0,Unsellable,2368.78,Pending
+RET0000531,ORD0000531,2026-05-24,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,158.79,43.73,32.9,0.0,Return to Vendor,2860.35,Pending
+RET0004202,ORD0004202,2026-11-07,RTO,Product looks different from ad,Not as described,Product looks different from ad,A,176.15,32.71,29.62,0.0,Unsellable,2574.31,Rejected
+RET0001681,ORD0001681,2026-01-25,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,145.59,48.43,36.93,0.0,Seconds Sale,2349.75,Pending
+RET0004852,ORD0004852,2026-03-01,Customer Return,Other,Generic preference,Other,A,173.24,40.22,38.66,0.0,Return to Vendor,5720.7,Processed
+RET0003274,ORD0003274,2025-12-15,Customer Return,Did not like the product,Other,Did not like the product,A,158.38,54.6,21.98,0.0,Return to Vendor,6785.62,Rejected
+RET0001654,ORD0001654,2025-12-31,Exchange,Wrong item shipped,Wrong item,Wrong item shipped,A,150.97,57.83,37.6,0.0,Return to Vendor,2333.21,Pending
+RET0004500,ORD0004500,2026-09-09,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,144.13,35.82,35.05,0.0,Seconds Sale,2898.92,Pending
+RET0001265,ORD0001265,2026-02-13,Customer Return,Did not like the product,Other,Did not like the product,A,141.5,45.98,23.85,0.0,Return to Vendor,6490.35,Pending
+RET0001880,ORD0001880,2026-03-27,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,152.47,33.18,31.98,0.0,Unsellable,3523.41,Pending
+RET0002250,ORD0002250,2026-10-05,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,149.95,49.88,21.26,0.0,Return to Vendor,5294.92,Pending
+RET0003987,ORD0003987,2026-04-08,Customer Return,Other,Generic preference,Other,B,153.77,45.87,24.64,0.0,Seconds Sale,6490.35,Rejected
+RET0003151,ORD0003151,2026-10-02,Customer Return,Did not like the product,Other,Did not like the product,A,176.15,46.65,24.69,0.0,Return to Vendor,3476.66,Processed
+RET0003695,ORD0003695,2026-03-09,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,154.64,45.38,34.45,0.0,Return to Vendor,6295.61,Pending
+RET0000017,ORD0000017,2026-05-20,Customer Return,Did not like the product,Other,Did not like the product,A,160.83,30.98,38.86,0.0,Return to Vendor,4862.599999999999,Rejected
+RET0000668,ORD0000668,2026-06-04,Exchange,Damaged in transit,Damaged in transit,Damaged in transit,A,144.74,41.43,37.92,0.0,Return to Vendor,5434.66,Rejected
+RET0000541,ORD0000541,2026-01-17,Customer Return,Other,Generic preference,Other,C,155.14,38.07,37.33,0.0,Seconds Sale,6953.32,Processed
+RET0000498,ORD0000498,2026-03-11,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,151.38,57.77,33.23,0.0,Unsellable,6103.0,Processed
+RET0001684,ORD0001684,2026-02-26,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,142.02,46.03,26.44,0.0,Unsellable,3005.33,Rejected
+RET0004705,ORD0004705,2026-04-30,RTO,Wrong item shipped,Wrong item,Wrong item shipped,A,160.93,50.87,24.47,0.0,Seconds Sale,2483.6600000000003,Rejected
+RET0003012,ORD0003012,2026-06-20,Customer Return,Other,Generic preference,Other,A,155.86,54.8,28.73,0.0,Seconds Sale,6071.35,Pending
+RET0003790,ORD0003790,2026-09-07,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,143.22,50.1,34.59,0.0,Unsellable,4007.78,Processed
+RET0004691,ORD0004691,2026-05-03,Customer Return,Other,Generic preference,Other,A,142.45,53.89,38.23,0.0,Unsellable,2462.84,Rejected
+RET0004980,ORD0004980,2026-09-27,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,169.41,42.94,33.86,0.0,Return to Vendor,2898.92,Pending
+RET0004524,ORD0004524,2026-05-20,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,162.51,51.97,24.28,153.97,Seconds Sale,2502.37,Rejected
+RET0004572,ORD0004572,2026-07-11,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,155.77,58.64,29.77,0.0,Return to Vendor,8180.38,Processed
+RET0001844,ORD0001844,2026-05-14,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,C,162.75,49.81,24.85,0.0,Seconds Sale,4836.82,Rejected
+RET0003382,ORD0003382,2026-08-23,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,157.46,35.56,35.64,0.0,Unsellable,3719.16,Processed
+RET0004251,ORD0004251,2026-03-25,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,C,178.87,54.58,31.82,0.0,Unsellable,2554.5299999999997,Pending
+RET0001290,ORD0001290,2026-04-16,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,177.07,48.72,23.49,0.0,Seconds Sale,2953.41,Processed
+RET0003051,ORD0003051,2026-08-01,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,171.0,52.59,34.59,0.0,Return to Vendor,2554.45,Rejected
+RET0000201,ORD0000201,2026-07-08,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,167.61,37.47,22.25,0.0,Seconds Sale,3313.48,Processed
+RET0001963,ORD0001963,2026-10-04,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,165.27,50.03,37.98,0.0,Unsellable,2431.2999999999997,Processed
+RET0001305,ORD0001305,2026-02-04,Customer Return,Did not like the product,Other,Did not like the product,A,170.91,50.44,31.22,0.0,Unsellable,5316.139999999999,Processed
+RET0002198,ORD0002198,2026-07-13,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,148.99,33.99,33.64,0.0,Return to Vendor,2953.41,Rejected
+RET0003114,ORD0003114,2026-05-12,Customer Return,Did not like the product,Other,Did not like the product,A,152.36,41.75,25.83,0.0,Seconds Sale,5020.799999999999,Rejected
+RET0002543,ORD0002543,2026-05-06,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,175.72,46.82,36.79,0.0,Return to Vendor,3406.61,Processed
+RET0001421,ORD0001421,2026-08-03,Customer Return,Did not like the product,Other,Did not like the product,A,164.53,33.54,39.99,61.67,Return to Vendor,5299.15,Rejected
+RET0001154,ORD0001154,2026-01-18,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,174.75,31.87,37.47,0.0,Seconds Sale,2346.21,Pending
+RET0001255,ORD0001255,2026-03-26,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,175.17,38.52,31.18,125.58,Seconds Sale,2717.33,Pending
+RET0003587,ORD0003587,2025-12-15,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,176.42,55.25,29.44,0.0,Unsellable,2704.8,Processed
+RET0003067,ORD0003067,2026-06-21,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,161.86,51.51,29.92,0.0,Unsellable,3313.48,Rejected
+RET0004594,ORD0004594,2026-07-06,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,167.59,51.23,39.73,0.0,Return to Vendor,4635.28,Pending
+RET0002022,ORD0002022,2026-07-28,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,179.81,51.82,30.21,0.0,Seconds Sale,6129.78,Processed
+RET0004646,ORD0004646,2026-02-07,Exchange,Colour looks different,Colour mismatch,Colour looks different,A,175.1,53.48,34.41,0.0,Return to Vendor,2816.46,Rejected
+RET0001615,ORD0001615,2026-11-28,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,165.4,30.88,28.22,0.0,Unsellable,3914.9,Processed
+RET0001982,ORD0001982,2026-04-30,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,152.69,41.66,37.62,0.0,Return to Vendor,3571.38,Rejected
+RET0004708,ORD0004708,2026-02-18,Exchange,Did not like the product,Other,Did not like the product,A,179.09,31.15,23.89,162.65,Unsellable,2055.6499999999996,Rejected
+RET0001706,ORD0001706,2026-08-02,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,153.29,30.07,20.46,0.0,Return to Vendor,2476.56,Rejected
+RET0003880,ORD0003880,2026-08-28,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,169.84,35.09,25.43,0.0,Unsellable,2786.8,Processed
+RET0002007,ORD0002007,2026-07-06,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,140.38,47.21,38.45,0.0,Unsellable,5227.3099999999995,Pending
+RET0002876,ORD0002876,2026-09-25,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,149.4,44.88,23.7,0.0,Unsellable,4862.599999999999,Processed
+RET0001079,ORD0001079,2026-09-26,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,163.25,39.48,37.81,0.0,Unsellable,7211.5,Pending
+RET0003311,ORD0003311,2026-05-09,Customer Return,Other,Generic preference,Other,A,167.25,41.23,24.23,0.0,Unsellable,3476.66,Processed
+RET0003698,ORD0003698,2026-10-03,Customer Return,Other,Generic preference,Other,A,160.46,57.03,33.42,0.0,Unsellable,5148.63,Rejected
+RET0001962,ORD0001962,2026-04-30,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,176.54,33.79,35.3,0.0,Unsellable,3327.66,Processed
+RET0000106,ORD0000106,2026-11-21,RTO,Other,Generic preference,Other,A,175.05,45.06,33.58,0.0,Seconds Sale,6129.78,Processed
+RET0003627,ORD0003627,2026-11-12,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,146.08,34.47,20.23,0.0,Return to Vendor,4353.139999999999,Rejected
+RET0000917,ORD0000917,2026-02-26,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,166.81,47.22,30.95,0.0,Return to Vendor,7879.98,Processed
+RET0001424,ORD0001424,2026-02-25,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,140.02,47.57,28.87,0.0,Return to Vendor,2704.8,Pending
+RET0000597,ORD0000597,2026-03-09,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,142.69,33.53,23.03,0.0,Return to Vendor,7214.0,Rejected
+RET0000288,ORD0000288,2026-09-26,Customer Return,Other,Generic preference,Other,A,166.93,48.8,28.69,0.0,Unsellable,2333.21,Pending
+RET0001831,ORD0001831,2026-09-18,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,146.41,37.09,38.42,0.0,Return to Vendor,2898.92,Pending
+RET0004802,ORD0004802,2026-06-27,Exchange,Damaged in transit,Damaged in transit,Damaged in transit,A,158.42,51.89,39.16,0.0,Return to Vendor,3214.2400000000002,Pending
+RET0000898,ORD0000898,2026-07-31,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,172.93,43.23,20.21,0.0,Unsellable,3406.61,Rejected
+RET0001339,ORD0001339,2026-08-31,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,147.7,59.94,25.15,0.0,Return to Vendor,5842.29,Rejected
+RET0002637,ORD0002637,2026-11-25,RTO,Other,Generic preference,Other,B,148.74,57.43,24.58,137.01,Seconds Sale,2704.8,Rejected
+RET0004680,ORD0004680,2026-03-27,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,163.33,57.44,27.86,197.87,Unsellable,2649.5699999999997,Processed
+RET0000123,ORD0000123,2026-11-01,Customer Return,Did not like the product,Other,Did not like the product,A,175.07,32.12,37.55,0.0,Return to Vendor,2593.7799999999997,Processed
+RET0001976,ORD0001976,2026-07-26,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,C,142.06,46.54,38.42,0.0,Unsellable,6626.96,Pending
+RET0001981,ORD0001981,2026-04-17,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,146.85,44.47,39.61,0.0,Seconds Sale,3064.89,Rejected
+RET0003309,ORD0003309,2026-02-02,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,176.75,54.23,25.67,0.0,Unsellable,2647.46,Processed
+RET0000656,ORD0000656,2026-03-13,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,B,152.62,48.03,29.91,0.0,Unsellable,6813.2300000000005,Rejected
+RET0000666,ORD0000666,2026-10-20,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,159.97,47.43,35.44,0.0,Unsellable,4836.82,Rejected
+RET0001182,ORD0001182,2026-03-26,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,143.54,44.66,27.95,0.0,Return to Vendor,1997.29,Pending
+RET0000139,ORD0000139,2025-12-23,Customer Return,Other,Generic preference,Other,B,164.53,52.56,35.01,0.0,Seconds Sale,7142.76,Pending
+RET0003003,ORD0003003,2026-04-19,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,158.9,39.89,33.25,0.0,Return to Vendor,4464.52,Processed
+RET0000561,ORD0000561,2026-09-30,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,156.93,49.66,39.11,137.14,Seconds Sale,4594.98,Pending
+RET0002397,ORD0002397,2026-08-11,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,C,158.6,58.52,35.76,0.0,Unsellable,5710.13,Pending
+RET0001285,ORD0001285,2026-07-17,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,170.86,44.99,21.35,0.0,Return to Vendor,5906.82,Rejected
+RET0000815,ORD0000815,2026-12-14,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,155.9,56.65,24.19,0.0,Unsellable,4171.75,Processed
+RET0002372,ORD0002372,2026-09-03,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,154.58,50.55,31.56,0.0,Unsellable,9270.56,Rejected
+RET0000624,ORD0000624,2026-10-07,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,B,150.93,48.68,39.93,0.0,Seconds Sale,7879.98,Pending
+RET0003137,ORD0003137,2026-05-18,RTO,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,175.72,43.63,36.36,101.65,Seconds Sale,6490.35,Processed
+RET0001767,ORD0001767,2026-01-08,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,175.71,58.91,22.7,0.0,Seconds Sale,4953.110000000001,Processed
+RET0004988,ORD0004988,2026-04-01,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,166.29,39.77,29.1,86.15,Unsellable,6626.96,Rejected
+RET0001307,ORD0001307,2026-11-28,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,156.08,32.29,39.62,0.0,Return to Vendor,2349.75,Processed
+RET0003877,ORD0003877,2025-12-19,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,146.64,51.28,31.87,160.23,Unsellable,2746.35,Pending
+RET0001580,ORD0001580,2026-06-18,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,168.31,42.48,39.65,0.0,Return to Vendor,7214.0,Pending
+RET0000337,ORD0000337,2026-03-16,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,172.43,42.52,22.58,0.0,Return to Vendor,4464.52,Pending
+RET0003911,ORD0003911,2026-03-29,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,B,141.92,47.36,28.16,0.0,Seconds Sale,2203.59,Pending
+RET0000165,ORD0000165,2026-05-11,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,161.99,57.77,36.55,0.0,Seconds Sale,7046.82,Processed
+RET0000423,ORD0000423,2026-03-28,Customer Return,Other,Generic preference,Other,A,146.9,58.66,26.0,0.0,Return to Vendor,4705.88,Pending
+RET0003943,ORD0003943,2026-11-04,Exchange,Other,Generic preference,Other,A,173.79,58.83,37.83,0.0,Return to Vendor,7614.780000000001,Processed
+RET0001721,ORD0001721,2026-02-05,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,143.67,59.98,29.71,91.06,Unsellable,4692.42,Pending
+RET0004029,ORD0004029,2026-11-01,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,161.44,59.3,35.33,0.0,Return to Vendor,2215.86,Rejected
+RET0003145,ORD0003145,2026-03-20,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,153.97,53.44,25.46,0.0,Unsellable,7211.5,Processed
+RET0003247,ORD0003247,2026-05-19,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,162.87,41.09,22.15,0.0,Unsellable,2746.35,Processed
+RET0004131,ORD0004131,2026-02-17,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,162.21,57.23,26.77,0.0,Seconds Sale,4953.110000000001,Pending
+RET0003022,ORD0003022,2026-06-17,Customer Return,Did not like the product,Other,Did not like the product,A,165.43,40.35,36.49,0.0,Return to Vendor,5187.55,Processed
+RET0003599,ORD0003599,2026-01-07,Customer Return,Other,Generic preference,Other,A,176.35,32.61,39.83,37.36,Return to Vendor,2176.5699999999997,Processed
+RET0003829,ORD0003829,2026-08-27,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,162.75,44.4,27.17,0.0,Return to Vendor,4171.75,Processed
+RET0002052,ORD0002052,2026-10-26,Customer Return,Other,Generic preference,Other,A,160.56,55.5,26.82,0.0,Return to Vendor,2203.59,Rejected
+RET0001775,ORD0001775,2026-09-18,Customer Return,Other,Generic preference,Other,A,160.14,54.08,22.82,0.0,Return to Vendor,3994.58,Processed
+RET0003323,ORD0003323,2026-04-24,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,172.37,44.99,34.22,0.0,Unsellable,3681.17,Pending
+RET0000339,ORD0000339,2026-09-08,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,B,154.24,41.38,30.37,0.0,Seconds Sale,5184.92,Rejected
+RET0002057,ORD0002057,2026-06-27,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,177.28,56.54,31.61,0.0,Unsellable,8180.38,Pending
+RET0003711,ORD0003711,2026-05-09,RTO,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,152.49,35.41,35.7,0.0,Seconds Sale,5409.41,Pending
+RET0000331,ORD0000331,2026-02-11,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,161.57,50.16,34.4,0.0,Unsellable,5108.89,Processed
+RET0003613,ORD0003613,2025-12-12,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,175.45,40.33,25.98,14.55,Return to Vendor,2921.1499999999996,Rejected
+RET0002367,ORD0002367,2026-09-14,RTO,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,165.59,46.1,33.06,0.0,Unsellable,2476.56,Processed
+RET0000999,ORD0000999,2026-11-26,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,165.62,47.31,25.12,0.0,Seconds Sale,3327.66,Rejected
+RET0001676,ORD0001676,2026-08-23,Exchange,Did not like the product,Other,Did not like the product,A,144.72,39.93,38.81,0.0,Seconds Sale,2943.97,Processed
+RET0001099,ORD0001099,2026-04-20,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,165.84,33.05,34.04,0.0,Seconds Sale,7829.8,Rejected
+RET0004180,ORD0004180,2025-12-28,RTO,Did not like the product,Other,Did not like the product,A,152.42,48.34,21.24,144.07,Unsellable,3074.89,Rejected
+RET0001708,ORD0001708,2026-06-16,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,B,140.48,48.61,21.08,0.0,Seconds Sale,8180.38,Pending
+RET0003228,ORD0003228,2026-09-08,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,162.11,55.53,28.37,0.0,Unsellable,3005.23,Pending
+RET0002271,ORD0002271,2026-05-10,Customer Return,Did not like the product,Other,Did not like the product,A,140.03,39.82,30.13,0.0,Unsellable,8180.38,Rejected
+RET0003332,ORD0003332,2026-03-29,RTO,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,160.82,53.32,33.69,140.65,Seconds Sale,6813.2300000000005,Rejected
+RET0004895,ORD0004895,2026-01-26,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,147.43,51.68,25.66,0.0,Unsellable,3719.16,Processed
+RET0001628,ORD0001628,2026-10-03,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,147.58,43.58,24.86,0.0,Unsellable,5964.26,Rejected
+RET0001639,ORD0001639,2026-11-09,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,166.15,48.92,38.81,103.82,Return to Vendor,2658.0699999999997,Pending
+RET0000945,ORD0000945,2026-01-24,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,B,163.43,54.67,27.31,0.0,Unsellable,7211.5,Processed
+RET0000991,ORD0000991,2026-11-09,Exchange,Colour looks different,Colour mismatch,Colour looks different,A,177.39,55.37,31.0,0.0,Unsellable,2114.77,Pending
+RET0004932,ORD0004932,2026-03-12,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,153.88,35.22,33.73,0.0,Seconds Sale,2232.26,Rejected
+RET0001655,ORD0001655,2025-12-06,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,161.11,32.11,32.58,0.0,Seconds Sale,2816.46,Pending
+RET0000865,ORD0000865,2026-11-23,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,152.68,45.69,27.6,0.0,Return to Vendor,4229.55,Processed
+RET0004033,ORD0004033,2026-06-17,Customer Return,Did not like the product,Other,Did not like the product,A,167.67,47.34,26.72,0.0,Seconds Sale,2297.49,Processed
+RET0001434,ORD0001434,2026-05-10,Customer Return,Other,Generic preference,Other,A,156.38,43.32,26.09,0.0,Return to Vendor,6850.92,Rejected
+RET0004287,ORD0004287,2026-04-24,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,167.59,59.69,36.11,0.0,Unsellable,3719.16,Processed
+RET0001864,ORD0001864,2026-02-03,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,B,179.69,57.82,28.74,0.0,Return to Vendor,3245.17,Processed
+RET0002696,ORD0002696,2026-05-13,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,146.49,34.34,29.85,0.0,Return to Vendor,3994.58,Rejected
+RET0004224,ORD0004224,2026-09-21,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,168.95,55.66,27.6,0.0,Return to Vendor,3245.17,Processed
+RET0003112,ORD0003112,2026-01-15,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,B,159.53,53.5,31.88,0.0,Return to Vendor,3245.17,Pending
+RET0001630,ORD0001630,2026-02-10,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,156.28,52.96,21.45,0.0,Unsellable,4967.320000000001,Processed
+RET0002123,ORD0002123,2026-03-19,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,146.05,49.83,24.44,0.0,Seconds Sale,2508.1200000000003,Processed
+RET0003770,ORD0003770,2026-10-30,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,164.04,45.32,35.69,0.0,Seconds Sale,5434.66,Pending
+RET0001203,ORD0001203,2026-06-09,Customer Return,Did not like the product,Other,Did not like the product,C,157.36,57.25,30.76,0.0,Unsellable,2854.9700000000003,Pending
+RET0000798,ORD0000798,2026-03-27,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,172.68,59.71,39.85,0.0,Return to Vendor,3914.9,Rejected
+RET0003027,ORD0003027,2026-11-29,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,177.57,37.11,39.08,0.0,Seconds Sale,2203.59,Pending
+RET0000172,ORD0000172,2025-12-06,RTO,Did not like the product,Other,Did not like the product,A,176.97,35.76,36.52,0.0,Seconds Sale,2613.66,Processed
+RET0000037,ORD0000037,2026-07-04,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,B,154.02,32.49,32.72,0.0,Return to Vendor,2418.41,Rejected
+RET0000328,ORD0000328,2026-11-30,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,146.37,54.98,25.93,0.0,Seconds Sale,3807.3900000000003,Processed
+RET0000182,ORD0000182,2026-01-30,Customer Return,Did not like the product,Other,Did not like the product,A,153.77,43.47,27.9,0.0,Return to Vendor,2510.3999999999996,Processed
+RET0001848,ORD0001848,2026-08-02,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,162.84,33.91,26.63,0.0,Unsellable,6953.32,Rejected
+RET0004478,ORD0004478,2026-10-03,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,152.13,54.88,32.07,0.0,Unsellable,3147.81,Rejected
+RET0004059,ORD0004059,2026-01-07,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,155.02,40.65,26.29,0.0,Return to Vendor,4862.599999999999,Pending
+RET0000350,ORD0000350,2026-07-22,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,167.56,48.02,26.38,0.0,Seconds Sale,5842.29,Rejected
+RET0002067,ORD0002067,2026-08-08,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,172.26,33.29,20.99,0.0,Unsellable,5409.41,Pending
+RET0000887,ORD0000887,2026-01-30,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,162.04,33.09,31.61,0.0,Seconds Sale,4635.28,Rejected
+RET0001199,ORD0001199,2026-09-01,Customer Return,Did not like the product,Other,Did not like the product,A,146.49,48.99,32.91,0.0,Unsellable,4967.320000000001,Rejected
+RET0001679,ORD0001679,2026-01-22,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,B,173.45,46.64,32.6,0.0,Return to Vendor,3914.9,Processed
+RET0003506,ORD0003506,2026-05-03,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,B,160.72,59.88,32.24,0.0,Unsellable,3476.66,Rejected
+RET0000020,ORD0000020,2026-03-17,Customer Return,Did not like the product,Other,Did not like the product,A,169.25,50.23,27.62,0.0,Return to Vendor,3807.3900000000003,Pending
+RET0004295,ORD0004295,2026-05-15,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,176.97,42.06,26.73,0.0,Unsellable,5228.76,Pending
+RET0004217,ORD0004217,2026-03-04,RTO,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,179.01,30.87,26.48,0.0,Seconds Sale,3425.46,Rejected
+RET0000519,ORD0000519,2026-01-09,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,166.17,40.66,36.98,0.0,Unsellable,4407.18,Pending
+RET0000828,ORD0000828,2026-10-09,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,157.45,31.2,35.89,0.0,Seconds Sale,6953.32,Rejected
+RET0004946,ORD0004946,2026-08-02,Exchange,Damaged in transit,Damaged in transit,Damaged in transit,C,168.83,48.08,24.68,0.0,Seconds Sale,3476.66,Pending
+RET0001204,ORD0001204,2026-04-20,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,164.81,56.74,33.25,0.0,Seconds Sale,6626.96,Rejected
+RET0002378,ORD0002378,2026-10-15,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,166.41,48.41,22.2,0.0,Unsellable,2767.3999999999996,Rejected
+RET0004129,ORD0004129,2026-07-28,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,153.07,39.91,37.79,122.57,Unsellable,4431.7300000000005,Rejected
+RET0000612,ORD0000612,2026-05-14,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,147.45,31.58,34.54,0.0,Return to Vendor,5534.799999999999,Pending
+RET0001066,ORD0001066,2026-08-01,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,177.71,47.37,38.15,64.97,Seconds Sale,2746.35,Rejected
+RET0003826,ORD0003826,2025-12-03,RTO,Product looks different from ad,Not as described,Product looks different from ad,A,145.24,40.39,25.3,0.0,Return to Vendor,2232.26,Processed
+RET0002900,ORD0002900,2026-05-28,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,171.32,57.68,33.54,0.0,Seconds Sale,2346.21,Processed
+RET0002643,ORD0002643,2026-02-18,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,167.7,36.54,32.58,0.0,Seconds Sale,6010.46,Pending
+RET0004853,ORD0004853,2026-02-24,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,165.97,50.95,38.96,0.0,Unsellable,2816.46,Rejected
+RET0004753,ORD0004753,2026-06-13,Customer Return,Other,Generic preference,Other,A,173.55,55.19,28.9,0.0,Return to Vendor,2232.26,Processed
+RET0002532,ORD0002532,2026-07-26,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,155.23,45.83,26.79,0.0,Seconds Sale,5492.7,Pending
+RET0003377,ORD0003377,2026-06-17,RTO,Colour looks different,Colour mismatch,Colour looks different,A,149.7,50.35,29.2,0.0,Unsellable,2554.45,Processed
+RET0001631,ORD0001631,2026-09-03,RTO,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,160.3,58.47,20.92,0.0,Unsellable,4862.599999999999,Processed
+RET0000081,ORD0000081,2026-07-17,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,153.05,42.65,26.26,0.0,Return to Vendor,2606.9,Pending
+RET0004426,ORD0004426,2025-12-11,Customer Return,Did not like the product,Other,Did not like the product,A,149.45,59.69,33.21,0.0,Unsellable,3051.5,Pending
+RET0001745,ORD0001745,2026-05-04,Exchange,Colour looks different,Colour mismatch,Colour looks different,A,172.49,35.04,37.75,0.0,Seconds Sale,6626.96,Pending
+RET0001541,ORD0001541,2026-08-17,Customer Return,Did not like the product,Other,Did not like the product,B,140.15,43.21,24.73,0.0,Unsellable,5020.799999999999,Rejected
+RET0004736,ORD0004736,2026-07-10,Customer Return,Did not like the product,Other,Did not like the product,A,160.7,30.78,23.69,0.0,Seconds Sale,2658.0699999999997,Processed
+RET0003580,ORD0003580,2026-09-13,RTO,Wrong item shipped,Wrong item,Wrong item shipped,A,173.87,32.09,35.58,0.0,Return to Vendor,5720.7,Rejected
+RET0000471,ORD0000471,2026-12-12,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,171.62,42.39,28.36,0.0,Return to Vendor,8180.38,Rejected
+RET0004786,ORD0004786,2026-09-06,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,B,154.2,59.17,38.88,0.0,Unsellable,4699.5,Processed
+RET0004134,ORD0004134,2026-10-11,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,163.73,53.54,25.84,0.0,Seconds Sale,2554.45,Processed
+RET0000314,ORD0000314,2026-10-04,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,143.73,37.29,36.57,0.0,Seconds Sale,8180.38,Rejected
+RET0004327,ORD0004327,2026-04-04,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,155.02,35.7,35.04,0.0,Return to Vendor,3605.75,Processed
+RET0004631,ORD0004631,2026-09-25,Customer Return,Other,Generic preference,Other,A,147.3,35.09,35.4,0.0,Seconds Sale,7362.34,Processed
+RET0003789,ORD0003789,2026-02-03,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,148.48,45.34,28.65,0.0,Seconds Sale,2982.13,Processed
+RET0000707,ORD0000707,2026-03-19,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,161.07,38.44,24.62,0.0,Seconds Sale,4407.18,Pending
+RET0001189,ORD0001189,2026-01-27,Exchange,Damaged in transit,Damaged in transit,Damaged in transit,A,159.52,37.09,20.7,0.0,Unsellable,3064.89,Pending
+RET0003905,ORD0003905,2026-02-25,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,158.32,37.33,28.8,0.0,Unsellable,4594.98,Rejected
+RET0002021,ORD0002021,2026-06-10,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,174.92,36.93,29.98,0.0,Return to Vendor,2349.75,Pending
+RET0004047,ORD0004047,2026-01-04,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,141.16,37.04,30.56,0.0,Return to Vendor,3719.16,Pending
+RET0004321,ORD0004321,2026-02-14,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,148.09,57.6,22.07,0.0,Unsellable,2368.78,Processed
+RET0000936,ORD0000936,2026-01-31,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,165.11,52.9,37.15,0.0,Unsellable,6149.78,Rejected
+RET0000072,ORD0000072,2026-06-10,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,171.12,34.46,23.04,164.91,Return to Vendor,2297.49,Processed
+RET0002905,ORD0002905,2026-11-25,Customer Return,Other,Generic preference,Other,B,168.0,51.27,37.22,0.0,Return to Vendor,2055.6499999999996,Pending
+RET0003493,ORD0003493,2026-11-02,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,B,147.53,55.07,38.63,0.0,Seconds Sale,3939.99,Processed
+RET0002792,ORD0002792,2026-04-26,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,171.27,46.52,30.34,0.0,Seconds Sale,5709.9400000000005,Rejected
+RET0004790,ORD0004790,2026-10-30,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,172.03,42.35,30.81,85.11,Seconds Sale,3051.5,Processed
+RET0002703,ORD0002703,2026-01-07,RTO,Did not like the product,Other,Did not like the product,A,148.16,51.36,27.68,0.0,Unsellable,4635.28,Rejected
+RET0001262,ORD0001262,2026-07-01,Customer Return,Colour looks different,Colour mismatch,Colour looks different,C,153.34,42.35,27.3,0.0,Unsellable,2203.59,Processed
+RET0001309,ORD0001309,2026-02-09,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,153.77,32.52,29.6,0.0,Return to Vendor,6813.2300000000005,Rejected
+RET0000979,ORD0000979,2026-06-13,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,175.55,47.37,25.31,0.0,Unsellable,2431.2999999999997,Pending
+RET0001020,ORD0001020,2026-08-29,RTO,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,152.61,42.04,28.38,0.0,Unsellable,2483.6600000000003,Pending
+RET0002110,ORD0002110,2026-08-14,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,159.57,30.14,34.81,0.0,Unsellable,2502.37,Processed
+RET0003289,ORD0003289,2026-05-14,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,B,142.18,51.77,38.25,0.0,Seconds Sale,8807.029999999999,Processed
+RET0004808,ORD0004808,2026-10-01,Exchange,Colour looks different,Colour mismatch,Colour looks different,B,145.79,35.83,38.94,0.0,Return to Vendor,3313.48,Pending
+RET0002465,ORD0002465,2026-06-04,Customer Return,Other,Generic preference,Other,C,142.48,46.27,38.7,0.0,Unsellable,2431.2999999999997,Rejected
+RET0002213,ORD0002213,2026-03-28,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,177.55,39.87,21.47,55.46,Return to Vendor,6103.0,Processed
+RET0001752,ORD0001752,2026-09-21,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,164.81,37.49,31.13,0.0,Seconds Sale,6071.35,Pending
+RET0001236,ORD0001236,2026-06-08,Customer Return,Did not like the product,Other,Did not like the product,B,167.5,46.75,28.61,0.0,Seconds Sale,8343.5,Processed
+RET0001898,ORD0001898,2026-06-25,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,157.2,43.62,34.16,0.0,Return to Vendor,4699.5,Rejected
+RET0003861,ORD0003861,2026-05-06,Customer Return,Other,Generic preference,Other,A,165.66,45.88,26.68,0.0,Seconds Sale,6953.32,Processed
+RET0002260,ORD0002260,2026-09-28,Customer Return,Did not like the product,Other,Did not like the product,A,151.29,45.56,22.28,0.0,Seconds Sale,2854.9700000000003,Pending
+RET0000785,ORD0000785,2025-12-11,Customer Return,Other,Generic preference,Other,B,150.47,43.34,34.17,0.0,Unsellable,3406.61,Rejected
+RET0004347,ORD0004347,2026-07-28,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,144.38,42.51,26.73,0.0,Return to Vendor,2333.21,Processed
+RET0003396,ORD0003396,2026-07-12,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,141.84,59.26,36.5,0.0,Return to Vendor,6626.96,Processed
+RET0002091,ORD0002091,2026-10-22,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,179.8,59.64,26.44,0.0,Seconds Sale,3425.46,Rejected
+RET0004464,ORD0004464,2026-11-08,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,B,145.72,40.31,38.42,25.8,Return to Vendor,5148.63,Processed
+RET0000761,ORD0000761,2026-01-20,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,172.46,45.62,26.85,0.0,Unsellable,2786.8,Rejected
+RET0000110,ORD0000110,2026-12-13,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,148.71,58.01,26.91,185.12,Unsellable,2982.13,Rejected
+RET0000159,ORD0000159,2026-07-14,Customer Return,Colour looks different,Colour mismatch,Colour looks different,C,153.95,31.8,25.02,0.0,Unsellable,7362.34,Rejected
+RET0001375,ORD0001375,2026-06-15,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,170.47,51.54,30.87,0.0,Unsellable,5016.240000000001,Processed
+RET0003850,ORD0003850,2026-10-22,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,156.77,43.38,32.94,0.0,Unsellable,4111.299999999999,Rejected
+RET0000812,ORD0000812,2026-06-05,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,179.92,33.2,37.68,0.0,Seconds Sale,7829.8,Processed
+RET0001825,ORD0001825,2026-10-26,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,179.58,58.55,29.14,0.0,Seconds Sale,7142.76,Rejected
+RET0001179,ORD0001179,2026-05-09,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,141.44,34.88,26.28,0.0,Seconds Sale,2502.37,Rejected
+RET0003767,ORD0003767,2026-08-22,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,B,159.26,55.21,31.26,0.0,Seconds Sale,2614.38,Processed
+RET0000672,ORD0000672,2025-12-31,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,147.85,32.73,23.4,158.75,Return to Vendor,5842.29,Pending
+RET0002344,ORD0002344,2026-02-23,Customer Return,Other,Generic preference,Other,B,168.84,40.35,33.05,0.0,Seconds Sale,5109.0599999999995,Pending
+RET0001267,ORD0001267,2026-09-05,Customer Return,Colour looks different,Colour mismatch,Colour looks different,C,150.91,50.07,32.71,0.0,Seconds Sale,2921.1499999999996,Pending
+RET0000469,ORD0000469,2026-01-15,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,169.9,57.92,23.2,0.0,Unsellable,5842.29,Rejected
+RET0004564,ORD0004564,2026-02-07,Customer Return,Did not like the product,Other,Did not like the product,A,162.35,54.1,30.57,0.0,Unsellable,5020.799999999999,Processed
+RET0002264,ORD0002264,2026-03-08,Customer Return,Did not like the product,Other,Did not like the product,A,168.31,37.0,35.41,0.0,Seconds Sale,5187.55,Processed
+RET0001337,ORD0001337,2025-12-18,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,167.47,44.67,21.04,0.0,Unsellable,2352.94,Pending
+RET0004730,ORD0004730,2026-11-19,Customer Return,Other,Generic preference,Other,B,148.19,54.04,34.91,0.0,Seconds Sale,3476.66,Pending
+RET0002582,ORD0002582,2026-01-22,RTO,Wrong item shipped,Wrong item,Wrong item shipped,A,143.58,37.17,34.63,0.0,Unsellable,2215.86,Rejected
+RET0000173,ORD0000173,2026-01-03,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,C,153.4,30.04,32.32,0.0,Seconds Sale,2554.5299999999997,Pending
+RET0002412,ORD0002412,2026-01-06,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,170.39,51.06,26.41,0.0,Return to Vendor,4007.78,Rejected
+RET0002237,ORD0002237,2026-08-16,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,146.14,30.67,26.88,0.0,Unsellable,5016.240000000001,Processed
+RET0001491,ORD0001491,2025-12-19,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,160.14,49.83,22.14,0.0,Unsellable,2982.13,Pending
+RET0003206,ORD0003206,2026-04-10,RTO,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,170.48,57.92,36.78,0.0,Return to Vendor,3807.3900000000003,Processed
+RET0004313,ORD0004313,2026-05-24,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,155.7,43.79,24.91,0.0,Unsellable,3914.9,Processed
+RET0002629,ORD0002629,2026-02-08,Customer Return,Other,Generic preference,Other,A,151.3,52.81,30.69,10.59,Unsellable,7614.780000000001,Processed
+RET0000965,ORD0000965,2026-10-03,Customer Return,Did not like the product,Other,Did not like the product,A,171.28,33.73,20.09,0.0,Unsellable,2855.06,Rejected
+RET0000271,ORD0000271,2026-05-31,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,159.25,53.54,39.89,0.0,Seconds Sale,2649.5699999999997,Processed
+RET0004137,ORD0004137,2026-01-18,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,144.66,48.09,30.51,0.0,Return to Vendor,2767.3999999999996,Pending
+RET0003495,ORD0003495,2026-01-19,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,178.48,45.35,32.04,0.0,Seconds Sale,5964.26,Rejected
+RET0004656,ORD0004656,2026-06-07,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,178.87,57.12,32.04,0.0,Unsellable,3147.81,Rejected
+RET0001318,ORD0001318,2026-06-01,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,175.84,45.59,23.1,0.0,Seconds Sale,2352.94,Rejected
+RET0004639,ORD0004639,2026-03-03,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,154.96,43.75,26.52,0.0,Seconds Sale,5228.76,Pending
+RET0002673,ORD0002673,2026-04-27,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,152.68,49.52,38.99,0.0,Return to Vendor,2333.21,Rejected
+RET0002810,ORD0002810,2026-05-22,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,154.4,53.12,35.82,0.0,Unsellable,5299.15,Rejected
+RET0000631,ORD0000631,2025-12-27,Customer Return,Other,Generic preference,Other,B,160.18,33.68,37.07,0.0,Unsellable,4666.43,Rejected
+RET0003716,ORD0003716,2025-12-12,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,155.67,42.75,22.6,0.0,Return to Vendor,5573.6,Rejected
+RET0001961,ORD0001961,2026-08-28,Exchange,Did not like the product,Other,Did not like the product,A,160.06,53.18,35.23,0.0,Unsellable,2704.8,Pending
+RET0001581,ORD0001581,2026-05-22,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,142.62,51.03,34.94,0.0,Seconds Sale,4862.599999999999,Processed
+RET0003414,ORD0003414,2026-08-21,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,150.3,56.25,30.82,170.09,Seconds Sale,4171.75,Pending
+RET0004490,ORD0004490,2025-12-07,Customer Return,Did not like the product,Other,Did not like the product,A,148.4,50.11,26.05,0.0,Return to Vendor,7142.76,Rejected
+RET0001774,ORD0001774,2026-07-25,Customer Return,Did not like the product,Other,Did not like the product,A,142.75,57.46,38.25,0.0,Unsellable,4862.599999999999,Rejected
+RET0003307,ORD0003307,2026-07-27,RTO,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,174.55,43.54,20.56,0.0,Return to Vendor,4737.56,Processed
+RET0003209,ORD0003209,2026-01-19,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,160.46,33.53,34.01,0.0,Return to Vendor,5887.94,Rejected
+RET0004551,ORD0004551,2026-10-02,Customer Return,Did not like the product,Other,Did not like the product,A,166.97,42.21,36.54,0.0,Return to Vendor,3005.23,Pending
+RET0004225,ORD0004225,2026-04-22,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,177.32,30.64,34.82,0.0,Return to Vendor,5797.85,Processed
+RET0000846,ORD0000846,2026-05-28,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,152.51,54.19,31.49,149.19,Return to Vendor,5534.799999999999,Pending
+RET0004945,ORD0004945,2026-02-12,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,175.59,40.86,34.23,0.0,Unsellable,2647.46,Rejected
+RET0003927,ORD0003927,2026-07-20,Customer Return,Did not like the product,Other,Did not like the product,A,146.31,34.68,28.06,0.0,Seconds Sale,5887.94,Rejected
+RET0001678,ORD0001678,2026-10-04,Customer Return,Other,Generic preference,Other,A,178.96,43.06,30.77,0.0,Unsellable,2476.56,Processed
+RET0002723,ORD0002723,2026-08-30,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,153.45,30.97,24.05,0.0,Return to Vendor,2898.92,Pending
+RET0001168,ORD0001168,2026-09-07,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,152.17,53.95,21.69,0.0,Seconds Sale,2215.86,Processed
+RET0000706,ORD0000706,2025-12-24,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,153.57,39.73,30.44,0.0,Unsellable,3939.99,Pending
+RET0003609,ORD0003609,2026-09-19,RTO,Zip difficult to close,Product quality,Zip difficult to close,A,148.81,44.65,23.37,0.0,Seconds Sale,6785.62,Rejected
+RET0000470,ORD0000470,2025-12-25,Customer Return,Colour looks different,Colour mismatch,Colour looks different,C,155.73,52.83,27.49,0.0,Return to Vendor,7214.0,Processed
+RET0001703,ORD0001703,2026-06-15,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,B,152.68,53.69,36.37,0.0,Unsellable,2352.94,Pending
+RET0004800,ORD0004800,2026-04-03,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,C,177.93,44.14,24.95,0.0,Return to Vendor,4836.82,Rejected
+RET0003261,ORD0003261,2026-10-20,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,147.75,36.6,36.35,178.87,Seconds Sale,3327.66,Pending
+RET0001252,ORD0001252,2025-12-24,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,171.7,32.79,30.63,0.0,Unsellable,5611.48,Rejected
+RET0000080,ORD0000080,2026-11-19,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,161.71,38.52,21.0,170.02,Seconds Sale,2898.92,Pending
+RET0004745,ORD0004745,2026-04-18,Customer Return,Other,Generic preference,Other,A,146.1,56.01,23.98,42.36,Seconds Sale,2203.59,Processed
+RET0001302,ORD0001302,2026-12-10,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,173.13,57.93,26.92,156.34,Return to Vendor,2476.56,Processed
+RET0004260,ORD0004260,2026-07-06,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,140.01,59.18,28.35,0.0,Return to Vendor,2704.8,Pending
+RET0002886,ORD0002886,2026-11-02,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,B,156.65,30.94,37.88,0.0,Unsellable,2982.13,Processed
+RET0002625,ORD0002625,2026-06-27,Customer Return,Did not like the product,Other,Did not like the product,A,152.78,30.63,34.2,0.0,Return to Vendor,2114.77,Processed
+RET0001525,ORD0001525,2026-11-19,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,161.51,33.16,36.17,0.0,Seconds Sale,3406.61,Processed
+RET0001117,ORD0001117,2026-10-09,Exchange,Did not like the product,Other,Did not like the product,A,178.18,40.59,33.69,0.0,Seconds Sale,5573.6,Rejected
+RET0000191,ORD0000191,2026-10-13,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,160.41,43.27,26.27,0.0,Unsellable,2502.37,Pending
+RET0003602,ORD0003602,2026-07-10,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,156.02,34.21,36.28,0.0,Seconds Sale,4403.5199999999995,Pending
+RET0004066,ORD0004066,2026-08-16,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,151.27,46.39,31.87,0.0,Seconds Sale,3605.75,Processed
+RET0004903,ORD0004903,2025-12-17,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,140.68,39.25,25.61,194.52,Return to Vendor,3392.81,Processed
+RET0004886,ORD0004886,2026-02-22,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,155.21,39.64,29.45,0.0,Return to Vendor,3147.81,Processed
+RET0001950,ORD0001950,2026-07-06,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,153.01,45.11,23.18,0.0,Seconds Sale,3064.89,Rejected
+RET0004145,ORD0004145,2026-04-09,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,B,144.4,58.59,33.67,0.0,Unsellable,3939.99,Pending
+RET0003182,ORD0003182,2025-12-15,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,159.54,37.31,20.59,0.0,Unsellable,4407.18,Rejected
+RET0000091,ORD0000091,2026-05-30,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,168.55,54.01,22.78,0.0,Unsellable,5887.94,Rejected
+RET0001089,ORD0001089,2026-01-04,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,C,168.56,33.48,31.25,0.0,Unsellable,2574.31,Pending
+RET0004717,ORD0004717,2026-11-10,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,B,140.95,34.04,31.56,0.0,Seconds Sale,5593.54,Rejected
+RET0002181,ORD0002181,2026-06-19,Customer Return,Did not like the product,Other,Did not like the product,A,165.36,41.85,28.98,0.0,Return to Vendor,6785.62,Processed
+RET0002384,ORD0002384,2026-04-17,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,177.99,34.45,36.23,0.0,Seconds Sale,2767.3999999999996,Processed
+RET0001009,ORD0001009,2026-05-29,Customer Return,Did not like the product,Other,Did not like the product,C,151.3,53.69,31.11,0.0,Return to Vendor,2805.74,Pending
+RET0003301,ORD0003301,2026-04-21,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,B,174.63,55.2,38.14,0.0,Unsellable,3392.81,Processed
+RET0001650,ORD0001650,2026-08-26,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,156.51,30.22,26.39,0.0,Return to Vendor,5842.29,Processed
+RET0000570,ORD0000570,2026-12-03,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,175.19,52.68,31.74,0.0,Seconds Sale,3074.89,Rejected
+RET0001582,ORD0001582,2026-04-14,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,164.51,52.91,20.33,58.32,Unsellable,4925.67,Processed
+RET0000175,ORD0000175,2025-12-07,Customer Return,Did not like the product,Other,Did not like the product,A,175.87,34.6,37.05,0.0,Seconds Sale,3245.17,Rejected
+RET0003293,ORD0003293,2026-09-03,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,174.97,33.44,31.36,64.55,Return to Vendor,2921.1499999999996,Processed
+RET0004024,ORD0004024,2026-03-14,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,173.25,48.27,26.01,0.0,Return to Vendor,6850.92,Rejected
+RET0003453,ORD0003453,2026-10-04,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,166.39,55.99,37.37,0.0,Seconds Sale,7438.31,Processed
+RET0002301,ORD0002301,2026-07-25,RTO,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,170.46,48.22,20.25,0.0,Return to Vendor,3327.66,Processed
+RET0002331,ORD0002331,2025-12-05,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,154.79,57.01,29.24,0.0,Seconds Sale,2574.31,Processed
+RET0000844,ORD0000844,2026-06-24,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,165.03,52.03,26.02,0.0,Seconds Sale,2816.46,Pending
+RET0002127,ORD0002127,2026-10-16,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,175.82,47.32,35.95,0.0,Return to Vendor,5187.55,Processed
+RET0000008,ORD0000008,2026-07-05,RTO,Colour looks different,Colour mismatch,Colour looks different,A,159.65,40.88,39.1,0.0,Seconds Sale,5187.55,Pending
+RET0000891,ORD0000891,2026-06-21,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,169.75,34.35,22.28,38.4,Unsellable,3914.9,Rejected
+RET0003502,ORD0003502,2026-02-01,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,152.88,57.96,23.54,0.0,Return to Vendor,5020.799999999999,Processed
+RET0003721,ORD0003721,2026-01-23,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,170.1,44.62,24.24,0.0,Seconds Sale,2368.78,Rejected
+RET0001742,ORD0001742,2026-02-13,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,160.42,42.31,20.23,143.14,Seconds Sale,5109.0599999999995,Rejected
+RET0001331,ORD0001331,2026-04-13,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,149.31,32.92,31.38,0.0,Return to Vendor,3005.33,Processed
+RET0003823,ORD0003823,2025-12-02,RTO,Did not like the product,Other,Did not like the product,A,145.93,52.81,33.59,0.0,Seconds Sale,2855.06,Pending
+RET0001493,ORD0001493,2026-10-05,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,178.72,50.51,38.67,0.0,Unsellable,4635.28,Pending
+RET0004874,ORD0004874,2026-02-10,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,C,171.52,51.23,37.25,0.0,Seconds Sale,3005.33,Processed
+RET0001548,ORD0001548,2026-02-24,Customer Return,Other,Generic preference,Other,A,163.23,52.82,23.15,0.0,Unsellable,3064.89,Processed
+RET0002144,ORD0002144,2026-02-05,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,142.91,55.16,33.24,0.0,Seconds Sale,4171.75,Processed
+RET0000351,ORD0000351,2026-11-29,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,161.9,32.01,30.14,0.0,Return to Vendor,7879.98,Processed
+RET0001729,ORD0001729,2026-02-23,RTO,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,167.91,32.4,36.87,0.0,Unsellable,2055.6499999999996,Pending
+RET0001201,ORD0001201,2026-12-07,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,153.44,44.89,26.59,0.0,Unsellable,3994.58,Pending
+RET0003292,ORD0003292,2026-08-27,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,168.58,52.24,39.87,0.0,Seconds Sale,3005.23,Pending
+RET0000620,ORD0000620,2026-04-26,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,177.9,55.33,37.62,0.0,Unsellable,2297.49,Rejected
+RET0000775,ORD0000775,2025-12-21,Customer Return,Other,Generic preference,Other,A,145.82,46.16,38.96,0.0,Seconds Sale,3571.38,Processed
+RET0003203,ORD0003203,2026-01-30,RTO,Colour looks different,Colour mismatch,Colour looks different,A,154.64,45.06,33.35,0.0,Seconds Sale,3392.81,Pending
+RET0003333,ORD0003333,2026-01-01,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,144.32,51.59,26.09,0.0,Return to Vendor,4431.7300000000005,Processed
+RET0003316,ORD0003316,2026-07-01,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,168.99,34.29,26.22,0.0,Unsellable,2222.2200000000003,Pending
+RET0001385,ORD0001385,2026-02-03,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,B,142.69,35.33,21.12,0.0,Seconds Sale,5213.8,Pending
+RET0000210,ORD0000210,2025-12-07,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,147.42,47.47,28.11,0.0,Unsellable,5227.3099999999995,Processed
+RET0000232,ORD0000232,2026-06-13,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,142.78,54.8,32.13,0.0,Seconds Sale,6010.46,Rejected
+RET0001700,ORD0001700,2026-04-25,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,168.79,59.7,21.98,0.0,Seconds Sale,5109.0599999999995,Pending
+RET0000915,ORD0000915,2026-05-23,Customer Return,Did not like the product,Other,Did not like the product,A,174.81,50.79,38.59,0.0,Seconds Sale,5797.85,Rejected
+RET0003527,ORD0003527,2026-06-10,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,C,170.26,35.14,29.65,0.0,Seconds Sale,4666.43,Pending
+RET0003013,ORD0003013,2026-09-14,Customer Return,Did not like the product,Other,Did not like the product,A,174.49,32.8,36.53,0.0,Seconds Sale,6149.78,Pending
+RET0001392,ORD0001392,2025-12-06,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,C,150.67,55.33,34.6,0.0,Seconds Sale,7771.360000000001,Processed
+RET0000346,ORD0000346,2025-12-20,Customer Return,Did not like the product,Other,Did not like the product,A,163.7,42.96,23.25,0.0,Unsellable,5294.92,Rejected
+RET0001805,ORD0001805,2026-08-25,Customer Return,Other,Generic preference,Other,A,163.63,42.08,29.75,0.0,Unsellable,4692.42,Rejected
+RET0002782,ORD0002782,2026-10-18,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,B,145.95,51.06,25.67,0.0,Seconds Sale,4836.82,Rejected
+RET0004143,ORD0004143,2026-09-21,Customer Return,Did not like the product,Other,Did not like the product,A,141.66,45.36,22.17,20.29,Seconds Sale,2658.0699999999997,Pending
+RET0004493,ORD0004493,2026-06-19,RTO,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,159.86,49.68,39.86,0.0,Unsellable,6103.0,Pending
+RET0000270,ORD0000270,2026-06-08,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,158.52,30.11,20.93,0.0,Return to Vendor,2786.8,Pending
+RET0002820,ORD0002820,2026-06-19,RTO,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,156.65,36.82,22.49,0.0,Unsellable,6490.35,Rejected
+RET0004915,ORD0004915,2025-12-18,Exchange,Wrong item shipped,Wrong item,Wrong item shipped,A,163.27,49.7,29.92,0.0,Return to Vendor,5109.0599999999995,Pending
+RET0002748,ORD0002748,2026-08-08,RTO,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,179.64,31.52,25.33,0.0,Return to Vendor,5906.82,Rejected
+RET0004203,ORD0004203,2026-10-14,Customer Return,Other,Generic preference,Other,A,151.48,48.95,26.24,0.0,Unsellable,3245.17,Pending
+RET0004971,ORD0004971,2025-12-10,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,160.45,38.74,27.08,0.0,Return to Vendor,6149.78,Rejected
+RET0004077,ORD0004077,2026-05-06,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,175.38,44.8,28.31,0.0,Unsellable,2349.75,Processed
+RET0001370,ORD0001370,2026-08-20,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,143.67,43.99,30.78,0.0,Seconds Sale,2854.9700000000003,Processed
+RET0000239,ORD0000239,2026-10-28,Customer Return,Other,Generic preference,Other,C,162.11,45.52,20.48,0.0,Seconds Sale,2502.37,Pending
+RET0004768,ORD0004768,2025-12-18,Exchange,Colour looks different,Colour mismatch,Colour looks different,A,169.87,47.7,38.37,57.79,Return to Vendor,3719.16,Pending
+RET0000095,ORD0000095,2026-08-04,Exchange,Other,Generic preference,Other,A,176.68,37.09,23.53,0.0,Seconds Sale,4444.450000000001,Pending
+RET0000526,ORD0000526,2026-01-04,Customer Return,Did not like the product,Other,Did not like the product,A,140.46,30.49,22.71,41.94,Seconds Sale,3523.41,Pending
+RET0003268,ORD0003268,2026-10-09,Customer Return,Other,Generic preference,Other,C,156.12,45.2,21.97,0.0,Seconds Sale,5148.63,Rejected
+RET0004427,ORD0004427,2026-02-09,RTO,Colour looks different,Colour mismatch,Colour looks different,C,169.09,44.02,23.1,126.42,Unsellable,3523.41,Pending
+RET0001834,ORD0001834,2026-09-24,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,155.02,33.77,27.48,0.0,Seconds Sale,9270.56,Rejected
+RET0000486,ORD0000486,2026-04-25,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,174.61,50.27,35.78,0.0,Return to Vendor,2854.9700000000003,Pending
+RET0001601,ORD0001601,2026-06-25,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,151.35,54.31,30.79,0.0,Return to Vendor,2593.7799999999997,Processed
+RET0000851,ORD0000851,2026-03-19,Customer Return,Did not like the product,Other,Did not like the product,A,152.76,45.5,25.08,0.0,Unsellable,4090.19,Processed
+RET0001144,ORD0001144,2026-03-28,Customer Return,Other,Generic preference,Other,A,142.49,38.65,39.42,0.0,Return to Vendor,3035.67,Rejected
+RET0000550,ORD0000550,2026-12-04,Customer Return,Did not like the product,Other,Did not like the product,A,144.08,53.75,28.57,0.0,Return to Vendor,2796.77,Pending
+RET0004116,ORD0004116,2026-10-09,Customer Return,Did not like the product,Other,Did not like the product,A,165.35,38.71,25.38,0.0,Return to Vendor,5842.29,Pending
+RET0004663,ORD0004663,2026-10-18,RTO,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,163.69,36.28,24.88,0.0,Unsellable,6149.78,Processed
+RET0002859,ORD0002859,2025-12-26,Exchange,Colour looks different,Colour mismatch,Colour looks different,A,147.69,54.72,37.49,0.0,Unsellable,2593.7799999999997,Processed
+RET0004612,ORD0004612,2026-06-27,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,158.58,34.43,32.29,0.0,Return to Vendor,8343.5,Processed
+RET0003388,ORD0003388,2026-09-14,RTO,Colour looks different,Colour mismatch,Colour looks different,A,179.06,52.35,21.47,4.87,Return to Vendor,2898.92,Pending
+RET0001900,ORD0001900,2026-07-11,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,159.89,46.26,39.09,0.0,Seconds Sale,2943.97,Rejected
+RET0002164,ORD0002164,2026-08-13,Customer Return,Did not like the product,Other,Did not like the product,A,175.44,34.84,22.29,0.0,Seconds Sale,2346.21,Rejected
+RET0004093,ORD0004093,2026-05-13,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,160.69,45.76,35.47,0.0,Return to Vendor,2982.13,Pending
+RET0004057,ORD0004057,2026-10-03,Customer Return,Did not like the product,Other,Did not like the product,A,143.35,58.25,21.63,0.0,Return to Vendor,5409.41,Pending
+RET0001475,ORD0001475,2026-08-16,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,149.89,33.22,38.38,0.0,Return to Vendor,3245.17,Rejected
+RET0000534,ORD0000534,2026-12-02,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,C,176.31,57.23,22.03,0.0,Unsellable,2592.46,Rejected
+RET0001171,ORD0001171,2026-11-16,Customer Return,Did not like the product,Other,Did not like the product,C,176.32,44.02,33.71,0.0,Seconds Sale,2483.6600000000003,Pending
+RET0000206,ORD0000206,2026-02-28,Customer Return,Other,Generic preference,Other,B,167.65,52.04,38.39,0.0,Return to Vendor,3245.17,Processed
+RET0000489,ORD0000489,2026-11-18,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,168.52,47.16,26.9,0.0,Seconds Sale,4229.55,Processed
+RET0002077,ORD0002077,2025-12-28,RTO,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,146.65,44.23,23.73,0.0,Unsellable,5004.75,Processed
+RET0002654,ORD0002654,2026-05-23,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,B,160.29,49.72,36.21,49.38,Unsellable,4666.43,Pending
+RET0004592,ORD0004592,2026-01-11,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,168.21,31.78,37.19,0.0,Unsellable,5184.92,Rejected
+RET0004512,ORD0004512,2026-10-18,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,170.25,50.73,26.26,0.0,Return to Vendor,8343.5,Processed
+RET0001253,ORD0001253,2026-01-28,Customer Return,Did not like the product,Other,Did not like the product,A,152.77,42.2,21.21,0.0,Seconds Sale,2704.71,Rejected
+RET0000024,ORD0000024,2026-05-10,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,148.05,51.24,29.95,0.0,Return to Vendor,6129.78,Rejected
+RET0004763,ORD0004763,2026-09-21,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,165.2,37.93,36.49,0.0,Return to Vendor,3392.81,Processed
+RET0000214,ORD0000214,2026-09-22,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,176.84,49.1,29.41,0.0,Unsellable,3425.46,Processed
+RET0002170,ORD0002170,2026-05-12,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,159.1,36.84,31.94,0.0,Return to Vendor,9270.56,Processed
+RET0004096,ORD0004096,2026-07-31,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,149.23,33.83,27.83,0.0,Seconds Sale,5294.92,Pending
+RET0001610,ORD0001610,2026-11-26,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,171.48,43.76,35.45,0.0,Seconds Sale,4836.82,Processed
+RET0000319,ORD0000319,2026-03-29,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,174.44,53.5,23.59,0.0,Seconds Sale,6129.78,Rejected
+RET0000413,ORD0000413,2026-08-11,Customer Return,Other,Generic preference,Other,A,160.97,45.8,27.02,0.0,Unsellable,2352.94,Processed
+RET0001587,ORD0001587,2026-03-06,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,165.01,41.84,21.1,0.0,Return to Vendor,6071.35,Rejected
+RET0004200,ORD0004200,2026-01-15,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,178.78,42.04,37.7,0.0,Seconds Sale,7142.76,Rejected
+RET0004412,ORD0004412,2026-06-17,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,152.0,53.25,26.79,0.0,Unsellable,6010.46,Rejected
+RET0000310,ORD0000310,2026-01-28,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,146.53,30.09,29.74,0.0,Return to Vendor,2647.46,Processed
+RET0001026,ORD0001026,2026-01-08,Customer Return,Did not like the product,Other,Did not like the product,A,152.33,58.17,22.85,0.0,Unsellable,3064.89,Pending
+RET0000783,ORD0000783,2026-09-26,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,152.03,43.46,22.02,0.0,Seconds Sale,2114.77,Rejected
+RET0003354,ORD0003354,2026-08-05,RTO,Did not like the product,Other,Did not like the product,A,168.71,55.21,28.39,188.78,Return to Vendor,3607.0,Processed
+RET0000051,ORD0000051,2026-07-21,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,B,143.18,36.06,20.92,0.0,Seconds Sale,5573.6,Rejected
+RET0001359,ORD0001359,2026-10-06,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,C,144.56,35.11,24.41,0.0,Unsellable,3245.17,Processed
+RET0002036,ORD0002036,2026-02-24,Exchange,Colour looks different,Colour mismatch,Colour looks different,A,179.02,52.04,33.94,93.56,Unsellable,5797.85,Pending
+RET0001719,ORD0001719,2026-02-22,Exchange,Product looks different from ad,Not as described,Product looks different from ad,A,145.17,51.47,24.39,0.0,Seconds Sale,4407.18,Rejected
+RET0004262,ORD0004262,2026-02-09,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,166.85,59.74,26.02,0.0,Unsellable,5887.94,Pending
+RET0002632,ORD0002632,2026-06-17,Exchange,Other,Generic preference,Other,C,159.2,47.03,39.06,70.02,Return to Vendor,4836.82,Processed
+RET0004913,ORD0004913,2026-08-01,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,168.42,52.09,29.04,0.0,Unsellable,2796.77,Rejected
+RET0002678,ORD0002678,2026-02-17,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,175.15,33.0,30.24,0.0,Unsellable,5227.3099999999995,Rejected
+RET0003540,ORD0003540,2026-06-04,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,148.81,39.03,34.98,0.0,Return to Vendor,2222.2200000000003,Pending
+RET0004471,ORD0004471,2026-09-28,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,148.24,39.49,22.43,0.0,Seconds Sale,4594.98,Processed
+RET0004522,ORD0004522,2026-12-02,RTO,Product looks different from ad,Not as described,Product looks different from ad,C,161.16,32.67,37.68,0.0,Return to Vendor,6953.32,Rejected
+RET0001164,ORD0001164,2026-08-02,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,147.96,58.55,39.75,0.0,Seconds Sale,8180.38,Pending
+RET0003016,ORD0003016,2026-09-18,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,164.29,44.63,36.08,55.76,Unsellable,6626.96,Pending
+RET0001438,ORD0001438,2026-08-10,Customer Return,Other,Generic preference,Other,B,173.51,56.72,39.64,0.0,Seconds Sale,4705.88,Rejected
+RET0004972,ORD0004972,2026-07-25,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,173.56,52.17,20.51,0.0,Return to Vendor,2203.59,Pending
+RET0004731,ORD0004731,2026-03-04,Exchange,Damaged in transit,Damaged in transit,Damaged in transit,A,144.42,57.27,20.41,0.0,Unsellable,4353.139999999999,Processed
+RET0000523,ORD0000523,2026-05-10,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,165.87,34.41,32.17,0.0,Seconds Sale,2943.97,Processed
+RET0004432,ORD0004432,2025-12-30,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,C,142.55,39.47,20.42,0.0,Unsellable,4353.139999999999,Pending
+RET0000151,ORD0000151,2026-05-27,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,178.96,48.16,27.36,0.0,Unsellable,2855.06,Pending
+RET0001669,ORD0001669,2026-06-06,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,150.11,32.31,24.46,0.0,Seconds Sale,5213.8,Processed
+RET0003217,ORD0003217,2026-03-07,RTO,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,145.37,52.06,32.92,0.0,Seconds Sale,3914.9,Pending
+RET0004245,ORD0004245,2026-10-04,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,175.65,44.35,39.24,0.0,Unsellable,2476.56,Processed
+RET0002063,ORD0002063,2026-07-22,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,163.77,52.36,31.44,0.0,Seconds Sale,3005.33,Pending
+RET0003216,ORD0003216,2025-12-14,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,B,177.19,30.16,29.51,0.0,Unsellable,6785.62,Processed
+RET0002928,ORD0002928,2026-05-29,RTO,Zip difficult to close,Product quality,Zip difficult to close,A,161.0,57.07,20.25,0.0,Return to Vendor,7211.5,Pending
+RET0001226,ORD0001226,2026-10-17,Exchange,Product looks different from ad,Not as described,Product looks different from ad,A,168.38,57.06,34.86,0.0,Return to Vendor,5887.94,Pending
+RET0002551,ORD0002551,2026-07-27,Exchange,Damaged in transit,Damaged in transit,Damaged in transit,A,142.58,34.38,34.87,0.0,Unsellable,4111.299999999999,Processed
+RET0002290,ORD0002290,2026-11-28,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,155.34,52.07,28.71,0.0,Unsellable,2462.84,Rejected
+RET0002731,ORD0002731,2025-12-06,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,154.72,30.03,38.56,0.0,Seconds Sale,4692.42,Processed
+RET0003265,ORD0003265,2026-04-09,Customer Return,Colour looks different,Colour mismatch,Colour looks different,C,160.29,53.46,24.03,0.0,Unsellable,1997.29,Pending
+RET0004767,ORD0004767,2026-05-09,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,173.71,49.5,27.58,0.0,Return to Vendor,4594.98,Processed
+RET0003389,ORD0003389,2025-12-12,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,155.65,42.2,38.87,0.0,Unsellable,5632.92,Processed
+RET0004820,ORD0004820,2026-08-27,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,167.78,59.47,20.25,0.0,Return to Vendor,3074.89,Processed
+RET0002851,ORD0002851,2026-07-01,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,150.67,38.9,26.56,0.0,Seconds Sale,5434.66,Pending
+RET0001705,ORD0001705,2026-09-10,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,167.13,34.25,30.9,0.0,Unsellable,4229.55,Rejected
+RET0003541,ORD0003541,2026-11-27,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,140.41,30.11,39.84,0.0,Return to Vendor,3994.58,Pending
+RET0000223,ORD0000223,2026-05-01,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,C,168.93,54.93,38.08,0.0,Unsellable,6071.35,Pending
+RET0003706,ORD0003706,2026-07-04,Exchange,Colour looks different,Colour mismatch,Colour looks different,B,144.6,42.08,28.13,0.0,Return to Vendor,3605.75,Processed
+RET0000249,ORD0000249,2026-01-17,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,158.15,54.4,24.68,0.0,Unsellable,2502.37,Rejected
+RET0001836,ORD0001836,2026-09-30,Exchange,Zip difficult to close,Product quality,Zip difficult to close,B,158.95,33.86,37.82,0.0,Seconds Sale,3064.89,Pending
+RET0002470,ORD0002470,2026-02-05,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,167.53,43.73,25.71,91.45,Return to Vendor,4737.56,Processed
+RET0000831,ORD0000831,2026-05-13,Customer Return,Did not like the product,Other,Did not like the product,A,158.38,31.9,25.22,0.0,Seconds Sale,2297.49,Pending
+RET0002193,ORD0002193,2026-03-21,Customer Return,Other,Generic preference,Other,A,172.78,51.12,22.93,136.67,Seconds Sale,6813.2300000000005,Rejected
+RET0001119,ORD0001119,2026-01-27,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,160.9,47.34,27.69,105.33,Seconds Sale,2114.77,Processed
+RET0000218,ORD0000218,2026-03-22,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,163.93,33.13,27.37,0.0,Unsellable,2593.7799999999997,Processed
+RET0004591,ORD0004591,2026-02-06,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,168.11,42.05,20.74,0.0,Unsellable,3939.99,Pending
+RET0003652,ORD0003652,2026-01-07,Customer Return,Other,Generic preference,Other,A,178.2,35.01,38.28,0.0,Return to Vendor,3476.66,Processed
+RET0001332,ORD0001332,2026-08-29,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,147.54,48.63,35.15,83.64,Return to Vendor,3245.17,Rejected
+RET0001334,ORD0001334,2026-09-13,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,145.75,45.33,29.59,141.44,Return to Vendor,6149.78,Processed
+RET0002107,ORD0002107,2026-02-18,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,159.2,43.26,25.37,0.0,Seconds Sale,2055.6499999999996,Rejected
+RET0000356,ORD0000356,2026-09-29,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,144.88,52.43,20.79,0.0,Seconds Sale,2483.6600000000003,Pending
+RET0004833,ORD0004833,2026-08-15,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,C,157.48,38.67,37.27,0.0,Unsellable,2483.6600000000003,Processed
+RET0001978,ORD0001978,2026-09-25,Customer Return,Colour looks different,Colour mismatch,Colour looks different,C,170.11,56.05,28.93,0.0,Return to Vendor,6010.46,Pending
+RET0002026,ORD0002026,2026-07-10,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,156.05,37.82,26.81,0.0,Seconds Sale,5573.6,Rejected
+RET0002046,ORD0002046,2026-04-01,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,170.37,37.38,28.17,0.0,Return to Vendor,2704.8,Processed
+RET0002515,ORD0002515,2026-09-15,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,148.92,31.85,22.87,0.0,Unsellable,5004.75,Pending
+RET0002602,ORD0002602,2026-02-01,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,157.96,30.33,37.67,0.0,Return to Vendor,6010.46,Pending
+RET0001158,ORD0001158,2026-08-31,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,168.34,58.82,37.0,34.69,Seconds Sale,3681.17,Pending
+RET0004362,ORD0004362,2026-04-12,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,156.58,54.07,28.91,0.0,Seconds Sale,7214.0,Processed
+RET0001149,ORD0001149,2026-06-02,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,169.73,32.56,24.65,0.0,Seconds Sale,2176.5699999999997,Processed
+RET0002291,ORD0002291,2026-01-26,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,168.39,36.71,33.76,0.0,Unsellable,3807.3900000000003,Pending
+RET0000814,ORD0000814,2026-03-06,Customer Return,Did not like the product,Other,Did not like the product,A,171.63,41.71,34.1,0.0,Seconds Sale,3939.99,Processed
+RET0004636,ORD0004636,2026-03-03,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,152.57,57.24,38.39,0.0,Seconds Sale,6010.46,Rejected
+RET0001682,ORD0001682,2026-12-04,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,161.5,37.88,31.44,0.0,Return to Vendor,4953.110000000001,Rejected
+RET0003162,ORD0003162,2026-08-17,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,171.82,47.47,31.61,69.97,Seconds Sale,5213.8,Pending
+RET0002420,ORD0002420,2026-08-21,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,174.53,58.1,30.62,151.5,Unsellable,4862.599999999999,Processed
+RET0001160,ORD0001160,2026-07-06,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,154.48,49.82,35.47,0.0,Seconds Sale,3914.9,Rejected
+RET0002630,ORD0002630,2026-04-14,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,149.14,41.16,25.44,0.0,Return to Vendor,3005.23,Rejected
+RET0000702,ORD0000702,2026-06-04,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,146.82,51.85,30.65,145.45,Unsellable,5632.92,Pending
+RET0002648,ORD0002648,2025-12-28,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,C,152.55,49.74,35.88,0.0,Return to Vendor,5534.799999999999,Processed
+RET0004926,ORD0004926,2026-06-30,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,164.2,35.11,30.47,0.0,Seconds Sale,7614.780000000001,Rejected
+RET0001763,ORD0001763,2026-04-02,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,144.13,51.31,27.54,0.0,Seconds Sale,3425.46,Processed
+RET0001053,ORD0001053,2026-05-27,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,176.16,35.06,25.76,0.0,Seconds Sale,2816.46,Rejected
+RET0003608,ORD0003608,2026-02-19,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,175.65,34.64,27.27,0.0,Unsellable,7046.82,Pending
+RET0004699,ORD0004699,2026-02-19,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,161.47,55.26,23.14,0.0,Seconds Sale,3885.6800000000003,Processed
+RET0002457,ORD0002457,2026-11-29,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,157.12,35.05,22.58,0.0,Seconds Sale,2055.6499999999996,Pending
+RET0002709,ORD0002709,2026-08-29,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,151.0,31.79,39.59,135.63,Unsellable,2232.26,Processed
+RET0001239,ORD0001239,2026-01-28,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,144.57,57.52,29.55,0.0,Seconds Sale,3051.5,Rejected
+RET0004172,ORD0004172,2026-05-20,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,141.23,54.72,23.03,0.0,Unsellable,6010.66,Pending
+RET0000290,ORD0000290,2026-09-20,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,154.55,47.81,25.36,139.29,Seconds Sale,2816.46,Processed
+RET0002770,ORD0002770,2026-02-05,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,166.32,37.54,23.96,0.0,Seconds Sale,4407.18,Rejected
+RET0000576,ORD0000576,2026-09-07,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,146.49,34.4,35.08,0.0,Return to Vendor,2816.46,Pending
+RET0000989,ORD0000989,2026-05-27,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,140.35,53.4,36.36,0.0,Unsellable,2816.46,Rejected
+RET0002660,ORD0002660,2026-05-19,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,147.96,37.29,37.76,0.0,Seconds Sale,6010.66,Processed
+RET0004326,ORD0004326,2026-01-28,RTO,Did not like the product,Other,Did not like the product,A,145.31,44.99,26.16,0.0,Seconds Sale,6129.78,Rejected
+RET0002089,ORD0002089,2026-03-29,RTO,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,C,148.43,34.56,28.46,41.4,Seconds Sale,4699.5,Processed
+RET0002687,ORD0002687,2026-08-23,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,B,160.02,31.13,25.16,0.0,Return to Vendor,3681.17,Rejected
+RET0002934,ORD0002934,2026-07-26,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,163.27,42.73,34.05,0.0,Return to Vendor,3005.33,Rejected
+RET0003403,ORD0003403,2026-10-25,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,B,140.34,43.54,31.69,0.0,Unsellable,5710.13,Pending
+RET0002128,ORD0002128,2026-07-28,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,149.3,52.48,30.95,0.0,Return to Vendor,2649.5699999999997,Processed
+RET0000482,ORD0000482,2026-01-14,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,163.8,50.82,32.74,0.0,Unsellable,5227.3099999999995,Rejected
+RET0000558,ORD0000558,2026-07-21,Customer Return,Did not like the product,Other,Did not like the product,A,146.78,37.97,32.55,0.0,Seconds Sale,5906.82,Rejected
+RET0000396,ORD0000396,2026-07-02,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,161.05,38.71,26.08,0.0,Return to Vendor,6490.35,Rejected
+RET0002806,ORD0002806,2026-07-21,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,143.58,57.39,29.47,0.0,Unsellable,7614.780000000001,Pending
+RET0002108,ORD0002108,2026-11-09,RTO,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,154.6,49.27,28.13,0.0,Return to Vendor,2786.8,Rejected
+RET0001870,ORD0001870,2026-01-04,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,177.87,40.7,26.32,0.0,Seconds Sale,3885.6800000000003,Rejected
+RET0003484,ORD0003484,2026-06-02,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,155.82,58.51,24.53,0.0,Return to Vendor,5409.59,Pending
+RET0001979,ORD0001979,2026-11-09,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,153.47,40.72,34.22,54.58,Seconds Sale,5964.26,Pending
+RET0002261,ORD0002261,2026-03-02,Exchange,Other,Generic preference,Other,A,178.9,39.45,32.16,0.0,Return to Vendor,4444.450000000001,Rejected
+RET0004633,ORD0004633,2026-05-08,Customer Return,Did not like the product,Other,Did not like the product,A,142.57,51.33,21.7,21.81,Seconds Sale,2860.35,Rejected
+RET0002940,ORD0002940,2026-07-29,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,169.33,50.05,22.04,0.0,Unsellable,3327.66,Rejected
+RET0001196,ORD0001196,2025-12-21,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,161.11,31.03,34.68,0.0,Unsellable,2855.06,Pending
+RET0004623,ORD0004623,2026-05-09,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,151.67,38.18,26.37,0.0,Return to Vendor,7771.360000000001,Processed
+RET0004314,ORD0004314,2026-08-11,Customer Return,Other,Generic preference,Other,A,168.76,39.49,30.69,0.0,Return to Vendor,3681.17,Pending
+RET0000970,ORD0000970,2026-02-07,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,143.43,30.65,39.95,0.0,Unsellable,3147.81,Rejected
+RET0000676,ORD0000676,2025-12-24,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,B,157.32,33.64,23.54,0.0,Unsellable,2649.5699999999997,Pending
+RET0000950,ORD0000950,2026-03-22,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,166.54,43.28,37.11,0.0,Seconds Sale,5108.89,Rejected
+RET0003959,ORD0003959,2026-08-27,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,C,157.78,32.76,28.01,0.0,Seconds Sale,4090.19,Pending
+RET0003496,ORD0003496,2026-01-15,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,C,162.35,35.01,37.7,0.0,Return to Vendor,3035.67,Pending
+RET0002818,ORD0002818,2026-01-13,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,170.86,59.57,29.08,0.0,Unsellable,7614.780000000001,Processed
+RET0004599,ORD0004599,2026-07-28,Customer Return,Did not like the product,Other,Did not like the product,A,155.17,55.89,29.44,0.0,Return to Vendor,7362.34,Rejected
+RET0002549,ORD0002549,2026-05-20,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,C,162.16,38.98,32.69,0.0,Unsellable,3392.81,Pending
+RET0001422,ORD0001422,2026-01-07,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,147.39,36.55,28.16,0.0,Return to Vendor,4111.299999999999,Processed
+RET0000671,ORD0000671,2026-04-23,Customer Return,Did not like the product,Other,Did not like the product,A,162.94,43.69,23.11,0.0,Unsellable,3476.66,Pending
+RET0001951,ORD0001951,2026-11-01,Customer Return,Did not like the product,Other,Did not like the product,A,140.65,44.27,20.25,0.0,Return to Vendor,6428.4800000000005,Pending
+RET0001325,ORD0001325,2026-10-05,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,174.05,45.25,28.92,180.26,Seconds Sale,3051.5,Pending
+RET0003644,ORD0003644,2026-02-20,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,154.47,42.01,37.38,0.0,Unsellable,7046.82,Processed
+RET0003185,ORD0003185,2026-02-12,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,164.74,47.39,31.82,0.0,Unsellable,4431.7300000000005,Pending
+RET0003465,ORD0003465,2026-09-09,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,B,175.16,32.89,30.52,0.0,Return to Vendor,3939.99,Pending
+RET0000729,ORD0000729,2026-01-15,RTO,Other,Generic preference,Other,A,155.78,50.69,38.65,0.0,Return to Vendor,2476.56,Rejected
+RET0004885,ORD0004885,2026-08-07,Customer Return,Other,Generic preference,Other,A,151.37,36.11,34.73,0.0,Unsellable,2855.06,Rejected
+RET0004429,ORD0004429,2026-03-14,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,158.85,53.71,34.44,0.0,Seconds Sale,5492.7,Processed
+RET0000374,ORD0000374,2026-10-01,Customer Return,Did not like the product,Other,Did not like the product,A,141.26,54.27,29.16,0.0,Seconds Sale,2055.6499999999996,Pending
+RET0004343,ORD0004343,2026-10-05,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,179.56,46.12,24.92,0.0,Return to Vendor,8180.38,Pending
+RET0001792,ORD0001792,2026-06-03,Customer Return,Other,Generic preference,Other,A,170.19,55.98,30.8,0.0,Return to Vendor,5004.75,Pending
+RET0003126,ORD0003126,2026-08-30,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,178.84,51.75,20.36,0.0,Unsellable,4229.55,Rejected
+RET0003756,ORD0003756,2026-08-26,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,160.52,32.21,30.44,0.0,Unsellable,2786.8,Processed
+RET0003989,ORD0003989,2026-05-14,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,151.78,46.04,30.04,0.0,Seconds Sale,6850.92,Processed
+RET0002577,ORD0002577,2026-05-10,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,170.04,40.43,26.36,0.0,Unsellable,2982.13,Processed
+RET0004985,ORD0004985,2026-02-01,Customer Return,Other,Generic preference,Other,A,140.33,58.61,22.05,0.0,Seconds Sale,3885.6800000000003,Pending
+RET0004196,ORD0004196,2026-04-11,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,151.91,43.71,23.79,131.33,Unsellable,5611.48,Pending
+RET0004350,ORD0004350,2026-06-16,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,173.15,32.32,30.06,0.0,Return to Vendor,2606.9,Rejected
+RET0001300,ORD0001300,2025-12-14,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,179.91,41.99,30.72,0.0,Return to Vendor,2658.0699999999997,Rejected
+RET0003534,ORD0003534,2025-12-25,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,168.31,43.74,23.56,0.0,Return to Vendor,5020.799999999999,Processed
+RET0000661,ORD0000661,2026-07-08,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,175.09,58.03,24.24,135.86,Seconds Sale,4403.5199999999995,Rejected
+RET0003044,ORD0003044,2026-11-23,Customer Return,Did not like the product,Other,Did not like the product,A,150.39,34.15,28.42,0.0,Seconds Sale,5409.41,Pending
+RET0003876,ORD0003876,2026-09-16,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,144.8,40.49,36.19,0.0,Seconds Sale,2614.38,Processed
+RET0004443,ORD0004443,2026-10-07,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,140.4,33.27,23.41,0.0,Return to Vendor,5213.8,Rejected
+RET0003816,ORD0003816,2026-04-07,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,141.21,51.57,31.35,0.0,Return to Vendor,3406.61,Processed
+RET0001142,ORD0001142,2026-08-26,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,156.94,30.03,33.13,0.0,Seconds Sale,2554.5299999999997,Rejected
+RET0000940,ORD0000940,2026-08-18,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,150.39,31.65,27.45,0.0,Return to Vendor,6785.62,Rejected
+RET0004613,ORD0004613,2026-01-07,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,176.27,50.11,31.79,0.0,Seconds Sale,5611.48,Rejected
+RET0003066,ORD0003066,2026-03-10,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,145.95,44.71,31.87,0.0,Seconds Sale,3147.81,Processed
+RET0004489,ORD0004489,2026-08-15,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,152.85,45.25,38.57,0.0,Seconds Sale,5299.15,Processed
+RET0001242,ORD0001242,2026-04-04,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,148.74,53.26,37.83,0.0,Seconds Sale,3719.16,Processed
+RET0004535,ORD0004535,2026-01-26,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,156.8,31.92,37.47,0.0,Seconds Sale,4403.5199999999995,Pending
+RET0000014,ORD0000014,2026-06-07,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,157.9,46.29,24.94,0.0,Seconds Sale,8807.029999999999,Processed
+RET0002356,ORD0002356,2026-05-16,Exchange,Product looks different from ad,Not as described,Product looks different from ad,A,152.32,53.7,31.99,0.0,Return to Vendor,5409.59,Processed
+RET0004690,ORD0004690,2026-04-01,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,172.54,42.92,32.88,171.68,Unsellable,3476.66,Pending
+RET0002561,ORD0002561,2026-05-31,Customer Return,Other,Generic preference,Other,A,179.59,41.77,25.21,0.0,Seconds Sale,2554.5299999999997,Processed
+RET0004126,ORD0004126,2026-05-14,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,143.33,52.88,29.43,50.45,Seconds Sale,5611.48,Processed
+RET0000406,ORD0000406,2026-04-12,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,169.73,54.47,23.83,46.77,Unsellable,5187.55,Rejected
+RET0003140,ORD0003140,2026-03-06,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,164.45,31.76,37.78,0.0,Unsellable,7614.780000000001,Pending
+RET0004661,ORD0004661,2026-05-28,Customer Return,Did not like the product,Other,Did not like the product,A,171.06,39.7,36.04,0.0,Seconds Sale,6655.33,Rejected
+RET0002286,ORD0002286,2026-03-13,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,174.4,43.01,36.7,0.0,Unsellable,5299.15,Processed
+RET0000758,ORD0000758,2026-02-06,Exchange,Zip difficult to close,Product quality,Zip difficult to close,A,178.65,45.76,22.98,0.0,Seconds Sale,7879.98,Rejected
+RET0002322,ORD0002322,2026-10-15,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,156.46,40.13,24.74,0.0,Return to Vendor,2614.38,Rejected
+RET0004006,ORD0004006,2026-04-08,Exchange,Wrong item shipped,Wrong item,Wrong item shipped,A,156.24,58.56,21.93,0.0,Unsellable,4666.43,Processed
+RET0000638,ORD0000638,2026-11-24,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,178.37,43.94,20.68,0.0,Seconds Sale,3051.5,Pending
+RET0003269,ORD0003269,2026-02-06,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,145.43,59.11,20.86,0.0,Unsellable,2717.33,Pending
+RET0003132,ORD0003132,2026-06-15,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,149.72,52.17,34.82,0.0,Unsellable,3005.23,Rejected
+RET0002238,ORD0002238,2026-10-19,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,150.19,43.29,28.83,0.0,Seconds Sale,2203.59,Pending
+RET0001830,ORD0001830,2026-05-18,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,151.83,50.76,37.47,0.0,Return to Vendor,5492.7,Pending
+RET0003287,ORD0003287,2026-06-23,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,176.22,33.4,22.13,93.02,Unsellable,8343.5,Processed
+RET0000554,ORD0000554,2026-01-20,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,179.87,32.27,25.54,0.0,Return to Vendor,2510.3999999999996,Rejected
+RET0003939,ORD0003939,2026-09-17,Customer Return,Did not like the product,Other,Did not like the product,A,163.59,36.06,31.19,48.48,Unsellable,2921.1499999999996,Rejected
+RET0002668,ORD0002668,2026-10-26,RTO,Did not like the product,Other,Did not like the product,A,162.96,33.32,29.52,0.0,Seconds Sale,6428.4800000000005,Processed
+RET0001503,ORD0001503,2026-05-24,Customer Return,Other,Generic preference,Other,A,154.44,52.18,29.54,0.0,Return to Vendor,2502.37,Processed
+RET0003165,ORD0003165,2025-12-24,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,160.89,47.96,24.94,0.0,Unsellable,6850.92,Rejected
+RET0004039,ORD0004039,2026-07-30,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,164.72,41.46,30.91,0.0,Seconds Sale,6103.0,Pending
+RET0001183,ORD0001183,2026-01-13,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,144.15,32.03,33.61,0.0,Seconds Sale,3035.67,Pending
+RET0003423,ORD0003423,2026-06-17,Customer Return,Did not like the product,Other,Did not like the product,A,147.36,55.85,22.35,0.0,Return to Vendor,5842.29,Rejected
+RET0002771,ORD0002771,2026-05-10,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,171.35,47.62,25.19,0.0,Unsellable,5108.89,Processed
+RET0000571,ORD0000571,2025-12-25,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,B,148.37,32.8,26.41,0.0,Return to Vendor,6850.92,Pending
+RET0000444,ORD0000444,2026-08-28,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,148.61,48.29,23.48,0.0,Return to Vendor,5842.29,Rejected
+RET0002530,ORD0002530,2026-03-19,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,141.19,46.45,31.15,0.0,Return to Vendor,2953.41,Pending
+RET0002596,ORD0002596,2026-01-31,Customer Return,Other,Generic preference,Other,A,143.3,48.84,29.23,0.0,Seconds Sale,7771.360000000001,Pending
+RET0002147,ORD0002147,2026-10-03,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,158.56,45.39,21.26,0.0,Seconds Sale,2658.0699999999997,Pending
+RET0003773,ORD0003773,2026-07-25,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,171.45,38.56,26.9,0.0,Seconds Sale,2203.59,Rejected
+RET0004888,ORD0004888,2026-07-03,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,152.77,35.86,29.77,0.0,Seconds Sale,6813.2300000000005,Rejected
+RET0004034,ORD0004034,2026-10-11,Exchange,Product looks different from ad,Not as described,Product looks different from ad,A,172.46,30.26,27.92,0.0,Return to Vendor,3313.48,Pending
+RET0002913,ORD0002913,2026-08-01,Exchange,Colour looks different,Colour mismatch,Colour looks different,B,177.03,58.42,23.29,0.0,Return to Vendor,6953.32,Processed
+RET0002741,ORD0002741,2026-10-16,Exchange,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,144.45,43.17,29.33,0.0,Unsellable,2483.6600000000003,Processed
+RET0003359,ORD0003359,2026-10-11,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,158.12,46.9,20.59,0.0,Unsellable,7829.8,Pending
+RET0001008,ORD0001008,2025-12-18,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,171.24,55.06,33.85,0.0,Seconds Sale,5492.7,Processed
+RET0002081,ORD0002081,2026-06-03,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,171.5,52.61,34.11,0.0,Return to Vendor,5228.76,Processed
+RET0002861,ORD0002861,2026-01-16,Customer Return,Did not like the product,Other,Did not like the product,A,176.4,58.47,22.78,0.0,Seconds Sale,4699.5,Pending
+RET0001887,ORD0001887,2026-09-19,RTO,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,162.07,56.69,20.01,0.0,Return to Vendor,2704.8,Pending
+RET0004719,ORD0004719,2026-03-15,Customer Return,Did not like the product,Other,Did not like the product,A,168.18,36.8,27.91,54.07,Seconds Sale,7438.31,Processed
+RET0000491,ORD0000491,2026-07-18,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,145.16,49.28,39.6,0.0,Seconds Sale,7362.34,Pending
+RET0004586,ORD0004586,2026-06-03,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,152.28,44.76,20.33,0.0,Return to Vendor,5228.76,Rejected
+RET0001623,ORD0001623,2026-10-24,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,177.31,37.92,32.12,0.0,Unsellable,3885.6800000000003,Pending
+RET0001381,ORD0001381,2026-11-22,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,157.95,47.07,21.65,0.0,Return to Vendor,8807.029999999999,Rejected
+RET0004876,ORD0004876,2026-05-20,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,177.04,40.44,35.14,0.0,Unsellable,6785.62,Pending
+RET0002504,ORD0002504,2026-09-16,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,B,178.97,43.31,39.71,0.0,Seconds Sale,5409.41,Pending
+RET0001839,ORD0001839,2026-03-23,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,175.63,49.34,30.26,0.0,Return to Vendor,5409.41,Processed
+RET0001562,ORD0001562,2026-04-01,Exchange,Damaged in transit,Damaged in transit,Damaged in transit,A,145.44,39.01,34.4,0.0,Unsellable,4666.43,Processed
+RET0003998,ORD0003998,2026-03-03,Exchange,Damaged in transit,Damaged in transit,Damaged in transit,A,144.61,57.08,25.2,0.0,Return to Vendor,5016.240000000001,Rejected
+RET0000911,ORD0000911,2026-02-25,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,164.98,41.04,38.26,85.52,Unsellable,6071.35,Processed
+RET0002923,ORD0002923,2026-01-18,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,179.96,31.93,29.24,0.0,Unsellable,8807.029999999999,Pending
+RET0003895,ORD0003895,2026-04-21,RTO,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,145.92,42.27,20.92,0.0,Unsellable,2658.0699999999997,Rejected
+RET0002817,ORD0002817,2026-05-18,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,C,156.52,46.11,24.42,0.0,Seconds Sale,4705.88,Processed
+RET0000977,ORD0000977,2026-11-01,Customer Return,Other,Generic preference,Other,A,152.46,35.26,30.65,0.0,Unsellable,2606.9,Pending
+RET0003218,ORD0003218,2026-10-22,RTO,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,166.71,59.98,24.98,0.0,Return to Vendor,2554.5299999999997,Pending
+RET0002664,ORD0002664,2026-06-11,Customer Return,Other,Generic preference,Other,A,160.95,55.97,23.68,0.0,Return to Vendor,3406.61,Pending
+RET0001937,ORD0001937,2026-06-12,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,151.72,45.69,27.79,0.0,Unsellable,4666.43,Processed
+RET0002661,ORD0002661,2026-04-25,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,167.62,48.92,39.95,121.6,Seconds Sale,6655.33,Pending
+RET0004669,ORD0004669,2026-04-12,Customer Return,Other,Generic preference,Other,A,173.7,44.77,29.23,0.0,Unsellable,4635.28,Rejected
+RET0003785,ORD0003785,2026-05-05,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,170.02,35.41,28.34,0.0,Return to Vendor,3005.23,Processed
+RET0000730,ORD0000730,2026-06-13,RTO,Wrong item shipped,Wrong item,Wrong item shipped,A,171.27,54.89,27.55,0.0,Return to Vendor,2649.5699999999997,Processed
+RET0004999,ORD0004999,2026-06-03,Customer Return,Did not like the product,Other,Did not like the product,A,158.82,45.7,36.39,0.0,Return to Vendor,2554.45,Rejected
+RET0003749,ORD0003749,2025-12-23,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,141.73,35.06,30.78,0.0,Return to Vendor,6953.32,Processed
+RET0001502,ORD0001502,2026-07-13,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,167.65,50.81,22.44,0.0,Unsellable,5964.26,Processed
+RET0004936,ORD0004936,2026-08-15,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,156.17,41.41,36.77,0.0,Return to Vendor,2982.13,Processed
+RET0002706,ORD0002706,2025-12-15,Customer Return,Did not like the product,Other,Did not like the product,A,153.44,31.98,28.62,0.0,Return to Vendor,3605.75,Rejected
+RET0003923,ORD0003923,2026-07-23,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,176.99,59.03,24.58,115.29,Seconds Sale,2816.46,Processed
+RET0000372,ORD0000372,2026-08-20,Customer Return,Did not like the product,Other,Did not like the product,C,149.95,39.81,30.23,0.0,Unsellable,4431.7300000000005,Pending
+RET0003807,ORD0003807,2026-05-30,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,162.47,42.76,22.18,56.93,Unsellable,2055.6499999999996,Processed
+RET0001612,ORD0001612,2026-01-25,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,169.81,50.0,27.56,0.0,Unsellable,2649.5699999999997,Processed
+RET0001595,ORD0001595,2026-07-16,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,174.66,33.76,37.11,0.0,Return to Vendor,3885.6800000000003,Pending
+RET0003951,ORD0003951,2026-09-03,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,171.78,49.64,35.61,0.0,Seconds Sale,4431.7300000000005,Pending
+RET0000258,ORD0000258,2026-08-09,Customer Return,Did not like the product,Other,Did not like the product,B,141.7,31.46,26.12,169.05,Return to Vendor,2462.84,Processed
+RET0001904,ORD0001904,2026-06-29,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,140.32,44.96,35.58,0.0,Return to Vendor,4705.88,Pending
+RET0000986,ORD0000986,2026-03-20,RTO,Zip difficult to close,Product quality,Zip difficult to close,A,149.3,38.3,27.99,0.0,Unsellable,4967.320000000001,Pending
+RET0002591,ORD0002591,2026-06-18,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,172.45,38.76,20.62,0.0,Return to Vendor,4635.28,Pending
+RET0004025,ORD0004025,2026-01-17,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,142.86,59.4,29.5,0.0,Unsellable,5964.26,Processed
+RET0002509,ORD0002509,2026-11-02,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,B,170.62,32.62,21.32,0.0,Unsellable,5409.59,Rejected
+RET0000963,ORD0000963,2026-07-20,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,161.09,57.87,34.54,0.0,Unsellable,2614.38,Pending
+RET0002086,ORD0002086,2026-01-05,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,170.95,40.29,29.95,0.0,Seconds Sale,2431.2999999999997,Processed
+RET0000583,ORD0000583,2026-09-07,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,175.28,58.71,21.25,0.0,Unsellable,2349.75,Processed
+RET0003397,ORD0003397,2026-09-05,RTO,Damaged in transit,Damaged in transit,Damaged in transit,A,178.15,33.65,32.07,0.0,Return to Vendor,4666.43,Rejected
+RET0000035,ORD0000035,2026-10-10,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,163.3,53.91,23.26,0.0,Unsellable,5316.139999999999,Rejected
+RET0002627,ORD0002627,2026-05-29,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,156.04,40.17,32.7,0.0,Seconds Sale,6010.46,Rejected
+RET0002618,ORD0002618,2026-11-11,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,B,165.77,55.42,22.83,12.52,Seconds Sale,8180.38,Rejected
+RET0001741,ORD0001741,2026-01-21,Customer Return,Did not like the product,Other,Did not like the product,A,172.83,57.04,39.04,0.0,Unsellable,2508.1200000000003,Rejected
+RET0004617,ORD0004617,2026-06-23,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,B,176.95,45.29,37.18,0.0,Unsellable,6428.4800000000005,Processed
+RET0000914,ORD0000914,2026-09-14,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,B,159.22,39.33,32.78,0.0,Unsellable,3885.6800000000003,Processed
+RET0003518,ORD0003518,2026-12-02,Customer Return,Did not like the product,Other,Did not like the product,A,160.58,50.38,30.34,0.0,Unsellable,4007.78,Pending
+RET0000907,ORD0000907,2026-03-12,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,169.15,44.81,26.44,0.0,Seconds Sale,5593.54,Rejected
+RET0004467,ORD0004467,2026-09-15,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,175.15,37.75,22.34,0.0,Return to Vendor,5632.92,Processed
+RET0004293,ORD0004293,2026-08-02,Customer Return,Did not like the product,Other,Did not like the product,B,140.55,38.46,20.33,195.69,Return to Vendor,6785.62,Processed
+RET0004566,ORD0004566,2026-07-17,Customer Return,Did not like the product,Other,Did not like the product,A,146.82,48.77,33.99,0.0,Return to Vendor,3074.89,Rejected
+RET0004835,ORD0004835,2026-01-13,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,156.8,32.92,21.73,0.0,Return to Vendor,2746.35,Rejected
+RET0001866,ORD0001866,2026-01-17,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,C,153.9,37.49,35.04,0.0,Seconds Sale,2649.5699999999997,Pending
+RET0004864,ORD0004864,2025-12-25,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,168.32,40.72,36.57,0.0,Unsellable,2717.33,Rejected
+RET0002125,ORD0002125,2026-08-13,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,140.48,47.56,26.34,0.0,Return to Vendor,7046.82,Rejected
+RET0003408,ORD0003408,2026-03-27,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,152.26,54.32,35.46,0.0,Return to Vendor,3523.41,Pending
+RET0003052,ORD0003052,2026-12-03,Exchange,Other,Generic preference,Other,A,167.87,44.36,29.56,0.0,Unsellable,2297.49,Processed
+RET0004341,ORD0004341,2026-09-10,RTO,Damaged in transit,Damaged in transit,Damaged in transit,B,149.15,46.82,32.64,0.0,Unsellable,3523.41,Rejected
+RET0002179,ORD0002179,2026-03-31,Exchange,Colour looks different,Colour mismatch,Colour looks different,B,148.99,46.37,28.35,0.0,Unsellable,5109.0599999999995,Pending
+RET0000260,ORD0000260,2026-10-12,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,153.57,39.57,27.23,0.0,Seconds Sale,4967.320000000001,Processed
+RET0003908,ORD0003908,2026-05-05,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,157.84,53.24,39.57,0.0,Unsellable,2786.8,Pending
+RET0002740,ORD0002740,2026-11-20,Exchange,Colour looks different,Colour mismatch,Colour looks different,A,161.15,46.79,28.82,0.0,Return to Vendor,3406.61,Pending
+RET0000462,ORD0000462,2026-09-15,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,162.17,32.06,36.75,0.0,Seconds Sale,5710.13,Processed
+RET0000195,ORD0000195,2026-05-20,Customer Return,Did not like the product,Other,Did not like the product,A,165.0,36.1,32.54,0.0,Return to Vendor,2786.8,Processed
+RET0002745,ORD0002745,2026-11-05,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,171.48,49.61,23.0,0.0,Return to Vendor,2767.3999999999996,Rejected
+RET0004231,ORD0004231,2026-04-24,Customer Return,Did not like the product,Other,Did not like the product,A,144.23,49.19,36.87,0.0,Return to Vendor,5797.85,Rejected
+RET0003522,ORD0003522,2026-03-26,Customer Return,Other,Generic preference,Other,B,177.56,45.78,27.34,0.0,Unsellable,7142.76,Pending
+RET0002298,ORD0002298,2025-12-08,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,172.63,59.15,34.81,0.0,Seconds Sale,6785.62,Rejected
+RET0001520,ORD0001520,2026-07-16,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,149.82,49.79,37.15,0.0,Seconds Sale,3719.16,Pending
+RET0001362,ORD0001362,2026-03-30,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,151.17,39.18,36.81,0.0,Return to Vendor,9270.56,Rejected
+RET0004181,ORD0004181,2026-04-13,RTO,Zip difficult to close,Product quality,Zip difficult to close,A,170.31,31.12,33.46,0.0,Return to Vendor,4699.5,Rejected
+RET0003088,ORD0003088,2026-12-05,Customer Return,Did not like the product,Other,Did not like the product,A,169.32,35.51,30.08,0.0,Unsellable,2352.94,Rejected
+RET0002671,ORD0002671,2026-01-26,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,174.24,30.93,31.11,102.82,Unsellable,3523.41,Processed
+RET0002865,ORD0002865,2026-01-04,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,156.11,43.01,27.6,0.0,Return to Vendor,3074.89,Pending
+RET0002944,ORD0002944,2026-09-08,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,164.39,32.61,23.87,0.0,Seconds Sale,4171.75,Processed
+RET0000767,ORD0000767,2026-08-31,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,141.23,59.33,37.51,0.0,Unsellable,5227.3099999999995,Rejected
+RET0004806,ORD0004806,2026-01-08,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,B,171.21,45.08,29.78,0.0,Unsellable,2574.31,Rejected
+RET0003968,ORD0003968,2026-03-17,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,179.96,58.96,26.61,0.0,Seconds Sale,2982.13,Rejected
+RET0003679,ORD0003679,2026-02-08,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,148.43,55.6,34.0,0.0,Seconds Sale,4692.42,Pending
+RET0003018,ORD0003018,2026-04-03,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,175.21,41.52,35.57,0.0,Return to Vendor,4737.56,Rejected
+RET0000048,ORD0000048,2026-11-02,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,158.87,32.51,36.97,185.48,Return to Vendor,4403.5199999999995,Processed
+RET0002848,ORD0002848,2026-04-08,Customer Return,Other,Generic preference,Other,A,142.2,32.03,24.35,0.0,Seconds Sale,6428.4800000000005,Processed
+RET0004870,ORD0004870,2026-10-25,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,177.25,47.6,30.1,0.0,Return to Vendor,4444.450000000001,Pending
+RET0003208,ORD0003208,2026-02-01,Customer Return,Did not like the product,Other,Did not like the product,A,174.37,34.82,29.34,0.0,Return to Vendor,4594.98,Processed
+RET0004729,ORD0004729,2026-09-20,Customer Return,Other,Generic preference,Other,A,140.3,43.41,33.96,0.0,Return to Vendor,2203.59,Rejected
+RET0001396,ORD0001396,2026-04-03,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,159.57,36.94,32.91,0.0,Return to Vendor,4635.28,Processed
+RET0000998,ORD0000998,2026-11-21,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,161.89,47.5,26.33,147.93,Return to Vendor,3392.81,Rejected
+RET0004688,ORD0004688,2026-09-15,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,179.86,56.33,33.1,0.0,Seconds Sale,1997.29,Pending
+RET0001122,ORD0001122,2026-07-10,Customer Return,Other,Generic preference,Other,C,175.65,38.42,28.03,0.0,Unsellable,8343.5,Rejected
+RET0000904,ORD0000904,2026-08-24,Customer Return,Did not like the product,Other,Did not like the product,A,166.27,47.06,24.64,0.0,Unsellable,9270.56,Rejected
+RET0000286,ORD0000286,2026-11-27,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,154.58,52.52,21.26,0.0,Return to Vendor,8180.38,Pending
+RET0003718,ORD0003718,2026-07-11,Customer Return,Did not like the product,Other,Did not like the product,B,175.86,50.6,28.46,0.0,Unsellable,5906.82,Processed
+RET0002023,ORD0002023,2025-12-12,Customer Return,Did not like the product,Other,Did not like the product,A,146.11,34.52,30.02,45.64,Seconds Sale,8015.56,Pending
+RET0001930,ORD0001930,2026-02-02,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,168.06,58.7,25.79,0.0,Unsellable,7879.98,Pending
+RET0003488,ORD0003488,2026-07-14,Customer Return,Other,Generic preference,Other,A,172.81,57.85,35.17,0.0,Seconds Sale,5887.94,Rejected
+RET0003777,ORD0003777,2025-12-24,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,B,143.41,50.53,31.98,0.0,Seconds Sale,3885.6800000000003,Processed
+RET0002156,ORD0002156,2025-12-29,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,179.4,54.78,37.5,0.0,Seconds Sale,3571.38,Pending
+RET0002122,ORD0002122,2026-06-13,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,173.92,54.82,27.08,0.0,Unsellable,7142.76,Rejected
+RET0000367,ORD0000367,2026-07-14,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,160.82,46.71,23.29,0.0,Return to Vendor,5409.59,Pending
+RET0001776,ORD0001776,2026-04-04,Customer Return,Did not like the product,Other,Did not like the product,A,171.08,56.31,24.9,0.0,Unsellable,5409.59,Pending
+RET0003192,ORD0003192,2026-02-04,Customer Return,Other,Generic preference,Other,C,150.4,49.92,30.57,0.0,Unsellable,8343.5,Processed
+RET0002959,ORD0002959,2026-11-14,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,143.2,33.66,27.31,0.0,Unsellable,5611.48,Processed
+RET0002523,ORD0002523,2025-12-23,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,169.34,57.52,25.35,0.0,Unsellable,6149.78,Rejected
+RET0003684,ORD0003684,2026-05-02,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,171.46,56.28,36.67,0.0,Seconds Sale,2704.71,Pending
+RET0004496,ORD0004496,2026-10-30,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,163.3,41.95,30.96,0.0,Unsellable,2704.71,Rejected
+RET0001404,ORD0001404,2026-05-21,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,176.77,57.88,33.12,132.71,Return to Vendor,4464.52,Processed
+RET0003641,ORD0003641,2025-12-14,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,175.1,35.7,37.1,0.0,Seconds Sale,2704.8,Rejected
+RET0000700,ORD0000700,2026-08-13,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,175.33,33.15,29.64,0.0,Unsellable,5227.3099999999995,Rejected
+RET0003573,ORD0003573,2026-05-14,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,157.67,55.89,28.58,0.0,Seconds Sale,5534.799999999999,Processed
+RET0003315,ORD0003315,2026-11-22,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,153.69,58.77,27.19,0.0,Unsellable,2476.56,Processed
+RET0003700,ORD0003700,2026-05-09,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,163.87,57.99,29.9,0.0,Unsellable,6149.78,Pending
+RET0002194,ORD0002194,2026-10-03,Customer Return,Colour looks different,Colour mismatch,Colour looks different,C,162.48,55.52,33.4,61.17,Seconds Sale,5187.55,Rejected
+RET0002429,ORD0002429,2026-04-04,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,167.29,41.91,25.54,0.0,Return to Vendor,6149.78,Pending
+RET0003701,ORD0003701,2026-01-18,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,145.6,44.96,23.79,0.0,Unsellable,3214.2400000000002,Pending
+RET0004049,ORD0004049,2026-11-22,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,178.25,31.68,26.38,0.0,Return to Vendor,3313.48,Processed
+RET0000113,ORD0000113,2026-11-30,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,164.84,40.11,38.23,0.0,Unsellable,3885.6800000000003,Rejected
+RET0004398,ORD0004398,2026-03-15,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,179.59,51.35,28.07,0.0,Unsellable,4699.5,Rejected
+RET0004649,ORD0004649,2026-12-11,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,140.68,53.62,23.58,0.0,Seconds Sale,4953.110000000001,Pending
+RET0004873,ORD0004873,2026-09-17,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,179.36,52.88,36.46,0.0,Seconds Sale,2554.45,Rejected
+RET0002458,ORD0002458,2026-07-07,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,164.06,39.61,26.61,0.0,Seconds Sale,4699.5,Pending
+RET0003740,ORD0003740,2026-07-01,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,157.44,54.18,24.01,0.0,Seconds Sale,5227.3099999999995,Pending
+RET0002109,ORD0002109,2025-12-09,Customer Return,Did not like the product,Other,Did not like the product,C,151.59,47.61,21.18,0.0,Unsellable,4403.5199999999995,Pending
+RET0004984,ORD0004984,2025-12-26,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,C,179.17,38.04,30.17,0.0,Seconds Sale,6010.46,Processed
+RET0003435,ORD0003435,2026-05-17,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,158.75,36.94,26.44,0.0,Return to Vendor,5906.82,Processed
+RET0000747,ORD0000747,2026-09-03,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,168.53,42.01,29.93,33.57,Unsellable,4635.28,Processed
+RET0000559,ORD0000559,2026-09-23,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,144.92,44.41,24.81,0.0,Return to Vendor,2796.77,Pending
+RET0002375,ORD0002375,2026-11-28,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,144.66,55.68,37.49,0.0,Return to Vendor,2176.5699999999997,Pending
+RET0001148,ORD0001148,2026-04-22,Customer Return,Other,Generic preference,Other,A,178.73,42.35,21.48,0.0,Seconds Sale,3214.2400000000002,Pending
+RET0001382,ORD0001382,2026-08-24,Exchange,Zip difficult to close,Product quality,Zip difficult to close,A,167.69,30.85,27.36,0.0,Seconds Sale,5593.54,Pending
+RET0001428,ORD0001428,2026-06-29,Customer Return,Colour looks different,Colour mismatch,Colour looks different,C,159.41,39.19,22.97,0.0,Unsellable,2704.71,Pending
+RET0003428,ORD0003428,2026-04-27,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,B,167.33,59.9,21.95,0.0,Return to Vendor,4862.599999999999,Processed
+RET0000565,ORD0000565,2026-06-21,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,173.96,39.8,29.84,0.0,Seconds Sale,7046.82,Processed
+RET0000902,ORD0000902,2026-02-26,Exchange,Product looks different from ad,Not as described,Product looks different from ad,B,174.18,41.32,23.7,0.0,Return to Vendor,5016.240000000001,Pending
+RET0003250,ORD0003250,2026-11-05,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,C,174.36,47.8,36.49,58.9,Seconds Sale,2431.2999999999997,Pending
+RET0003856,ORD0003856,2026-10-13,RTO,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,149.99,59.66,31.14,0.0,Return to Vendor,4967.320000000001,Pending
+RET0003584,ORD0003584,2026-11-10,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,161.75,56.46,39.8,0.0,Seconds Sale,4666.43,Rejected
+RET0002486,ORD0002486,2026-05-23,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,174.09,30.28,33.41,0.0,Unsellable,5720.7,Rejected
+RET0001324,ORD0001324,2026-02-04,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,167.02,51.6,37.88,0.0,Return to Vendor,3005.33,Rejected
+RET0000679,ORD0000679,2026-02-22,RTO,Product looks different from ad,Not as described,Product looks different from ad,A,147.12,30.62,21.36,0.0,Unsellable,5492.7,Processed
+RET0002415,ORD0002415,2026-03-17,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,176.98,32.14,28.84,0.0,Unsellable,5593.54,Pending
+RET0001510,ORD0001510,2026-10-15,RTO,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,141.85,46.0,22.61,0.0,Return to Vendor,3005.23,Pending
+RET0002440,ORD0002440,2026-04-15,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,163.71,37.9,33.45,0.0,Unsellable,6071.35,Rejected
+RET0004695,ORD0004695,2026-11-06,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,179.15,49.22,24.33,0.0,Seconds Sale,4090.19,Processed
+RET0002158,ORD0002158,2026-02-26,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,B,163.53,33.28,34.18,0.0,Unsellable,6785.62,Rejected
+RET0004689,ORD0004689,2026-10-05,Customer Return,Did not like the product,Other,Did not like the product,A,160.64,54.32,30.75,5.16,Seconds Sale,5964.26,Pending
+RET0002257,ORD0002257,2026-05-12,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,161.6,53.9,30.09,0.0,Seconds Sale,2613.66,Pending
+RET0001029,ORD0001029,2025-12-15,Exchange,Wrong item shipped,Wrong item,Wrong item shipped,A,179.85,37.16,30.68,0.0,Unsellable,4836.82,Processed
+RET0001306,ORD0001306,2026-05-28,Customer Return,Colour looks different,Colour mismatch,Colour looks different,C,179.3,59.1,21.23,0.0,Return to Vendor,5187.55,Rejected
+RET0004746,ORD0004746,2026-05-09,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,156.02,56.61,27.26,0.0,Unsellable,2476.56,Pending
+RET0002405,ORD0002405,2025-12-11,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,148.37,50.52,27.86,0.0,Unsellable,2796.77,Rejected
+RET0000200,ORD0000200,2026-05-21,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,176.36,53.96,20.16,0.0,Seconds Sale,8807.029999999999,Pending
+RET0003982,ORD0003982,2026-03-24,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,173.42,39.62,22.69,0.0,Unsellable,4353.139999999999,Pending
+RET0004044,ORD0004044,2026-05-21,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,158.18,55.04,37.53,0.0,Unsellable,5016.240000000001,Rejected
+RET0000246,ORD0000246,2026-07-01,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,167.86,49.23,38.01,0.0,Seconds Sale,6010.46,Processed
+RET0004316,ORD0004316,2026-12-01,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,179.52,49.03,33.84,0.0,Seconds Sale,7362.34,Rejected
+RET0001974,ORD0001974,2026-10-16,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,159.91,35.22,28.28,0.0,Unsellable,5227.3099999999995,Processed
+RET0001926,ORD0001926,2026-10-07,Customer Return,Did not like the product,Other,Did not like the product,A,166.67,44.01,39.89,0.0,Return to Vendor,5016.240000000001,Rejected
+RET0001759,ORD0001759,2026-06-23,Customer Return,Other,Generic preference,Other,A,177.47,49.22,30.98,0.0,Seconds Sale,2222.2200000000003,Pending
+RET0000782,ORD0000782,2026-04-29,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,C,150.68,32.63,26.6,0.0,Unsellable,2786.8,Pending
+RET0000637,ORD0000637,2026-05-15,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,158.02,38.21,20.7,0.0,Unsellable,2483.6600000000003,Rejected
+RET0002317,ORD0002317,2026-04-03,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,158.33,50.1,23.84,0.0,Unsellable,2554.5299999999997,Pending
+RET0001766,ORD0001766,2025-12-24,Exchange,Wrong item shipped,Wrong item,Wrong item shipped,A,144.5,54.82,28.26,0.0,Return to Vendor,4692.42,Processed
+RET0003334,ORD0003334,2025-12-29,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,176.87,58.26,37.66,0.0,Unsellable,4171.75,Rejected
+RET0002032,ORD0002032,2026-06-10,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,177.03,46.68,23.42,180.06,Seconds Sale,6813.2300000000005,Processed
+RET0002403,ORD0002403,2026-08-19,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,142.76,56.08,35.46,0.0,Seconds Sale,5016.240000000001,Processed
+RET0001380,ORD0001380,2025-12-19,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,140.99,56.45,38.61,0.0,Return to Vendor,5228.76,Rejected
+RET0001535,ORD0001535,2026-11-24,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,164.98,44.61,23.48,0.0,Seconds Sale,5108.89,Processed
+RET0003525,ORD0003525,2026-10-25,Customer Return,Zip difficult to close,Product quality,Zip difficult to close,A,142.08,55.22,23.06,0.0,Return to Vendor,6813.2300000000005,Rejected
+RET0002907,ORD0002907,2026-10-18,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,141.63,55.18,22.61,191.81,Return to Vendor,4090.19,Rejected
+RET0001222,ORD0001222,2026-07-17,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,174.19,50.53,30.07,0.0,Unsellable,2476.56,Rejected
+RET0001915,ORD0001915,2026-04-06,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,174.58,35.25,28.02,0.0,Return to Vendor,4431.7300000000005,Processed
+RET0004929,ORD0004929,2026-11-06,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,B,141.87,59.1,23.73,0.0,Seconds Sale,2176.5699999999997,Pending
+RET0000696,ORD0000696,2025-12-27,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,146.6,50.41,29.82,0.0,Unsellable,5294.92,Processed
+RET0000648,ORD0000648,2026-09-22,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,149.03,38.0,21.5,0.0,Return to Vendor,2860.35,Pending
+RET0003812,ORD0003812,2026-04-24,Customer Return,Did not like the product,Other,Did not like the product,B,161.45,42.49,23.97,0.0,Unsellable,2982.13,Pending
+RET0000738,ORD0000738,2026-05-22,Exchange,Zip difficult to close,Product quality,Zip difficult to close,A,179.52,45.55,35.22,0.0,Seconds Sale,2215.86,Pending
+RET0004278,ORD0004278,2026-01-24,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,170.89,53.2,26.74,0.0,Return to Vendor,2658.0699999999997,Rejected
+RET0000181,ORD0000181,2026-05-29,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,145.43,43.08,38.73,36.67,Unsellable,5492.7,Processed
+RET0000938,ORD0000938,2026-09-06,Customer Return,Other,Generic preference,Other,A,166.76,36.52,34.96,0.0,Return to Vendor,4836.82,Pending
+RET0002639,ORD0002639,2026-08-12,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,154.23,34.43,22.91,0.0,Unsellable,3719.16,Processed
+RET0003196,ORD0003196,2026-05-28,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,160.42,58.4,32.9,0.0,Return to Vendor,2786.8,Processed
+RET0001353,ORD0001353,2026-07-30,Customer Return,Other,Generic preference,Other,A,168.06,36.85,35.82,0.0,Unsellable,7614.780000000001,Pending
+RET0000922,ORD0000922,2026-06-09,Customer Return,Did not like the product,Other,Did not like the product,B,172.67,30.26,23.17,0.0,Unsellable,3147.81,Pending
+RET0002607,ORD0002607,2026-01-28,Exchange,Did not like the product,Other,Did not like the product,A,144.1,44.32,39.12,62.78,Seconds Sale,5611.48,Rejected
+RET0002961,ORD0002961,2026-02-23,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,179.58,45.58,23.67,0.0,Seconds Sale,2476.56,Processed
+RET0004577,ORD0004577,2026-05-12,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,144.38,46.77,21.01,0.0,Return to Vendor,7211.5,Processed
+RET0000334,ORD0000334,2026-04-21,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,178.37,55.31,30.6,0.0,Unsellable,2860.35,Processed
+RET0002908,ORD0002908,2026-02-12,Customer Return,Other,Generic preference,Other,A,146.42,41.01,39.52,0.0,Unsellable,5109.0599999999995,Processed
+RET0000109,ORD0000109,2026-12-04,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,167.04,41.0,38.33,0.0,Seconds Sale,6149.78,Rejected
+RET0001235,ORD0001235,2026-05-27,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,146.36,58.34,38.4,0.0,Seconds Sale,3005.23,Pending
+RET0004122,ORD0004122,2026-08-15,Customer Return,Did not like the product,Other,Did not like the product,A,149.07,31.88,27.5,0.0,Unsellable,2953.41,Pending
+RET0000273,ORD0000273,2026-11-21,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,150.62,34.52,25.83,0.0,Unsellable,2767.3999999999996,Processed
+RET0004865,ORD0004865,2026-02-28,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,146.15,56.9,36.75,21.3,Unsellable,5016.240000000001,Processed
+RET0002993,ORD0002993,2026-06-04,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,157.36,31.82,28.83,86.15,Return to Vendor,4111.299999999999,Processed
+RET0002823,ORD0002823,2026-08-21,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,177.95,57.17,32.32,0.0,Seconds Sale,2898.92,Rejected
+RET0003567,ORD0003567,2026-08-25,Customer Return,Did not like the product,Other,Did not like the product,A,147.0,36.62,27.0,0.0,Unsellable,2717.33,Processed
+RET0004275,ORD0004275,2026-08-20,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,149.39,54.62,39.07,0.0,Return to Vendor,2704.71,Rejected
+RET0003122,ORD0003122,2026-04-21,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,174.85,47.01,37.56,44.73,Return to Vendor,5294.92,Rejected
+RET0000398,ORD0000398,2026-05-31,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,166.34,40.04,29.89,0.0,Unsellable,2786.8,Pending
+RET0000860,ORD0000860,2026-06-10,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,144.09,33.82,31.11,0.0,Return to Vendor,5148.63,Processed
+RET0004681,ORD0004681,2026-08-20,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,151.68,33.55,21.69,0.0,Return to Vendor,2431.2999999999997,Rejected
+RET0001025,ORD0001025,2026-03-06,Customer Return,Did not like the product,Other,Did not like the product,A,146.08,40.81,26.11,0.0,Return to Vendor,6010.66,Processed
+RET0004917,ORD0004917,2026-11-11,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,149.46,34.2,31.08,0.0,Seconds Sale,3051.5,Pending
+RET0002433,ORD0002433,2026-09-25,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,173.53,32.84,20.86,0.0,Unsellable,6490.35,Pending
+RET0000528,ORD0000528,2026-10-23,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,178.77,48.04,36.76,0.0,Return to Vendor,5020.799999999999,Pending
+RET0002274,ORD0002274,2026-07-27,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,151.66,36.95,36.55,0.0,Return to Vendor,2508.1200000000003,Rejected
+RET0003494,ORD0003494,2026-05-14,Customer Return,Other,Generic preference,Other,B,172.8,53.21,26.41,0.0,Return to Vendor,2860.35,Processed
+RET0001883,ORD0001883,2026-01-10,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,154.25,40.64,34.48,0.0,Seconds Sale,4836.82,Processed
+RET0004241,ORD0004241,2026-02-22,Customer Return,Did not like the product,Other,Did not like the product,A,169.87,54.08,21.3,0.0,Seconds Sale,5184.92,Processed
+RET0002868,ORD0002868,2026-09-12,Customer Return,Bag smaller than expected,Size expectation mismatch,Bag smaller than expected,A,160.25,49.86,39.54,53.49,Seconds Sale,5109.0599999999995,Rejected
+RET0002574,ORD0002574,2026-03-21,Customer Return,Did not like the product,Other,Did not like the product,A,143.14,47.63,28.95,0.0,Seconds Sale,6103.0,Processed
+RET0000030,ORD0000030,2026-07-21,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,154.7,35.59,38.4,0.0,Return to Vendor,4953.110000000001,Pending
+RET0003964,ORD0003964,2026-04-06,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,177.01,37.9,28.02,0.0,Seconds Sale,3719.16,Pending
+RET0002606,ORD0002606,2025-12-16,Customer Return,Did not like the product,Other,Did not like the product,A,166.67,57.19,27.09,0.0,Return to Vendor,3051.5,Pending
+RET0002273,ORD0002273,2026-11-04,Customer Return,Did not like the product,Other,Did not like the product,A,161.22,39.79,21.85,0.0,Return to Vendor,7211.5,Processed
+RET0002617,ORD0002617,2026-12-01,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,144.64,38.87,21.87,0.0,Unsellable,2606.9,Rejected
+RET0001340,ORD0001340,2026-07-11,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,144.18,52.59,21.77,0.0,Unsellable,5842.29,Rejected
+RET0000203,ORD0000203,2026-05-25,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,142.44,42.56,27.71,0.0,Seconds Sale,2349.75,Pending
+RET0002790,ORD0002790,2026-07-23,Customer Return,Wrong item shipped,Wrong item,Wrong item shipped,A,162.3,52.83,31.68,0.0,Return to Vendor,3605.75,Pending
+RET0002165,ORD0002165,2026-02-07,Exchange,Laptop does not fit,Laptop compatibility,Laptop does not fit,A,165.4,40.18,26.48,0.0,Return to Vendor,3605.75,Rejected
+RET0001923,ORD0001923,2026-07-14,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,B,147.21,50.76,33.31,0.0,Seconds Sale,2368.78,Pending
+RET0004891,ORD0004891,2026-05-26,Customer Return,Did not like the product,Other,Did not like the product,A,165.04,56.49,27.82,0.0,Seconds Sale,4699.5,Processed
+RET0004004,ORD0004004,2026-02-23,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,173.56,30.19,26.16,0.0,Return to Vendor,3607.0,Processed
+RET0002058,ORD0002058,2026-03-05,Exchange,Other,Generic preference,Other,A,148.11,30.1,36.61,0.0,Return to Vendor,2431.2999999999997,Rejected
+RET0003068,ORD0003068,2026-03-06,Customer Return,Colour looks different,Colour mismatch,Colour looks different,B,149.21,32.62,31.85,0.0,Return to Vendor,6103.0,Pending
+RET0002555,ORD0002555,2026-07-14,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,B,150.61,31.98,35.51,0.0,Return to Vendor,3607.0,Processed
+RET0000084,ORD0000084,2026-08-13,Customer Return,Damaged in transit,Damaged in transit,Damaged in transit,A,145.77,33.33,30.85,0.0,Seconds Sale,2352.94,Pending
+RET0000505,ORD0000505,2026-06-06,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,170.19,56.74,33.25,124.79,Seconds Sale,4407.18,Pending
+RET0003925,ORD0003925,2026-02-10,Customer Return,Product looks different from ad,Not as described,Product looks different from ad,A,160.28,53.25,33.97,28.47,Seconds Sale,2215.86,Pending
+RET0004031,ORD0004031,2026-10-24,Customer Return,Laptop does not fit,Laptop compatibility,Laptop does not fit,C,147.46,37.83,25.61,0.0,Seconds Sale,5709.9400000000005,Pending
+RET0003070,ORD0003070,2026-11-16,Customer Return,Did not like the product,Other,Did not like the product,A,149.41,56.88,33.95,0.0,Unsellable,3939.99,Processed
+RET0001167,ORD0001167,2026-08-21,Customer Return,Colour looks different,Colour mismatch,Colour looks different,A,175.81,59.78,39.19,0.0,Unsellable,2176.5699999999997,Processed
